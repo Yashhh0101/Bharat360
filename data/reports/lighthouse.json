@@ -1,0 +1,32 @@
+{
+  "version": "13.8.0",
+  "fetchTime": "2026-12-16T16:04:12.563Z",
+  "profile": "desktop",
+  "throttling": "simulate",
+  "scores": {
+    "Performance": 0.74,
+    "Accessibility": 1,
+    "Best Practices": 1,
+    "SEO": 1,
+    "Agentic Browsing": 1
+  },
+  "metrics": {
+    "first-contentful-paint": "0.2 s",
+    "largest-contentful-paint": "0.9 s",
+    "total-blocking-time": "580 ms",
+    "cumulative-layout-shift": "0",
+    "speed-index": "1.6 s"
+  },
+  "issues": [
+    "speed-index",
+    "total-blocking-time",
+    "max-potential-fid",
+    "unused-javascript",
+    "bf-cache",
+    "image-delivery-insight",
+    "lcp-breakdown-insight",
+    "legacy-javascript-insight",
+    "network-dependency-tree-insight",
+    "render-blocking-insight"
+  ]
+}

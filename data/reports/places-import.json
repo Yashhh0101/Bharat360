@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "excludedInReview": 275,
+    "ambiguousOrStateMismatch": 5,
+    "omittedByDistrictCaps": 22140,
+    "candidates": 41747,
+    "curated": 127,
+    "published": 12169,
+    "districts": 741,
+    "statesAndUTs": 36,
+    "omittedByDeduplication": 7285
+  },
+  "release": "overture-places-india-2026-11-18",
+  "categories": {
+    "monuments": 842,
+    "historical places": 722,
+    "heritage sites": 26,
+    "tourist attractions": 189,
+    "photography": 1517,
+    "palaces": 123,
+    "religious places": 2300,
+    "free-entry destinations": 1,
+    "forts": 532,
+    "mountains": 680,
+    "gardens": 70,
+    "green places": 1540,
+    "family places": 612,
+    "museums": 783,
+    "parks": 1426,
+    "wildlife": 494,
+    "lakes": 636,
+    "hill stations": 4,
+    "beaches": 452,
+    "waterfalls": 318,
+    "adventure": 378,
+    "shopping": 253,
+    "nightlife": 178,
+    "cafés": 1585,
+    "restaurants": 1857
+  },
+  "checked": "2026-12-16"
+}

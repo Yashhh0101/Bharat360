@@ -1,0 +1,303 @@
+{
+  "verified": "2026-12-16",
+  "officialDirectory": "https://lgdirectory.gov.in/",
+  "officialDistrictCount": 790,
+  "states": 28,
+  "unionTerritories": 8,
+  "districts": 790,
+  "statePolygons": 36,
+  "districtPolygons": 784,
+  "nationalPolygons": 1,
+  "withoutGeometry": [
+    "Changthang",
+    "Drass",
+    "Nubra",
+    "Sankoo",
+    "Sham",
+    "Zanskar"
+  ],
+  "stateOutlineOnly": [
+    "Muzaffarabad",
+    "Mirpur"
+  ],
+  "byState": [
+    {
+      "stateId": "35",
+      "name": "Andaman and Nicobar Islands",
+      "districts": 3,
+      "polygons": 3
+    },
+    {
+      "stateId": "28",
+      "name": "Andhra Pradesh",
+      "districts": 28,
+      "polygons": 28
+    },
+    {
+      "stateId": "12",
+      "name": "Arunachal Pradesh",
+      "districts": 27,
+      "polygons": 27
+    },
+    {
+      "stateId": "18",
+      "name": "Assam",
+      "districts": 35,
+      "polygons": 35
+    },
+    {
+      "stateId": "10",
+      "name": "Bihar",
+      "districts": 38,
+      "polygons": 38
+    },
+    {
+      "stateId": "4",
+      "name": "Chandigarh",
+      "districts": 1,
+      "polygons": 1
+    },
+    {
+      "stateId": "22",
+      "name": "Chhattisgarh",
+      "districts": 33,
+      "polygons": 33
+    },
+    {
+      "stateId": "7",
+      "name": "Delhi",
+      "districts": 13,
+      "polygons": 13
+    },
+    {
+      "stateId": "30",
+      "name": "Goa",
+      "districts": 3,
+      "polygons": 3
+    },
+    {
+      "stateId": "24",
+      "name": "Gujarat",
+      "districts": 34,
+      "polygons": 34
+    },
+    {
+      "stateId": "6",
+      "name": "Haryana",
+      "districts": 23,
+      "polygons": 23
+    },
+    {
+      "stateId": "2",
+      "name": "Himachal Pradesh",
+      "districts": 12,
+      "polygons": 12
+    },
+    {
+      "stateId": "1",
+      "name": "Jammu and Kashmir",
+      "districts": 20,
+      "polygons": 20
+    },
+    {
+      "stateId": "20",
+      "name": "Jharkhand",
+      "districts": 24,
+      "polygons": 24
+    },
+    {
+      "stateId": "29",
+      "name": "Karnataka",
+      "districts": 31,
+      "polygons": 31
+    },
+    {
+      "stateId": "32",
+      "name": "Kerala",
+      "districts": 14,
+      "polygons": 14
+    },
+    {
+      "stateId": "37",
+      "name": "Ladakh",
+      "districts": 8,
+      "polygons": 2
+    },
+    {
+      "stateId": "31",
+      "name": "Lakshadweep",
+      "districts": 1,
+      "polygons": 1
+    },
+    {
+      "stateId": "23",
+      "name": "Madhya Pradesh",
+      "districts": 55,
+      "polygons": 55
+    },
+    {
+      "stateId": "27",
+      "name": "Maharashtra",
+      "districts": 36,
+      "polygons": 36
+    },
+    {
+      "stateId": "14",
+      "name": "Manipur",
+      "districts": 16,
+      "polygons": 16
+    },
+    {
+      "stateId": "17",
+      "name": "Meghalaya",
+      "districts": 12,
+      "polygons": 12
+    },
+    {
+      "stateId": "15",
+      "name": "Mizoram",
+      "districts": 11,
+      "polygons": 11
+    },
+    {
+      "stateId": "13",
+      "name": "Nagaland",
+      "districts": 17,
+      "polygons": 17
+    },
+    {
+      "stateId": "21",
+      "name": "Odisha",
+      "districts": 30,
+      "polygons": 30
+    },
+    {
+      "stateId": "34",
+      "name": "Puducherry",
+      "districts": 2,
+      "polygons": 2
+    },
+    {
+      "stateId": "3",
+      "name": "Punjab",
+      "districts": 23,
+      "polygons": 23
+    },
+    {
+      "stateId": "8",
+      "name": "Rajasthan",
+      "districts": 41,
+      "polygons": 41
+    },
+    {
+      "stateId": "11",
+      "name": "Sikkim",
+      "districts": 6,
+      "polygons": 6
+    },
+    {
+      "stateId": "33",
+      "name": "Tamil Nadu",
+      "districts": 38,
+      "polygons": 38
+    },
+    {
+      "stateId": "36",
+      "name": "Telangana",
+      "districts": 33,
+      "polygons": 33
+    },
+    {
+      "stateId": "38",
+      "name": "The Dadra and Nagar Haveli and Daman and Diu",
+      "districts": 3,
+      "polygons": 3
+    },
+    {
+      "stateId": "16",
+      "name": "Tripura",
+      "districts": 8,
+      "polygons": 8
+    },
+    {
+      "stateId": "9",
+      "name": "Uttar Pradesh",
+      "districts": 75,
+      "polygons": 75
+    },
+    {
+      "stateId": "5",
+      "name": "Uttarakhand",
+      "districts": 13,
+      "polygons": 13
+    },
+    {
+      "stateId": "19",
+      "name": "West Bengal",
+      "districts": 23,
+      "polygons": 23
+    }
+  ],
+  "mapNamesNormalizedToDirectory": [
+    {
+      "id": "760",
+      "mapName": "Manendragarh-Chirmiri-Bharatpur MCB",
+      "directoryName": "Manendragarh-Chirmiri-Bharatpur(M C B)"
+    },
+    {
+      "id": "373",
+      "mapName": "Sundargarh",
+      "directoryName": "Sundaragada"
+    },
+    {
+      "id": "346",
+      "mapName": "Balasore",
+      "directoryName": "Baleshwar"
+    },
+    {
+      "id": "360",
+      "mapName": "Kendrapara",
+      "directoryName": "Kendrapada"
+    },
+    {
+      "id": "350",
+      "mapName": "Cuttack",
+      "directoryName": "Kataka"
+    },
+    {
+      "id": "367",
+      "mapName": "Nayagarh",
+      "directoryName": "Nayagada"
+    },
+    {
+      "id": "361",
+      "mapName": "Keonjhar",
+      "directoryName": "Kendujhar"
+    },
+    {
+      "id": "351",
+      "mapName": "Deogarh",
+      "directoryName": "Debagada"
+    },
+    {
+      "id": "344",
+      "mapName": "Angul",
+      "directoryName": "Anugola"
+    },
+    {
+      "id": "347",
+      "mapName": "Bargarh",
+      "directoryName": "Baragada"
+    },
+    {
+      "id": "372",
+      "mapName": "Sonepur",
+      "directoryName": "Subarnapur"
+    },
+    {
+      "id": "359",
+      "mapName": "Kandhamal",
+      "directoryName": "Kandhamala"
+    }
+  ]
+}

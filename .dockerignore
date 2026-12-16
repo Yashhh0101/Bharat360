@@ -1,0 +1,12 @@
+node_modules
+.next
+.local
+.bharat-db
+data/raw
+.env
+.env.*
+test-results
+.git
+*.tsbuildinfo
+**/__pycache__
+

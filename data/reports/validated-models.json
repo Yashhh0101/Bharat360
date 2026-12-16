@@ -1,0 +1,212 @@
+[
+  {
+    "file": "amber-fort.glb",
+    "errors": 0,
+    "warnings": 0,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "charminar.glb",
+    "errors": 0,
+    "warnings": 1,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "gateway-of-india.glb",
+    "errors": 0,
+    "warnings": 1,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "golden-temple.glb",
+    "errors": 0,
+    "warnings": 1,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "hawa-mahal.glb",
+    "errors": 0,
+    "warnings": 1,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "india-gate.glb",
+    "errors": 0,
+    "warnings": 0,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "jagannath-temple-puri.glb",
+    "errors": 0,
+    "warnings": 1,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "kailasa-temple-ellora.glb",
+    "errors": 0,
+    "warnings": 1,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "kashi-vishwanath-temple.glb",
+    "errors": 0,
+    "warnings": 1,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "kedarnath-temple.glb",
+    "errors": 0,
+    "warnings": 1,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "khajuraho-temple.glb",
+    "errors": 0,
+    "warnings": 1,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "konark-sun-temple.glb",
+    "errors": 0,
+    "warnings": 1,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "lotus-temple.glb",
+    "errors": 0,
+    "warnings": 0,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "mahabodhi-temple.glb",
+    "errors": 0,
+    "warnings": 1,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "meenakshi-temple-madurai.glb",
+    "errors": 0,
+    "warnings": 1,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "mysore-palace.glb",
+    "errors": 0,
+    "warnings": 1,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "qutub-minar.glb",
+    "errors": 0,
+    "warnings": 1,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "red-fort.glb",
+    "errors": 0,
+    "warnings": 1,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "sanchi-stupa.glb",
+    "errors": 0,
+    "warnings": 1,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "taj-mahal-site.glb",
+    "errors": 0,
+    "warnings": 0,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "taj-mahal.glb",
+    "errors": 0,
+    "warnings": 1,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "theme-beach.glb",
+    "errors": 0,
+    "warnings": 0,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "theme-cafe.glb",
+    "errors": 0,
+    "warnings": 0,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "theme-forest.glb",
+    "errors": 0,
+    "warnings": 0,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "theme-garden.glb",
+    "errors": 0,
+    "warnings": 0,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "theme-heritage.glb",
+    "errors": 0,
+    "warnings": 0,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "theme-lake.glb",
+    "errors": 0,
+    "warnings": 0,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "theme-mountain.glb",
+    "errors": 0,
+    "warnings": 0,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "theme-waterfall.glb",
+    "errors": 0,
+    "warnings": 0,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  },
+  {
+    "file": "victoria-memorial.glb",
+    "errors": 0,
+    "warnings": 1,
+    "info": 0,
+    "version": "2.0.0-dev.3.10"
+  }
+]

@@ -1,0 +1,2344 @@
+[
+  {
+    "id": "taj-mahal",
+    "name": "Taj Mahal",
+    "stateId": "9",
+    "districtId": "118",
+    "lon": 78.0419444,
+    "lat": 27.175,
+    "wikidata": "Q9141",
+    "source": "https://www.tajmahal.gov.in/ticketing.aspx",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Four minarets frame this white marble mausoleum on the Yamuna. Its reflection runs the length of a garden pool.",
+    "history": "Shah Jahan commissioned the tomb in memory of Mumtaz Mahal. The mausoleum was complete by 1648, and work on the wider complex continued until 1653.",
+    "hours": "30 minutes before sunrise to 30 minutes before sunset. Closed Fridays.",
+    "fees": "India ₹50 · International ₹1,100 · SAARC/BIMSTEC ₹540. Main mausoleum ₹200 extra. Under 15s enter free.",
+    "feeIndian": 50,
+    "feeInternational": 1100,
+    "sources": [
+      "https://whc.unesco.org/en/list/252/",
+      "https://tajmahal.gov.in/faqs.aspx",
+      "https://www.tajmahal.gov.in/ticketing.aspx",
+      "https://www.tajmahal.gov.in/dos-and-donts.aspx"
+    ],
+    "bestTime": "October to March, around sunrise",
+    "accessibility": "The ASI office at the Taj Mahal offers wheelchairs. Contact the office ahead of your visit.",
+    "transport": "Battery buses and golf carts connect the parking areas to the gates. Use Shilpgram for the east gate or Amrood ka Teela for the west gate."
+  },
+  {
+    "id": "hawa-mahal",
+    "name": "Hawa Mahal",
+    "stateId": "8",
+    "districtId": "102",
+    "lon": 75.82672,
+    "lat": 26.924,
+    "wikidata": "Q836531",
+    "source": "https://www.incredibleindia.gov.in/en/rajasthan/jaipur/hawa-mahal",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "palaces",
+      "historical places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A honeycomb of 953 small windows catches the breeze above Jaipur’s streets. Pink sandstone gives the palace its colour.",
+    "history": "Maharaja Sawai Pratap Singh commissioned this extension to the royal women’s quarters in 1799. Lal Chand Ustad designed it."
+  },
+  {
+    "id": "golden-temple",
+    "name": "Golden Temple",
+    "stateId": "3",
+    "districtId": "27",
+    "lon": 74.876667,
+    "lat": 31.62,
+    "wikidata": "Q180422",
+    "source": "https://amritsar.nic.in/places-of-interest/",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "historical places",
+      "tourist attractions"
+    ],
+    "description": "The gilded dome of Sri Harmandir Sahib rises above a sacred pool at the heart of Amritsar.",
+    "history": "Guru Ram Das established the pool around which Amritsar grew. Maharaja Ranjit Singh later sponsored the gilding of the shrine’s upper storey."
+  },
+  {
+    "id": "gateway-of-india",
+    "name": "Gateway of India",
+    "stateId": "27",
+    "districtId": "482",
+    "lon": 72.834705,
+    "lat": 18.921836,
+    "wikidata": "Q864862",
+    "source": "https://mumbaicity.gov.in/en/tourist-place/gateway-of-india/",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "historical places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A basalt arch looks out over the Arabian Sea from Apollo Bunder on Mumbai’s waterfront.",
+    "history": "George Wittet designed the monument to commemorate the 1911 visit of King George V and Queen Mary. The 26-metre arch was finished in 1924.",
+    "locationEvidence": "https://mumbaicity.gov.in/en/tourist-place/gateway-of-india/"
+  },
+  {
+    "id": "india-gate",
+    "name": "India Gate",
+    "stateId": "7",
+    "districtId": "79",
+    "lon": 77.2293056,
+    "lat": 28.6128639,
+    "wikidata": "Q245347",
+    "source": "https://delhitourism.gov.in/tourist_place/india_gate.html",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "historical places",
+      "free-entry destinations",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A 42-metre memorial arch stands at the centre of New Delhi.",
+    "history": "Edwin Lutyens designed India Gate. Its foundation stone was laid in 1921, a decade before the dedication.",
+    "fees": "Free",
+    "feeIndian": 0,
+    "feeInternational": 0,
+    "hours": "Morning to night, daily."
+  },
+  {
+    "id": "mahabodhi-temple",
+    "name": "Mahabodhi Temple",
+    "stateId": "10",
+    "districtId": "196",
+    "lon": 84.991358,
+    "lat": 24.696004,
+    "wikidata": "Q4513",
+    "source": "https://www.wikidata.org/wiki/Q4513",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Buddhist temple in Bodh Gaya, Bihar, India."
+  },
+  {
+    "id": "sanchi-stupa",
+    "name": "Sanchi Stupa",
+    "stateId": "23",
+    "districtId": "421",
+    "lon": 77.7397222,
+    "lat": 23.4794444,
+    "wikidata": "Q181123",
+    "source": "https://www.wikidata.org/wiki/Q181123",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "religious places",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Buddhist complex, famous for its Great Stupa, in Madhya Pradesh, India."
+  },
+  {
+    "id": "khajuraho-temple",
+    "name": "Khajuraho Group of Monuments",
+    "stateId": "23",
+    "districtId": "398",
+    "lon": 79.9333333,
+    "lat": 24.85,
+    "wikidata": "Q167298",
+    "source": "https://www.wikidata.org/wiki/Q167298",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "religious places",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Historical temples located in India."
+  },
+  {
+    "id": "qutub-minar",
+    "name": "Qutub Minar",
+    "stateId": "7",
+    "districtId": "83",
+    "lon": 77.185248,
+    "lat": 28.524355,
+    "wikidata": "Q187635",
+    "source": "https://www.wikidata.org/wiki/Q187635",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "The minaret rises over the Qutb complex in Mehrauli, Delhi."
+  },
+  {
+    "id": "charminar",
+    "name": "Charminar",
+    "stateId": "36",
+    "districtId": "507",
+    "lon": 78.4746572,
+    "lat": 17.3616069,
+    "wikidata": "Q1771696",
+    "source": "https://www.wikidata.org/wiki/Q1771696",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "religious places",
+      "historical places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Four minarets mark the corners of this mosque in Hyderabad."
+  },
+  {
+    "id": "agra-fort",
+    "name": "Agra Fort",
+    "stateId": "9",
+    "districtId": "118",
+    "lon": 78.0212972,
+    "lat": 27.1795833,
+    "wikidata": "Q171857",
+    "source": "https://www.tajmahal.gov.in/ticketing.aspx",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "forts",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Fortified red sandstone walls enclose a series of courtyards and palaces in Agra.",
+    "fees": "India ₹50 · International ₹650. Friday and combination ticket rates may differ.",
+    "feeIndian": 50,
+    "feeInternational": 650
+  },
+  {
+    "id": "mysore-palace",
+    "name": "Mysore Palace",
+    "stateId": "29",
+    "districtId": "545",
+    "lon": 76.6544444,
+    "lat": 12.3038889,
+    "wikidata": "Q456575",
+    "source": "https://www.wikidata.org/wiki/Q456575",
+    "verified": "2026-12-16",
+    "categories": [
+      "palaces",
+      "historical places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A royal palace in the centre of Mysuru, Karnataka."
+  },
+  {
+    "id": "red-fort",
+    "name": "Red Fort",
+    "stateId": "7",
+    "districtId": "795",
+    "lon": 77.2402778,
+    "lat": 28.6558333,
+    "wikidata": "Q45957",
+    "source": "https://www.wikidata.org/wiki/Q45957",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "forts",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A Mughal fortress in the heart of Old Delhi."
+  },
+  {
+    "id": "kashi-vishwanath-temple",
+    "name": "Kashi Vishwanath Temple",
+    "stateId": "9",
+    "districtId": "187",
+    "lon": 83.0106139,
+    "lat": 25.310775,
+    "wikidata": "Q3675",
+    "source": "https://www.wikidata.org/wiki/Q3675",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A Hindu temple dedicated to Shiva in Varanasi."
+  },
+  {
+    "id": "tomb-of-itimad-ud-daulah",
+    "name": "Tomb of Itimad-ud-Daulah",
+    "stateId": "9",
+    "districtId": "118",
+    "lon": 78.0313889,
+    "lat": 27.1925,
+    "wikidata": "Q1318766",
+    "source": "https://www.tajmahal.gov.in/ticketing.aspx",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "historical places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A marble tomb in Agra, also known as the Baby Taj.",
+    "fees": "India ₹30 · International ₹310. Friday and combination ticket rates may differ.",
+    "feeIndian": 30,
+    "feeInternational": 310
+  },
+  {
+    "id": "amber-fort",
+    "name": "Amber Fort",
+    "stateId": "8",
+    "districtId": "102",
+    "lon": 75.8507,
+    "lat": 26.9859,
+    "wikidata": "Q456817",
+    "source": "https://www.wikidata.org/wiki/Q456817",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "forts",
+      "palaces",
+      "historical places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A hilltop fort and palace complex overlooking Amer, near Jaipur."
+  },
+  {
+    "id": "lotus-temple",
+    "name": "Lotus Temple",
+    "stateId": "7",
+    "districtId": "670",
+    "lon": 77.2586,
+    "lat": 28.553325,
+    "wikidata": "Q940843",
+    "source": "https://www.wikidata.org/wiki/Q940843",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "This Bahá’í House of Worship in Delhi takes its shape from a lotus flower."
+  },
+  {
+    "id": "kailasa-temple-ellora",
+    "name": "Kailasa Temple, Ellora",
+    "stateId": "27",
+    "districtId": "469",
+    "lon": 75.1791667,
+    "lat": 20.0238889,
+    "wikidata": "Q1268562",
+    "source": "https://www.wikidata.org/wiki/Q1268562",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A temple carved from the rock at Ellora in Maharashtra."
+  },
+  {
+    "id": "jagannath-temple-puri",
+    "name": "Jagannath Temple, Puri",
+    "stateId": "21",
+    "districtId": "369",
+    "lon": 85.8183333,
+    "lat": 19.8047222,
+    "wikidata": "Q1678260",
+    "source": "https://www.wikidata.org/wiki/Q1678260",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "historical places",
+      "tourist attractions"
+    ],
+    "description": "A Hindu pilgrimage site in Puri, on the Odisha coast."
+  },
+  {
+    "id": "meenakshi-temple-madurai",
+    "name": "Meenakshi Temple",
+    "stateId": "33",
+    "districtId": "578",
+    "lon": 78.1194444,
+    "lat": 9.9197222,
+    "wikidata": "Q1424358",
+    "source": "https://www.wikidata.org/wiki/Q1424358",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "historical places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A Hindu temple complex in the heart of Madurai."
+  },
+  {
+    "id": "kedarnath-temple",
+    "name": "Kedarnath Temple",
+    "stateId": "5",
+    "districtId": "54",
+    "lon": 79.066659,
+    "lat": 30.733335,
+    "wikidata": "Q866014",
+    "source": "https://www.wikidata.org/wiki/Q866014",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "mountains",
+      "tourist attractions"
+    ],
+    "description": "A Himalayan pilgrimage site in Uttarakhand."
+  },
+  {
+    "id": "konark-sun-temple",
+    "name": "Konark Sun Temple",
+    "stateId": "21",
+    "districtId": "369",
+    "lon": 86.094596,
+    "lat": 19.887444,
+    "wikidata": "Q752091",
+    "source": "https://www.wikidata.org/wiki/Q752091",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "religious places",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A 13th-century temple dedicated to the sun god Surya in Odisha."
+  },
+  {
+    "id": "mehtab-bagh",
+    "name": "Mehtab Bagh",
+    "stateId": "9",
+    "districtId": "118",
+    "lon": 78.0419444,
+    "lat": 27.1797222,
+    "wikidata": "Q12061618",
+    "source": "https://www.tajmahal.gov.in/ticketing.aspx",
+    "verified": "2026-12-16",
+    "categories": [
+      "historical places",
+      "gardens",
+      "green places",
+      "family places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A Mughal garden across the Yamuna from the Taj Mahal.",
+    "fees": "India ₹25 · International ₹300.",
+    "feeIndian": 25,
+    "feeInternational": 300
+  },
+  {
+    "id": "victoria-memorial",
+    "name": "Victoria Memorial, Kolkata",
+    "stateId": "19",
+    "districtId": "315",
+    "lon": 88.3425,
+    "lat": 22.5449,
+    "wikidata": "Q1356352",
+    "source": "https://www.wikidata.org/wiki/Q1356352",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "historical places",
+      "museums",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A memorial to Queen Victoria in Kolkata."
+  },
+  {
+    "id": "statue-of-unity",
+    "name": "Statue of Unity",
+    "stateId": "24",
+    "districtId": "452",
+    "lon": 73.7191,
+    "lat": 21.838,
+    "wikidata": "Q7604504",
+    "source": "https://www.wikidata.org/wiki/Q7604504",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A statue of Vallabhbhai Patel on the Narmada in Gujarat."
+  },
+  {
+    "id": "ajanta-caves",
+    "name": "Ajanta Caves",
+    "stateId": "27",
+    "districtId": "469",
+    "lon": 75.7004722,
+    "lat": 20.5534167,
+    "wikidata": "Q184427",
+    "source": "https://www.wikidata.org/wiki/Q184427",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "religious places",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Buddhist rock-cut monuments in Maharashtra."
+  },
+  {
+    "id": "chhatrapati-shivaji-terminus",
+    "name": "Chhatrapati Shivaji Maharaj Terminus",
+    "stateId": "27",
+    "districtId": "482",
+    "lon": 72.8355,
+    "lat": 18.9398,
+    "wikidata": "Q235884",
+    "source": "https://www.wikidata.org/wiki/Q235884",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Railway station and UNESCO World Heritage Site in Mumbai."
+  },
+  {
+    "id": "fatehpur-sikri",
+    "name": "Fatehpur Sikri",
+    "stateId": "9",
+    "districtId": "118",
+    "lon": 77.6611111,
+    "lat": 27.0911111,
+    "wikidata": "Q179046",
+    "source": "https://www.tajmahal.gov.in/ticketing.aspx",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A historic Mughal capital in Agra district.",
+    "fees": "India ₹50 · International ₹610. Friday and combination ticket rates may differ.",
+    "feeIndian": 50,
+    "feeInternational": 610
+  },
+  {
+    "id": "elephanta-caves",
+    "name": "Elephanta Caves",
+    "stateId": "27",
+    "districtId": "491",
+    "lon": 72.9313889,
+    "lat": 18.9633333,
+    "wikidata": "Q649384",
+    "source": "https://www.wikidata.org/wiki/Q649384",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "religious places",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Shiva cave temples and UNESCO world heritage site on a Mumbai harbor island.",
+    "locationEvidence": "https://raigad.gov.in/en/about-district/"
+  },
+  {
+    "id": "chhatrapati-shivaji-maharaj-vastu-sangrahalaya",
+    "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+    "stateId": "27",
+    "districtId": "482",
+    "lon": 72.832222,
+    "lat": 18.926667,
+    "wikidata": "Q1071500",
+    "source": "https://www.wikidata.org/wiki/Q1071500",
+    "verified": "2026-12-16",
+    "categories": [
+      "museums",
+      "family places",
+      "tourist attractions"
+    ],
+    "description": "Museum in Mumbai, India."
+  },
+  {
+    "id": "ellora-caves",
+    "name": "Ellora Caves",
+    "stateId": "27",
+    "districtId": "469",
+    "lon": 75.1791667,
+    "lat": 20.0263889,
+    "wikidata": "Q189616",
+    "source": "https://www.wikidata.org/wiki/Q189616",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "religious places",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Ancient cave temples of Hinduism, Buddhism and Jainism in Maharashtra, India."
+  },
+  {
+    "id": "marine-drive-mumbai",
+    "name": "Marine Drive, Mumbai",
+    "stateId": "27",
+    "districtId": "482",
+    "lon": 72.823,
+    "lat": 18.944,
+    "wikidata": "Q985828",
+    "source": "https://www.wikidata.org/wiki/Q985828",
+    "verified": "2026-12-16",
+    "categories": [
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Scenic road and promenade in Mumbai, India."
+  },
+  {
+    "id": "sanjay-gandhi-national-park",
+    "name": "Sanjay Gandhi National Park",
+    "stateId": "27",
+    "districtId": "497",
+    "lon": 72.9167,
+    "lat": 19.25,
+    "wikidata": "Q648907",
+    "source": "https://www.wikidata.org/wiki/Q648907",
+    "verified": "2026-12-16",
+    "categories": [
+      "parks",
+      "wildlife",
+      "green places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "National park in Mumbai, India."
+  },
+  {
+    "id": "humayun-s-tomb",
+    "name": "Humayun’s Tomb",
+    "stateId": "7",
+    "districtId": "670",
+    "lon": 77.250602,
+    "lat": 28.593264,
+    "wikidata": "Q189648",
+    "source": "https://www.wikidata.org/wiki/Q189648",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Tomb of the Mughal Emperor Humayun in Delhi, India."
+  },
+  {
+    "id": "jama-masjid-delhi",
+    "name": "Jama Masjid, Delhi",
+    "stateId": "7",
+    "districtId": "795",
+    "lon": 77.233056,
+    "lat": 28.650833,
+    "wikidata": "Q233678",
+    "source": "https://www.wikidata.org/wiki/Q233678",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "historical places",
+      "tourist attractions"
+    ],
+    "description": "Mosque in Delhi, India."
+  },
+  {
+    "id": "lodi-gardens",
+    "name": "Lodi Gardens",
+    "stateId": "7",
+    "districtId": "79",
+    "lon": 77.22,
+    "lat": 28.5944444,
+    "wikidata": "Q2985076",
+    "source": "https://www.wikidata.org/wiki/Q2985076",
+    "verified": "2026-12-16",
+    "categories": [
+      "historical places",
+      "parks",
+      "gardens",
+      "green places",
+      "family places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A park with historical tombs in Delhi."
+  },
+  {
+    "id": "purana-qila",
+    "name": "Purana Qila",
+    "stateId": "7",
+    "districtId": "670",
+    "lon": 77.2441667,
+    "lat": 28.6094444,
+    "wikidata": "Q1151529",
+    "source": "https://www.wikidata.org/wiki/Q1151529",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "forts",
+      "historical places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A historic fort in Delhi also known as the Old Fort."
+  },
+  {
+    "id": "jallianwala-bagh",
+    "name": "Jallianwala Bagh",
+    "stateId": "3",
+    "districtId": "27",
+    "lon": 74.8806,
+    "lat": 31.6205,
+    "wikidata": "Q10904104",
+    "source": "https://www.wikidata.org/wiki/Q10904104",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "historical places",
+      "gardens",
+      "tourist attractions"
+    ],
+    "description": "A memorial garden in Amritsar."
+  },
+  {
+    "id": "jantar-mantar-jaipur",
+    "name": "Jantar Mantar, Jaipur",
+    "stateId": "8",
+    "districtId": "102",
+    "lon": 75.825,
+    "lat": 26.9247222,
+    "wikidata": "Q508634",
+    "source": "https://www.wikidata.org/wiki/Q508634",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Monument site, collection of astronomical instruments in Jaipur, Rajasthan, India."
+  },
+  {
+    "id": "jantar-mantar-new-delhi",
+    "name": "Jantar Mantar, New Delhi",
+    "stateId": "7",
+    "districtId": "79",
+    "lon": 77.2164778,
+    "lat": 28.6271083,
+    "wikidata": "Q2045115",
+    "source": "https://www.wikidata.org/wiki/Q2045115",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "historical places",
+      "family places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A historic astronomical observatory in New Delhi."
+  },
+  {
+    "id": "national-museum-of-india",
+    "name": "National Museum of India",
+    "stateId": "7",
+    "districtId": "79",
+    "lon": 77.2192611,
+    "lat": 28.6118111,
+    "wikidata": "Q1356138",
+    "source": "https://www.wikidata.org/wiki/Q1356138",
+    "verified": "2026-12-16",
+    "categories": [
+      "museums",
+      "family places",
+      "tourist attractions"
+    ],
+    "description": "National and art museum in New Delhi, India."
+  },
+  {
+    "id": "jal-mahal",
+    "name": "Jal Mahal",
+    "stateId": "8",
+    "districtId": "102",
+    "lon": 75.8461111,
+    "lat": 26.9533333,
+    "wikidata": "Q2757538",
+    "source": "https://www.wikidata.org/wiki/Q2757538",
+    "verified": "2026-12-16",
+    "categories": [
+      "palaces",
+      "historical places",
+      "lakes",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Palace in Man Sagar Lake, Rajasthan, India."
+  },
+  {
+    "id": "nahargarh-fort",
+    "name": "Nahargarh Fort",
+    "stateId": "8",
+    "districtId": "102",
+    "lon": 75.8158333,
+    "lat": 26.9375,
+    "wikidata": "Q2723401",
+    "source": "https://www.wikidata.org/wiki/Q2723401",
+    "verified": "2026-12-16",
+    "categories": [
+      "forts",
+      "historical places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Hill fort in Jaipur, Rajasthan, India."
+  },
+  {
+    "id": "tomb-of-akbar",
+    "name": "Tomb of Akbar",
+    "stateId": "9",
+    "districtId": "118",
+    "lon": 77.9505556,
+    "lat": 27.2205556,
+    "wikidata": "Q416646",
+    "source": "https://www.tajmahal.gov.in/ticketing.aspx",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "historical places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Mughal emperor Akbar's tomb in Sikandra, Agra.",
+    "fees": "India ₹30 · International ₹310. Friday and combination ticket rates may differ.",
+    "feeIndian": 30,
+    "feeInternational": 310
+  },
+  {
+    "id": "durgiana-temple",
+    "name": "Durgiana Temple",
+    "stateId": "3",
+    "districtId": "27",
+    "lon": 74.86741,
+    "lat": 31.62723,
+    "wikidata": "Q5316436",
+    "source": "https://www.wikidata.org/wiki/Q5316436",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Hindu temple in Amritsar, Punjab, India."
+  },
+  {
+    "id": "city-palace-jaipur",
+    "name": "City Palace, Jaipur",
+    "stateId": "8",
+    "districtId": "102",
+    "lon": 75.8236,
+    "lat": 26.9255,
+    "wikidata": "Q2723395",
+    "source": "https://www.wikidata.org/wiki/Q2723395",
+    "verified": "2026-12-16",
+    "categories": [
+      "palaces",
+      "historical places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Palace complex in Jaipur, India."
+  },
+  {
+    "id": "albert-hall-museum",
+    "name": "Albert Hall Museum",
+    "stateId": "8",
+    "districtId": "102",
+    "lon": 75.8195,
+    "lat": 26.9118,
+    "wikidata": "Q4710411",
+    "source": "https://www.wikidata.org/wiki/Q4710411",
+    "verified": "2026-12-16",
+    "categories": [
+      "museums",
+      "family places",
+      "tourist attractions"
+    ],
+    "description": "Museum in Jaipur, Rajasthan, India."
+  },
+  {
+    "id": "gobindgarh-fort",
+    "name": "Gobindgarh Fort",
+    "stateId": "3",
+    "districtId": "27",
+    "lon": 74.86,
+    "lat": 31.6269,
+    "wikidata": "Q19891598",
+    "source": "https://www.wikidata.org/wiki/Q19891598",
+    "verified": "2026-12-16",
+    "categories": [
+      "forts",
+      "historical places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A historic fort in Amritsar."
+  },
+  {
+    "id": "partition-museum",
+    "name": "Partition Museum",
+    "stateId": "3",
+    "districtId": "27",
+    "lon": 74.878694,
+    "lat": 31.625806,
+    "wikidata": "Q30595186",
+    "source": "https://www.wikidata.org/wiki/Q30595186",
+    "verified": "2026-12-16",
+    "categories": [
+      "historical places",
+      "museums",
+      "tourist attractions"
+    ],
+    "description": "Museum in Punjab, India."
+  },
+  {
+    "id": "ooty",
+    "name": "Ooty",
+    "stateId": "33",
+    "districtId": "587",
+    "lon": 76.6938889,
+    "lat": 11.4086111,
+    "wikidata": "Q9888",
+    "source": "https://www.wikidata.org/wiki/Q9888",
+    "verified": "2026-12-16",
+    "categories": [
+      "green places",
+      "mountains",
+      "hill stations",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Town and municipality in the state of Tamil Nadu, Southern India."
+  },
+  {
+    "id": "marina-beach",
+    "name": "Marina Beach",
+    "stateId": "33",
+    "districtId": "568",
+    "lon": 80.28368,
+    "lat": 13.05418,
+    "wikidata": "Q673659",
+    "source": "https://www.wikidata.org/wiki/Q673659",
+    "verified": "2026-12-16",
+    "categories": [
+      "beaches",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A long urban beach on Chennai’s Bay of Bengal waterfront."
+  },
+  {
+    "id": "munnar",
+    "name": "Munnar",
+    "stateId": "32",
+    "districtId": "556",
+    "lon": 77.0597222,
+    "lat": 10.0891667,
+    "wikidata": "Q1025124",
+    "source": "https://www.wikidata.org/wiki/Q1025124",
+    "verified": "2026-12-16",
+    "categories": [
+      "green places",
+      "mountains",
+      "hill stations",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Town in Idukki district, Kerala, India."
+  },
+  {
+    "id": "hampi",
+    "name": "Hampi",
+    "stateId": "29",
+    "districtId": "738",
+    "lon": 76.462162,
+    "lat": 15.334547,
+    "wikidata": "Q26732",
+    "source": "https://www.wikidata.org/wiki/Q26732",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Ancient and medieval monuments, a UNESCO World Heritage Site in Karnataka, India."
+  },
+  {
+    "id": "salar-jung-museum",
+    "name": "Salar Jung Museum",
+    "stateId": "36",
+    "districtId": "507",
+    "lon": 78.480347,
+    "lat": 17.371426,
+    "wikidata": "Q1864572",
+    "source": "https://www.wikidata.org/wiki/Q1864572",
+    "verified": "2026-12-16",
+    "categories": [
+      "museums",
+      "family places",
+      "tourist attractions"
+    ],
+    "description": "Art museum in Hyderabad, Telangana, India."
+  },
+  {
+    "id": "lal-bagh",
+    "name": "Lalbagh Botanical Garden",
+    "stateId": "29",
+    "districtId": "525",
+    "lon": 77.59,
+    "lat": 12.95,
+    "wikidata": "Q200711",
+    "source": "https://www.wikidata.org/wiki/Q200711",
+    "verified": "2026-12-16",
+    "categories": [
+      "parks",
+      "gardens",
+      "green places",
+      "family places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Botanical garden in Bangalore, India."
+  },
+  {
+    "id": "jog-falls",
+    "name": "Jog Falls",
+    "stateId": "29",
+    "districtId": "547",
+    "lon": 74.8127778,
+    "lat": 14.23,
+    "wikidata": "Q672241",
+    "source": "https://www.wikidata.org/wiki/Q672241",
+    "verified": "2026-12-16",
+    "categories": [
+      "waterfalls",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A waterfall on the Sharavathi River in Karnataka."
+  },
+  {
+    "id": "mehrangarh",
+    "name": "Mehrangarh Fort",
+    "stateId": "8",
+    "districtId": "107",
+    "lon": 73.0188889,
+    "lat": 26.2980556,
+    "wikidata": "Q1483099",
+    "source": "https://www.wikidata.org/wiki/Q1483099",
+    "verified": "2026-12-16",
+    "categories": [
+      "forts",
+      "historical places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Fort in Jodhpur, Rajasthan, India."
+  },
+  {
+    "id": "vembanad",
+    "name": "Vembanad Lake",
+    "stateId": "32",
+    "districtId": "554",
+    "lon": 76.35,
+    "lat": 9.85,
+    "wikidata": "Q2641899",
+    "source": "https://www.wikidata.org/wiki/Q2641899",
+    "verified": "2026-12-16",
+    "categories": [
+      "lakes",
+      "green places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A lake in Kerala’s backwaters."
+  },
+  {
+    "id": "ramoji-film-city",
+    "name": "Ramoji Film City",
+    "stateId": "36",
+    "districtId": "518",
+    "lon": 78.6802,
+    "lat": 17.2523,
+    "wikidata": "Q1786944",
+    "source": "https://www.wikidata.org/wiki/Q1786944",
+    "verified": "2026-12-16",
+    "categories": [
+      "family places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Film studio in Hyderabad, India."
+  },
+  {
+    "id": "golconda",
+    "name": "Golconda Fort",
+    "stateId": "36",
+    "districtId": "507",
+    "lon": 78.4041694,
+    "lat": 17.3833361,
+    "wikidata": "Q4141623",
+    "source": "https://www.wikidata.org/wiki/Q4141623",
+    "verified": "2026-12-16",
+    "categories": [
+      "forts",
+      "historical places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Fortified citadel and former city in central Hyderabad, Telangana, India."
+  },
+  {
+    "id": "dudhsagar-falls",
+    "name": "Dudhsagar Falls",
+    "stateId": "30",
+    "districtId": "793",
+    "lon": 74.3141611,
+    "lat": 15.3127694,
+    "wikidata": "Q37545",
+    "source": "https://www.wikidata.org/wiki/Q37545",
+    "verified": "2026-12-16",
+    "categories": [
+      "waterfalls",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Tiered waterfall located on the Mandovi River in the Indian state of Goa."
+  },
+  {
+    "id": "araku-valley",
+    "name": "Araku Valley",
+    "stateId": "28",
+    "districtId": "745",
+    "lon": 82.8667,
+    "lat": 18.3333,
+    "wikidata": "Q3536505",
+    "source": "https://www.wikidata.org/wiki/Q3536505",
+    "verified": "2026-12-16",
+    "categories": [
+      "green places",
+      "mountains",
+      "hill stations",
+      "adventure",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Hill station in Andhra pradesh."
+  },
+  {
+    "id": "palolem-beach",
+    "name": "Palolem Beach",
+    "stateId": "30",
+    "districtId": "552",
+    "lon": 74.0227778,
+    "lat": 15.0088889,
+    "wikidata": "Q2048357",
+    "source": "https://www.wikidata.org/wiki/Q2048357",
+    "verified": "2026-12-16",
+    "categories": [
+      "beaches",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Village and beach in Goa, India.",
+    "locationEvidence": "https://southgoa.nic.in/places-of-interest/"
+  },
+  {
+    "id": "periyar-national-park",
+    "name": "Periyar National Park",
+    "stateId": "32",
+    "districtId": "556",
+    "lon": 77.18,
+    "lat": 9.5775,
+    "wikidata": "Q548153",
+    "source": "https://www.wikidata.org/wiki/Q548153",
+    "verified": "2026-12-16",
+    "categories": [
+      "parks",
+      "wildlife",
+      "green places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "National park and wildlife sanctuary in Kerala, India."
+  },
+  {
+    "id": "eravikulam-national-park",
+    "name": "Eravikulam National Park",
+    "stateId": "32",
+    "districtId": "556",
+    "lon": 77.083,
+    "lat": 10.2,
+    "wikidata": "Q1194252",
+    "source": "https://www.wikidata.org/wiki/Q1194252",
+    "verified": "2026-12-16",
+    "categories": [
+      "parks",
+      "wildlife",
+      "green places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "National park in India."
+  },
+  {
+    "id": "nandi-hills-india",
+    "name": "Nandi Hills",
+    "stateId": "29",
+    "districtId": "630",
+    "lon": 77.7009333,
+    "lat": 13.3862583,
+    "wikidata": "Q3518367",
+    "source": "https://www.wikidata.org/wiki/Q3518367",
+    "verified": "2026-12-16",
+    "categories": [
+      "green places",
+      "mountains",
+      "adventure",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A hilltop destination in Karnataka."
+  },
+  {
+    "id": "borra-caves",
+    "name": "Borra Caves",
+    "stateId": "28",
+    "districtId": "745",
+    "lon": 83,
+    "lat": 18.1666667,
+    "wikidata": "Q4946548",
+    "source": "https://www.wikidata.org/wiki/Q4946548",
+    "verified": "2026-12-16",
+    "categories": [
+      "adventure",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A cave system in Andhra Pradesh."
+  },
+  {
+    "id": "jaisalmer-fort",
+    "name": "Jaisalmer Fort",
+    "stateId": "8",
+    "districtId": "103",
+    "lon": 70.9126,
+    "lat": 26.9127,
+    "wikidata": "Q3634368",
+    "source": "https://www.wikidata.org/wiki/Q3634368",
+    "verified": "2026-12-16",
+    "categories": [
+      "forts",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Fort in Jaisalmer, Rajasthan, India."
+  },
+  {
+    "id": "athirappilly-falls",
+    "name": "Athirappilly Falls",
+    "stateId": "32",
+    "districtId": "566",
+    "lon": 76.5686111,
+    "lat": 10.2847222,
+    "wikidata": "Q37563",
+    "source": "https://www.wikidata.org/wiki/Q37563",
+    "verified": "2026-12-16",
+    "categories": [
+      "waterfalls",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Waterfall in Athirappilly, Thrissur, Kerala, India."
+  },
+  {
+    "id": "venkateswara-temple-tirumala",
+    "name": "Venkateswara Temple, Tirumala",
+    "stateId": "28",
+    "districtId": "752",
+    "lon": 79.3469444,
+    "lat": 13.6830556,
+    "wikidata": "Q9375937",
+    "source": "https://www.wikidata.org/wiki/Q9375937",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "tourist attractions"
+    ],
+    "description": "A hill temple near Tirupati in Andhra Pradesh."
+  },
+  {
+    "id": "brihadisvara-temple",
+    "name": "Brihadisvara Temple",
+    "stateId": "33",
+    "districtId": "586",
+    "lon": 79.1325,
+    "lat": 10.7830556,
+    "wikidata": "Q916943",
+    "source": "https://www.wikidata.org/wiki/Q916943",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "religious places",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "11th century Tamil Chola Dynasty Temple and UNESCO World Heritage Site."
+  },
+  {
+    "id": "varkala-beach",
+    "name": "Varkala Beach",
+    "stateId": "32",
+    "districtId": "565",
+    "lon": 76.7048,
+    "lat": 8.7337,
+    "wikidata": "Q7915960",
+    "source": "https://www.wikidata.org/wiki/Q7915960",
+    "verified": "2026-12-16",
+    "categories": [
+      "beaches",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Cliff beach in Trivandrum, Kerala, India."
+  },
+  {
+    "id": "hussain-sagar",
+    "name": "Hussain Sagar",
+    "stateId": "36",
+    "districtId": "507",
+    "lon": 78.47389,
+    "lat": 17.42222,
+    "wikidata": "Q3275994",
+    "source": "https://www.wikidata.org/wiki/Q3275994",
+    "verified": "2026-12-16",
+    "categories": [
+      "lakes",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Lake in Hyderabad, Telangana, India."
+  },
+  {
+    "id": "shore-temple",
+    "name": "Shore Temple",
+    "stateId": "33",
+    "districtId": "730",
+    "lon": 80.1986111,
+    "lat": 12.6163889,
+    "wikidata": "Q1144279",
+    "source": "https://www.wikidata.org/wiki/Q1144279",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "religious places",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A seaside temple at Mamallapuram in Tamil Nadu."
+  },
+  {
+    "id": "nalanda-mahavihara",
+    "name": "Nalanda Mahavihara",
+    "stateId": "10",
+    "districtId": "209",
+    "lon": 85.4438278,
+    "lat": 25.1367972,
+    "wikidata": "Q216243",
+    "source": "https://www.wikidata.org/wiki/Q216243",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Ancient Hindu-Buddhist monastery in present-day Bihar, India."
+  },
+  {
+    "id": "sarnath",
+    "name": "Sarnath",
+    "stateId": "9",
+    "districtId": "187",
+    "lon": 83.0213889,
+    "lat": 25.3811111,
+    "wikidata": "Q324394",
+    "source": "https://www.wikidata.org/wiki/Q324394",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "historical places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Town in Varanasi district, Uttar Pradesh, India."
+  },
+  {
+    "id": "indian-museum",
+    "name": "Indian Museum",
+    "stateId": "19",
+    "districtId": "315",
+    "lon": 88.3508333,
+    "lat": 22.5580556,
+    "wikidata": "Q1364900",
+    "source": "https://www.wikidata.org/wiki/Q1364900",
+    "verified": "2026-12-16",
+    "categories": [
+      "museums",
+      "family places",
+      "tourist attractions"
+    ],
+    "description": "A museum in Kolkata."
+  },
+  {
+    "id": "darjeeling-himalayan-railway",
+    "name": "Darjeeling Himalayan Railway",
+    "stateId": "19",
+    "districtId": "309",
+    "lon": 88.2672222,
+    "lat": 27.045,
+    "wikidata": "Q463874",
+    "source": "https://www.wikidata.org/wiki/Q463874",
+    "verified": "2026-12-16",
+    "categories": [
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Heritage railway between New Jalpaiguri and Darjeeling, India, also known as the Toy Train."
+  },
+  {
+    "id": "kaziranga-national-park",
+    "name": "Kaziranga National Park",
+    "stateId": "18",
+    "districtId": "288",
+    "lon": 93.35,
+    "lat": 26.6666667,
+    "wikidata": "Q192764",
+    "source": "https://www.wikidata.org/wiki/Q192764",
+    "verified": "2026-12-16",
+    "categories": [
+      "heritage sites",
+      "parks",
+      "wildlife",
+      "green places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "National park in the state of Assam, India."
+  },
+  {
+    "id": "bhimbetka-rock-shelters",
+    "name": "Bhimbetka rock shelters",
+    "stateId": "23",
+    "districtId": "421",
+    "lon": 77.6143806,
+    "lat": 22.9386333,
+    "wikidata": "Q331603",
+    "source": "https://www.wikidata.org/wiki/Q331603",
+    "verified": "2026-12-16",
+    "categories": [
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Prehistoric rock shelters in Madhya Pradesh."
+  },
+  {
+    "id": "somnath-temple",
+    "name": "Somnath Temple",
+    "stateId": "24",
+    "districtId": "675",
+    "lon": 70.4013889,
+    "lat": 20.8880278,
+    "wikidata": "Q1143887",
+    "source": "https://www.wikidata.org/wiki/Q1143887",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "tourist attractions"
+    ],
+    "description": "Shiva temple in Gujarat, India."
+  },
+  {
+    "id": "chilika-lake",
+    "name": "Chilika Lake",
+    "stateId": "21",
+    "districtId": "369",
+    "lon": 85.3166667,
+    "lat": 19.7166667,
+    "wikidata": "Q2047322",
+    "source": "https://www.wikidata.org/wiki/Q2047322",
+    "verified": "2026-12-16",
+    "categories": [
+      "lakes",
+      "wildlife",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A coastal lagoon in Odisha."
+  },
+  {
+    "id": "sabarmati-ashram",
+    "name": "Sabarmati Ashram",
+    "stateId": "24",
+    "districtId": "438",
+    "lon": 72.580833,
+    "lat": 23.06,
+    "wikidata": "Q1410702",
+    "source": "https://www.wikidata.org/wiki/Q1410702",
+    "verified": "2026-12-16",
+    "categories": [
+      "historical places",
+      "museums",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Residence of Mahatma Gandhi (1917–1930)."
+  },
+  {
+    "id": "gir-national-park",
+    "name": "Gir National Park",
+    "stateId": "24",
+    "districtId": "448",
+    "lon": 70.79667,
+    "lat": 21.13556,
+    "wikidata": "Q337028",
+    "source": "https://www.wikidata.org/wiki/Q337028",
+    "verified": "2026-12-16",
+    "categories": [
+      "parks",
+      "wildlife",
+      "green places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Forest, national park, and wildlife sanctuary in Gujarat, India."
+  },
+  {
+    "id": "howrah-bridge",
+    "name": "Howrah Bridge",
+    "stateId": "19",
+    "districtId": "315",
+    "lon": 88.34694,
+    "lat": 22.58527,
+    "wikidata": "Q739641",
+    "source": "https://www.wikidata.org/wiki/Q739641",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "historical places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Cantilever bridge in Kolkata, India."
+  },
+  {
+    "id": "kanha-tiger-reserve",
+    "name": "Kanha Tiger Reserve",
+    "stateId": "23",
+    "districtId": "415",
+    "lon": 80.645,
+    "lat": 22.2275,
+    "wikidata": "Q1480481",
+    "source": "https://www.wikidata.org/wiki/Q1480481",
+    "verified": "2026-12-16",
+    "categories": [
+      "parks",
+      "wildlife",
+      "green places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "National park in Madhya Pradesh, India."
+  },
+  {
+    "id": "ranthambore-national-park",
+    "name": "Ranthambore National Park",
+    "stateId": "8",
+    "districtId": "113",
+    "lon": 76.50257,
+    "lat": 26.01733,
+    "wikidata": "Q1466242",
+    "source": "https://www.wikidata.org/wiki/Q1466242",
+    "verified": "2026-12-16",
+    "categories": [
+      "parks",
+      "wildlife",
+      "green places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "National park in Rajasthan, India."
+  },
+  {
+    "id": "bara-imambara",
+    "name": "Bara Imambara",
+    "stateId": "9",
+    "districtId": "162",
+    "lon": 80.912885,
+    "lat": 26.869104,
+    "wikidata": "Q3630998",
+    "source": "https://www.wikidata.org/wiki/Q3630998",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "historical places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Islamic congregation hall in Lucknow, India."
+  },
+  {
+    "id": "gwalior-fort",
+    "name": "Gwalior Fort",
+    "stateId": "23",
+    "districtId": "407",
+    "lon": 78.1689,
+    "lat": 26.2303,
+    "wikidata": "Q2487545",
+    "source": "https://www.wikidata.org/wiki/Q2487545",
+    "verified": "2026-12-16",
+    "categories": [
+      "forts",
+      "historical places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Fort in Gwalior, Madhya Pradesh, India."
+  },
+  {
+    "id": "nandankanan-zoological-park",
+    "name": "Nandankanan Zoological Park",
+    "stateId": "21",
+    "districtId": "362",
+    "lon": 85.814703,
+    "lat": 20.399965,
+    "wikidata": "Q2275145",
+    "source": "https://www.wikidata.org/wiki/Q2275145",
+    "verified": "2026-12-16",
+    "categories": [
+      "parks",
+      "wildlife",
+      "green places",
+      "family places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Zoo and botanical garden in Bhubaneswar, Odisha, India."
+  },
+  {
+    "id": "chitrakote-falls",
+    "name": "Chitrakote Falls",
+    "stateId": "22",
+    "districtId": "374",
+    "lon": 81.6999778,
+    "lat": 19.2064972,
+    "wikidata": "Q38372",
+    "source": "https://www.wikidata.org/wiki/Q38372",
+    "verified": "2026-12-16",
+    "categories": [
+      "waterfalls",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Waterfall on the Indravati River in Chhattisgarh, India."
+  },
+  {
+    "id": "lake-pichola",
+    "name": "Lake Pichola",
+    "stateId": "8",
+    "districtId": "117",
+    "lon": 73.679,
+    "lat": 24.572,
+    "wikidata": "Q2723483",
+    "source": "https://www.wikidata.org/wiki/Q2723483",
+    "verified": "2026-12-16",
+    "categories": [
+      "lakes",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Lake in Udaipur city, Rajasthan, India."
+  },
+  {
+    "id": "rani-ki-vav",
+    "name": "Rani ki Vav",
+    "stateId": "24",
+    "districtId": "455",
+    "lon": 72.10162,
+    "lat": 23.85892,
+    "wikidata": "Q7293002",
+    "source": "https://www.wikidata.org/wiki/Q7293002",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "historical places",
+      "heritage sites",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Stepwell in Patan, Gujarat built during the reign of the Chaulukya king Bhima."
+  },
+  {
+    "id": "dwarkadhish-temple",
+    "name": "Dwarkadhish Temple",
+    "stateId": "24",
+    "districtId": "674",
+    "lon": 68.9675611,
+    "lat": 22.2378861,
+    "wikidata": "Q1268294",
+    "source": "https://www.wikidata.org/wiki/Q1268294",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "tourist attractions"
+    ],
+    "description": "Hindu temple in Gujarat, India."
+  },
+  {
+    "id": "dashashwamedh-ghat",
+    "name": "Dashashwamedh Ghat",
+    "stateId": "9",
+    "districtId": "187",
+    "lon": 83.0103364,
+    "lat": 25.3071689,
+    "wikidata": "Q3630402",
+    "source": "https://www.wikidata.org/wiki/Q3630402",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Ghat of the Ganges, in Varanasi, Uttar Pradesh, India."
+  },
+  {
+    "id": "hundru-falls",
+    "name": "Hundru Falls",
+    "stateId": "20",
+    "districtId": "339",
+    "lon": 85.65,
+    "lat": 23.45,
+    "wikidata": "Q3694612",
+    "source": "https://www.wikidata.org/wiki/Q3694612",
+    "verified": "2026-12-16",
+    "categories": [
+      "waterfalls",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Waterfall on the Subarnarekha River in Jharkhand, India."
+  },
+  {
+    "id": "surya-temple-ranchi",
+    "name": "Surya Temple, Ranchi",
+    "stateId": "20",
+    "districtId": "339",
+    "lon": 85.5616667,
+    "lat": 23.1816667,
+    "wikidata": "Q98736649",
+    "source": "https://www.wikidata.org/wiki/Q98736649",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "tourist attractions"
+    ],
+    "description": "Surya temple in Ranchi, Jharkhand, India."
+  },
+  {
+    "id": "jim-corbett-national-park",
+    "name": "Jim Corbett National Park",
+    "stateId": "5",
+    "districtId": "52",
+    "lon": 78.9333333,
+    "lat": 29.5333333,
+    "wikidata": "Q949297",
+    "source": "https://www.wikidata.org/wiki/Q949297",
+    "verified": "2026-12-16",
+    "categories": [
+      "parks",
+      "wildlife",
+      "green places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A wildlife reserve in Uttarakhand."
+  },
+  {
+    "id": "loktak-lake",
+    "name": "Loktak Lake",
+    "stateId": "14",
+    "districtId": "252",
+    "lon": 93.7833333,
+    "lat": 24.55,
+    "wikidata": "Q2995601",
+    "source": "https://www.wikidata.org/wiki/Q2995601",
+    "verified": "2026-12-16",
+    "categories": [
+      "lakes",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A lake in Manipur."
+  },
+  {
+    "id": "valley-of-flowers-national-park",
+    "name": "Valley of Flowers National Park",
+    "stateId": "5",
+    "districtId": "47",
+    "lon": 79.6175,
+    "lat": 30.73,
+    "wikidata": "Q605897",
+    "source": "https://www.wikidata.org/wiki/Q605897",
+    "verified": "2026-12-16",
+    "categories": [
+      "heritage sites",
+      "parks",
+      "green places",
+      "mountains",
+      "adventure",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "National park in Uttarakhand, India."
+  },
+  {
+    "id": "rohtang-pass",
+    "name": "Rohtang Pass",
+    "stateId": "2",
+    "districtId": "21",
+    "lon": 77.2463889,
+    "lat": 32.3713889,
+    "wikidata": "Q633415",
+    "source": "https://www.wikidata.org/wiki/Q633415",
+    "verified": "2026-12-16",
+    "categories": [
+      "mountains",
+      "adventure",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A high mountain pass in Himachal Pradesh."
+  },
+  {
+    "id": "rumtek-monastery",
+    "name": "Rumtek Monastery",
+    "stateId": "11",
+    "districtId": "225",
+    "lon": 88.5613889,
+    "lat": 27.2886111,
+    "wikidata": "Q1546234",
+    "source": "https://www.wikidata.org/wiki/Q1546234",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A Buddhist monastery in Sikkim."
+  },
+  {
+    "id": "lake-tsomgo",
+    "name": "Lake Tsomgo",
+    "stateId": "11",
+    "districtId": "225",
+    "lon": 88.7638889,
+    "lat": 27.3752778,
+    "wikidata": "Q542864",
+    "source": "https://www.wikidata.org/wiki/Q542864",
+    "verified": "2026-12-16",
+    "categories": [
+      "lakes",
+      "mountains",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Glacial lake in Sikkim, India."
+  },
+  {
+    "id": "kamakhya-temple",
+    "name": "Kamakhya Temple",
+    "stateId": "18",
+    "districtId": "618",
+    "lon": 91.705509,
+    "lat": 26.166426,
+    "wikidata": "Q3629418",
+    "source": "https://www.wikidata.org/wiki/Q3629418",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "tourist attractions"
+    ],
+    "description": "Hindu temple in Assam, India."
+  },
+  {
+    "id": "dal-lake",
+    "name": "Dal Lake",
+    "stateId": "1",
+    "districtId": "13",
+    "lon": 74.87,
+    "lat": 34.12,
+    "wikidata": "Q325391",
+    "source": "https://www.wikidata.org/wiki/Q325391",
+    "verified": "2026-12-16",
+    "categories": [
+      "lakes",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Lake in Srinagar, Jammu and Kashmir, India."
+  },
+  {
+    "id": "sukhna-lake",
+    "name": "Sukhna Lake",
+    "stateId": "4",
+    "districtId": "44",
+    "lon": 76.8189423,
+    "lat": 30.7402883,
+    "wikidata": "Q7333197",
+    "source": "https://www.wikidata.org/wiki/Q7333197",
+    "verified": "2026-12-16",
+    "categories": [
+      "lakes",
+      "family places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Reservoir in Chandigarh, India."
+  },
+  {
+    "id": "shalimar-bagh-srinagar",
+    "name": "Shalimar Bagh, Srinagar",
+    "stateId": "1",
+    "districtId": "13",
+    "lon": 74.8730556,
+    "lat": 34.1497222,
+    "wikidata": "Q851242",
+    "source": "https://www.wikidata.org/wiki/Q851242",
+    "verified": "2026-12-16",
+    "categories": [
+      "historical places",
+      "gardens",
+      "green places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Mughal garden in Srinagar, Kashmir."
+  },
+  {
+    "id": "sultanpur-national-park",
+    "name": "Sultanpur National Park",
+    "stateId": "6",
+    "districtId": "62",
+    "lon": 76.8899,
+    "lat": 28.4623,
+    "wikidata": "Q2985097",
+    "source": "https://www.wikidata.org/wiki/Q2985097",
+    "verified": "2026-12-16",
+    "categories": [
+      "parks",
+      "wildlife",
+      "green places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Wildlife national park in Haryana, India."
+  },
+  {
+    "id": "the-ridge-shimla",
+    "name": "The Ridge, Shimla",
+    "stateId": "2",
+    "districtId": "23",
+    "lon": 77.174,
+    "lat": 31.1049,
+    "wikidata": "Q7760714",
+    "source": "https://www.wikidata.org/wiki/Q7760714",
+    "verified": "2026-12-16",
+    "categories": [
+      "mountains",
+      "hill stations",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "An open square on the ridge above Shimla."
+  },
+  {
+    "id": "hidimba-devi-temple",
+    "name": "Hidimba Devi Temple",
+    "stateId": "2",
+    "districtId": "20",
+    "lon": 77.1805,
+    "lat": 32.24803,
+    "wikidata": "Q15223867",
+    "source": "https://www.wikidata.org/wiki/Q15223867",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "16th-century wooden temple for Hindu goddess in Himachal Pradesh India."
+  },
+  {
+    "id": "umananda-temple",
+    "name": "Umananda Temple",
+    "stateId": "18",
+    "districtId": "618",
+    "lon": 91.7454,
+    "lat": 26.1966,
+    "wikidata": "Q7881086",
+    "source": "https://www.wikidata.org/wiki/Q7881086",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "tourist attractions"
+    ],
+    "description": "Temple in Assam, India."
+  },
+  {
+    "id": "ujjayanta-palace",
+    "name": "Ujjayanta Palace",
+    "stateId": "16",
+    "districtId": "272",
+    "lon": 91.282,
+    "lat": 23.837,
+    "wikidata": "Q3360963",
+    "source": "https://www.wikidata.org/wiki/Q3360963",
+    "verified": "2026-12-16",
+    "categories": [
+      "palaces",
+      "historical places",
+      "museums",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "State museum in Tripura, India."
+  },
+  {
+    "id": "thikse-monastery",
+    "name": "Thikse Monastery",
+    "stateId": "37",
+    "districtId": "9",
+    "lon": 77.6666667,
+    "lat": 34.0563889,
+    "wikidata": "Q867066",
+    "source": "https://www.wikidata.org/wiki/Q867066",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A Buddhist monastery in Ladakh."
+  },
+  {
+    "id": "nohkalikai-falls",
+    "name": "Nohkalikai Falls",
+    "stateId": "17",
+    "districtId": "274",
+    "lon": 91.6866806,
+    "lat": 25.2755194,
+    "wikidata": "Q3631209",
+    "source": "https://www.wikidata.org/wiki/Q3631209",
+    "verified": "2026-12-16",
+    "categories": [
+      "waterfalls",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Waterfall in Meghalaya, India."
+  },
+  {
+    "id": "dzukou-valley",
+    "name": "Dzukou Valley",
+    "stateId": "14",
+    "districtId": "257",
+    "lon": 94.067024,
+    "lat": 25.553479,
+    "wikidata": "Q5320060",
+    "source": "https://www.wikidata.org/wiki/Q5320060",
+    "verified": "2026-12-16",
+    "categories": [
+      "green places",
+      "mountains",
+      "adventure",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Valley on the Manipur-Nagaland border in India."
+  },
+  {
+    "id": "nainital-lake",
+    "name": "Nainital Lake",
+    "stateId": "5",
+    "districtId": "51",
+    "lon": 79.4575,
+    "lat": 29.3875,
+    "wikidata": "Q7353282",
+    "source": "https://www.wikidata.org/wiki/Q7353282",
+    "verified": "2026-12-16",
+    "categories": [
+      "lakes",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Lake in the city of nainital."
+  },
+  {
+    "id": "tawang-monastery",
+    "name": "Tawang Monastery",
+    "stateId": "12",
+    "districtId": "238",
+    "lon": 91.8575,
+    "lat": 27.5863889,
+    "wikidata": "Q3349882",
+    "source": "https://www.wikidata.org/wiki/Q3349882",
+    "verified": "2026-12-16",
+    "categories": [
+      "religious places",
+      "mountains",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Buddhist monastery in Arunachal Pradesh, India."
+  },
+  {
+    "id": "rock-garden-of-chandigarh",
+    "name": "Rock Garden of Chandigarh",
+    "stateId": "4",
+    "districtId": "44",
+    "lon": 76.807,
+    "lat": 30.752,
+    "wikidata": "Q3041915",
+    "source": "https://www.wikidata.org/wiki/Q3041915",
+    "verified": "2026-12-16",
+    "categories": [
+      "gardens",
+      "family places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Sculpture garden in Chandigarh, India."
+  },
+  {
+    "id": "shanti-stupa-ladakh",
+    "name": "Shanti Stupa, Ladakh",
+    "stateId": "37",
+    "districtId": "9",
+    "lon": 77.5747222,
+    "lat": 34.1736111,
+    "wikidata": "Q2090440",
+    "source": "https://www.wikidata.org/wiki/Q2090440",
+    "verified": "2026-12-16",
+    "categories": [
+      "monuments",
+      "religious places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A hilltop stupa in Leh."
+  },
+  {
+    "id": "vantawng-falls",
+    "name": "Vantawng Falls",
+    "stateId": "15",
+    "districtId": "268",
+    "lon": 92.7624611,
+    "lat": 23.2569194,
+    "wikidata": "Q38386",
+    "source": "https://www.wikidata.org/wiki/Q38386",
+    "verified": "2026-12-16",
+    "categories": [
+      "waterfalls",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A waterfall in Mizoram."
+  },
+  {
+    "id": "kohima-war-cemetery",
+    "name": "Kohima War Cemetery",
+    "stateId": "13",
+    "districtId": "245",
+    "lon": 94.10373,
+    "lat": 25.66736,
+    "wikidata": "Q19841008",
+    "source": "https://www.wikidata.org/wiki/Q19841008",
+    "verified": "2026-12-16",
+    "categories": [
+      "historical places",
+      "tourist attractions"
+    ],
+    "description": "Commonwealth War Graves Commission maintained cemetery in India."
+  },
+  {
+    "id": "elephant-falls",
+    "name": "Elephant Falls",
+    "stateId": "17",
+    "districtId": "274",
+    "lon": 91.8225,
+    "lat": 25.5361,
+    "wikidata": "Q85758968",
+    "source": "https://www.wikidata.org/wiki/Q85758968",
+    "verified": "2026-12-16",
+    "categories": [
+      "waterfalls",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Waterfall in Shillong, Meghalaya, India."
+  },
+  {
+    "id": "cellular-jail",
+    "name": "Cellular Jail",
+    "stateId": "35",
+    "districtId": "602",
+    "lon": 92.748,
+    "lat": 11.675,
+    "wikidata": "Q3345501",
+    "source": "https://www.wikidata.org/wiki/Q3345501",
+    "verified": "2026-12-16",
+    "categories": [
+      "historical places",
+      "museums",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "Colonial prison in India."
+  },
+  {
+    "id": "havelock-island",
+    "name": "Swaraj Dweep (Havelock Island)",
+    "stateId": "35",
+    "districtId": "602",
+    "lon": 93,
+    "lat": 11.9666667,
+    "wikidata": "Q1591501",
+    "source": "https://www.wikidata.org/wiki/Q1591501",
+    "verified": "2026-12-16",
+    "categories": [
+      "beaches",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "An island in the Andaman archipelago."
+  },
+  {
+    "id": "agatti-island",
+    "name": "Agatti Island",
+    "stateId": "31",
+    "districtId": "553",
+    "lon": 72.1972222,
+    "lat": 10.8666667,
+    "wikidata": "Q2370885",
+    "source": "https://www.wikidata.org/wiki/Q2370885",
+    "verified": "2026-12-16",
+    "categories": [
+      "beaches",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A coral island in Lakshadweep."
+  },
+  {
+    "id": "diu-fortress",
+    "name": "Diu Fort",
+    "stateId": "38",
+    "districtId": "464",
+    "lon": 70.996031,
+    "lat": 20.714789,
+    "wikidata": "Q5283746",
+    "source": "https://www.wikidata.org/wiki/Q5283746",
+    "verified": "2026-12-16",
+    "categories": [
+      "forts",
+      "historical places",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A coastal fort in Diu."
+  },
+  {
+    "id": "promenade-beach",
+    "name": "Promenade Beach",
+    "stateId": "34",
+    "districtId": "600",
+    "lon": 79.8358,
+    "lat": 11.9325,
+    "wikidata": "Q16898816",
+    "source": "https://www.wikidata.org/wiki/Q16898816",
+    "verified": "2026-12-16",
+    "categories": [
+      "beaches",
+      "tourist attractions",
+      "photography"
+    ],
+    "description": "A seafront promenade in Puducherry."
+  }
+]

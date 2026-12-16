@@ -1,0 +1,739 @@
+.hero {
+  height: 100svh;
+  min-height: 625px;
+  position: relative;
+  isolation: isolate;
+  background: #141312;
+  transition: opacity 0.4s;
+}
+.leaving {
+  opacity: 0.05;
+}
+.environment,
+.sky,
+.stars,
+.light,
+.vignette {
+  position: absolute;
+  inset: 0;
+}
+.environment {
+  overflow: hidden;
+  z-index: -1;
+  --sky: #e8a15f;
+  --grade: brightness(0.78) saturate(0.84) contrast(1.08);
+  --cloud: saturate(0.76) brightness(1.14);
+  --mist: 0.18;
+  --shine: 0.6;
+  background: #100f0c;
+}
+.sky {
+  background: linear-gradient(transparent 48%, #121715 77%), var(--sky);
+  transition: background-color 3s;
+}
+.environment.morning {
+  --sky: #5593be;
+  --grade: saturate(0.63) brightness(1.14) hue-rotate(8deg);
+  --cloud: grayscale(1) brightness(1.8) contrast(0.83);
+  --mist: 0.32;
+  --shine: 0.18;
+}
+.environment.night {
+  --sky: #07162d;
+  --grade: grayscale(0.94) sepia(0.4) hue-rotate(165deg) brightness(0.69)
+    contrast(1.18);
+  --cloud: grayscale(1) sepia(0.8) hue-rotate(171deg) saturate(2)
+    brightness(0.65);
+  --mist: 0.16;
+  --shine: 0;
+}
+.cloudBox {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  filter: var(--cloud);
+  transition: filter 3s;
+}
+.economy .near {
+  display: none;
+}
+.economy .mid {
+  mix-blend-mode: normal;
+  opacity: 0.09;
+}
+.economy .cloud.mid i {
+  background-image: url(/scenes/clouds-small.webp);
+}
+.cloud {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 400%;
+  height: 71%;
+  display: flex;
+  animation: drift 280s linear infinite;
+  will-change: transform;
+  transition:
+    filter 3s,
+    opacity 3s;
+}
+.cloud i {
+  display: block;
+  width: 25%;
+  height: 100%;
+  background: url(/scenes/clouds.webp) center/100% 100% no-repeat;
+}
+.cloud i:nth-child(even) {
+  transform: scaleX(-1);
+}
+.cloud.mid {
+  height: 66%;
+  opacity: var(--mist);
+  animation: drift 180s linear infinite;
+  animation-delay: -75s;
+  mix-blend-mode: screen;
+}
+.cloud.near {
+  opacity: 0.14;
+  height: 54%;
+  mask-image: linear-gradient(black, transparent);
+  animation: drift 128s linear infinite;
+  animation-delay: -35s;
+}
+.morning .cloudBox,
+.morning .mid,
+.morning .near {
+  mix-blend-mode: screen;
+}
+.night .far {
+  opacity: 0.62;
+}
+.morning .vignette {
+  box-shadow: inset 0 115px 135px -58px #0008;
+}
+@keyframes drift {
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+.paused * {
+  animation-play-state: paused !important;
+}
+.light {
+  background: radial-gradient(
+    ellipse 42% 50% at 86% 49%,
+    #ffb344a1,
+    transparent 92%
+  );
+  opacity: var(--shine);
+  transition: opacity 3s;
+}
+.stars,
+.moon {
+  opacity: 0;
+  transition: opacity 3s;
+}
+.night .stars,
+.night .moon {
+  opacity: 1;
+}
+.night .moon {
+  z-index: 1;
+  opacity: 0.74;
+}
+.stars {
+  background:
+    radial-gradient(1.4px 1.4px at 42% 62%, white, transparent) 0 0/157px 121px,
+    radial-gradient(1px 1px at 32% 48%, white, transparent) 0 0/84px 83px,
+    radial-gradient(1px 1px at 51% 58%, white, transparent) 0 0/69px 47px;
+  animation: glint 8s ease-in-out alternate infinite;
+}
+@keyframes glint {
+  to {
+    filter: brightness(0.63);
+  }
+}
+.moon {
+  position: absolute;
+  left: 69%;
+  top: 23%;
+  width: 3vw;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #f5f8ff;
+  box-shadow:
+    0 0 16px 8px #f3fcff5e,
+    0 0 90px 56px #85c2f373;
+}
+.land {
+  height: auto;
+  position: absolute;
+  width: min(100%, 152svh);
+  max-width: none;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 9%;
+  filter: var(--grade);
+  transition: filter 3s;
+  mask-image: linear-gradient(0deg, transparent, #000 6%);
+  z-index: 1;
+}
+.alternate {
+  width: 100%;
+  height: 100%;
+  bottom: 0;
+  object-fit: cover;
+  mask-image: linear-gradient(transparent, #000 28%);
+  animation: appear 0.9s;
+}
+.vignette {
+  z-index: 2;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(5, 10, 14, 0.54),
+      transparent 26%,
+      transparent 53%,
+      rgba(6, 9, 9, 0.42) 72%,
+      #070b0dda 91%,
+      #06090b 100%
+    ),
+    linear-gradient(
+      90deg,
+      rgba(4, 10, 11, 0.76),
+      rgba(6, 11, 14, 0.42) 23%,
+      transparent 46%,
+      transparent 77%,
+      #0b11162b
+    ),
+    radial-gradient(ellipse, transparent 49%, #060a0e61);
+}
+.frame {
+  position: absolute;
+  inset: var(--y) var(--x);
+  border: 1.5px solid #fffde5ba;
+  border-radius: clamp(27px, 3.4vw, 58px);
+  box-shadow:
+    0 0 5px #fff6e325,
+    inset 0 0 4px #fff6e344;
+  --in: 4.1vw;
+}
+.story {
+  position: absolute;
+  left: var(--in);
+  top: 48%;
+  transform: translateY(-44%);
+  text-shadow: 0 2px 12px #0003;
+}
+.greeting {
+  font-size: clamp(12px, 1vw, 17px);
+  font-weight: 550;
+  letter-spacing: 0.055em;
+  margin-bottom: 1.4em;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 29vw;
+  overflow-wrap: anywhere;
+}
+.greeting:before {
+  content: "";
+  width: 32px;
+  height: 1px;
+  background: #fed6a0;
+}
+.story h1 {
+  font: 700 clamp(42px, 4.24vw, 9vh)/1.055 var(--heading);
+  letter-spacing: 0.002em;
+  margin: 0 0 0.5em;
+}
+.story h1 span {
+  display: block;
+  animation: rise 0.8s both;
+}
+.story h1 span + span {
+  animation-delay: 0.1s;
+}
+.watch,
+.explore,
+.landmark,
+header.onHero {
+  animation: appear 0.9s both;
+}
+.watch {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-weight: 750;
+  font-size: clamp(10px, 0.82vw, 14px);
+  margin: 0 0 3.4vh;
+}
+.watch span {
+  border-radius: 50%;
+  border: 1px solid #fffce5ce;
+  display: grid;
+  place-items: center;
+  width: clamp(43px, 3.6vw, 64px);
+  aspect-ratio: 1;
+  transition: background 0.3s;
+}
+.watch svg {
+  margin-left: 3px;
+}
+.watch:hover span {
+  background: #ffffff42;
+}
+.landmark {
+  position: absolute;
+  bottom: 17%;
+  right: calc(var(--in) + 3vw);
+  background: linear-gradient(125deg, #1718159c, #110f0fc4);
+  width: clamp(245px, 20.6vw, 367px);
+  border: 1px solid #fff2;
+  backdrop-filter: blur(14px);
+  padding: clamp(18px, 1.6vw, 32px);
+  border-radius: 15px;
+}
+.landmark h2 {
+  margin: 0 0 8px;
+  font: 640 clamp(17px, 1.34vw, 26px) var(--heading);
+  text-transform: uppercase;
+  letter-spacing: 0.035em;
+}
+.loc {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #f3d8ae;
+  font-size: clamp(9px, 0.67vw, 13px);
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  font-weight: 700;
+}
+.landmark p {
+  font-size: clamp(12px, 0.89vw, 16px);
+  line-height: 1.65;
+  color: #f3eee8;
+  margin: 1em 0;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+.landmark a {
+  font-size: clamp(11px, 0.82vw, 15px);
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+.landmark a:hover {
+  color: var(--teal);
+}
+.pager {
+  position: absolute;
+  right: calc(var(--in) - 18px);
+  bottom: 16%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  font: 600 14px var(--heading);
+  gap: 10px;
+  text-shadow: 0 1px 6px #000;
+}
+.pager button {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 32px;
+}
+.track {
+  display: flex;
+  flex-direction: column;
+  height: 15vh;
+}
+.track button {
+  height: 25%;
+}
+.track button:before {
+  content: "";
+  height: 100%;
+  width: 3px;
+  background: #fff5;
+}
+.track [aria-pressed="true"]:before,
+.track button:hover:before {
+  background: #fff;
+}
+.base {
+  position: absolute;
+  left: var(--in);
+  right: var(--in);
+  bottom: 0;
+  border-top: 1px solid #fff5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 12.5%;
+}
+.sound {
+  white-space: nowrap;
+}
+.controlGroup,
+.sound,
+.modes,
+.figures {
+  display: flex;
+  align-items: center;
+}
+.sound,
+.zone {
+  gap: 10px;
+  font-size: 10px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  font-weight: 650;
+}
+.sound {
+  margin-right: 2.6vw;
+}
+.modes {
+  border: 1px solid #fff4;
+  border-radius: 40px;
+  padding: 3px;
+  gap: 1px;
+}
+.modes button {
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  color: #fffe;
+}
+.modes [aria-pressed="true"] {
+  background: #fff2;
+  color: #ffda9d;
+}
+.zone {
+  margin-left: 12px;
+}
+.figures > div {
+  display: grid;
+  gap: 4px;
+  padding: 0 clamp(16px, 2.45vw, 55px);
+  border-right: 1px solid #fff3;
+}
+.figures > div:last-child {
+  border: none;
+  padding-right: 0;
+}
+.figures strong {
+  font: 600 clamp(23px, 2vw, 40px)/1.1 var(--heading);
+}
+.figures span {
+  font-size: clamp(9px, 0.69vw, 13px);
+  font-weight: 650;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #fffc;
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}
+.film {
+  aspect-ratio: 16/9;
+  position: relative;
+  overflow: hidden;
+}
+.film img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1.3s;
+}
+.film .shown {
+  opacity: 1;
+  animation: zoom 8s linear both;
+}
+@keyframes zoom {
+  to {
+    transform: scale(1.08);
+  }
+}
+.filmText {
+  position: absolute;
+  inset: auto 0 0;
+  background: linear-gradient(transparent, #000c);
+  padding: 6%;
+}
+.filmText .row input {
+  flex: 1;
+  accent-color: var(--teal);
+}
+@media (min-aspect-ratio: 152/100) {
+  .land:not(.alternate) {
+    mask-image:
+      linear-gradient(90deg, transparent, black 10%, black 90%, transparent),
+      linear-gradient(0deg, transparent, black 7%);
+    mask-composite: intersect;
+  }
+  .environment:after {
+    content: "";
+    position: absolute;
+    inset: 50% 0 0;
+    background: linear-gradient(transparent, #10160f 35%, #0b1010);
+  }
+  .land {
+    z-index: 1;
+  }
+}
+@media (max-aspect-ratio: 143/100) {
+  .land:not(.alternate) {
+    width: 150svh;
+  }
+  .story h1 {
+    font-size: 4.3vw;
+  }
+  .story {
+    left: 3.3vw;
+  }
+}
+@media (max-width: 1100px) {
+  .frame {
+    --in: 3.5vw;
+  }
+  .sound span {
+    display: none;
+  }
+  .landmark {
+    right: 8vw;
+  }
+  .story h1 {
+    font-size: 4.6vw;
+  }
+  .modes button {
+    width: 31px;
+    height: 31px;
+  }
+}
+@media (max-width: 900px) {
+  .zone {
+    display: none;
+  }
+  .landmark {
+    width: 226px;
+  }
+  .figures > div {
+    padding: 0 1.6vw;
+  }
+  .sound {
+    margin-right: 12px;
+  }
+  .figures span {
+    letter-spacing: 0.04em;
+  }
+}
+@media (max-width: 730px), (max-aspect-ratio: 1/1) {
+  .hero {
+    min-height: 700px;
+    height: max(100svh, 700px);
+    margin-bottom: 245px;
+  }
+  .frame {
+    --in: 5.4vw;
+  }
+  .land:not(.alternate) {
+    width: max(100vw, 104svh, 740px);
+    bottom: 29%;
+    mask-image: linear-gradient(0deg, transparent, black 10%);
+  }
+  .environment {
+    background: #091011;
+  }
+  .cloud {
+    height: 58%;
+    width: 680%;
+  }
+  .cloud.mid {
+    height: 49%;
+  }
+  .cloud.near {
+    height: 39%;
+  }
+  .sky {
+    background-image: linear-gradient(transparent 46%, #091011 63%);
+  }
+  .vignette {
+    background:
+      linear-gradient(
+        180deg,
+        #050b11b0,
+        transparent 30%,
+        transparent 49%,
+        #07111258 59%,
+        #070c10d9 72%,
+        #091011 96%
+      ),
+      linear-gradient(90deg, #0003, transparent 80%);
+  }
+  .moon {
+    left: 79%;
+    width: 7vw;
+    top: 16%;
+  }
+  .story {
+    top: auto;
+    bottom: 11.8%;
+    transform: none;
+    left: var(--in);
+    width: calc(100% - var(--in) * 2);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+  }
+  .story h1 {
+    font-size: clamp(36px, 9.3vw, 60px);
+    width: 100%;
+    margin: 0;
+  }
+  .greeting {
+    width: 100%;
+    font-size: 12px;
+    max-width: none;
+    margin: 0;
+  }
+  .watch {
+    margin: 0;
+    order: 3;
+    font-size: 9px;
+    letter-spacing: 0.05em;
+    gap: 7px;
+  }
+  .watch span {
+    width: 33px;
+  }
+  .watch svg {
+    width: 16px;
+  }
+  .story .primary {
+    font-size: 10px;
+    gap: 9px;
+    padding: 0 15px;
+    min-height: 44px;
+  }
+  .pager {
+    right: 0;
+    bottom: 21%;
+    font-size: 11px;
+    gap: 2px;
+  }
+  .pager svg {
+    width: 17px;
+  }
+  .track {
+    height: 64px;
+  }
+  .base {
+    height: 9.3%;
+  }
+  .controlGroup {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .sound span,
+  .zone {
+    display: block;
+  }
+  .sound {
+    font-size: 9px;
+    margin: 0;
+  }
+  .modes button {
+    height: 30px;
+    width: 30px;
+  }
+  .zone {
+    font-size: 9px;
+    margin: 0;
+  }
+  .landmark {
+    width: 100%;
+    left: 0;
+    right: 0;
+    bottom: auto;
+    top: calc(100% + var(--y) + 5px);
+    background: #152121;
+    padding: 16px 19px;
+  }
+  .landmark p {
+    margin: 8px 0;
+    -webkit-line-clamp: 2;
+  }
+  .figures {
+    position: absolute;
+    left: -3vw;
+    right: -3vw;
+    top: calc(100% + var(--y) + 190px);
+    justify-content: space-evenly;
+  }
+  .figures strong {
+    font-size: 19px;
+  }
+  .figures span {
+    font-size: 8px;
+  }
+  .figures > div {
+    padding: 0 2vw;
+  }
+  .film {
+    aspect-ratio: 4/5;
+  }
+}
+@media (max-width: 600px) {
+  .cloud i {
+    background-image: url(/scenes/clouds-small.webp);
+  }
+}
+@media (max-width: 380px) {
+  .story {
+    gap: 11px;
+  }
+  .story .primary {
+    padding: 0 11px;
+    font-size: 9px;
+  }
+  .watch {
+    font-size: 8px;
+  }
+  .sound span {
+    display: none;
+  }
+}
+@media (max-height: 624px) and (min-width: 731px) {
+  .land:not(.alternate) {
+    width: 920px;
+  }
+  .story h1 {
+    font-size: 42px;
+  }
+  .landmark {
+    padding: 14px;
+  }
+  .track {
+    height: 90px;
+  }
+}

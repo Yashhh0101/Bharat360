@@ -1,0 +1,791 @@
+﻿state,stateId,district,districtId,hasBoundary,places
+Telangana,36,Adilabad,501,True,10
+Madhya Pradesh,23,Agar-Malwa,667,True,2
+Uttar Pradesh,9,Agra,118,True,44
+Maharashtra,27,Ahilyanagar,466,True,34
+Gujarat,24,Ahmedabad,438,True,67
+Mizoram,15,Aizawl,261,True,10
+Rajasthan,8,Ajmer,86,True,35
+Maharashtra,27,Akola,467,True,18
+Kerala,32,Alappuzha,554,True,39
+Uttar Pradesh,9,Aligarh,119,True,25
+West Bengal,19,Alipurduar,664,True,25
+Madhya Pradesh,23,Alirajpur,639,True,2
+Andhra Pradesh,28,Alluri Sitharama Raju,745,True,13
+Uttarakhand,5,Almora,45,True,21
+Rajasthan,8,Alwar,87,True,26
+Haryana,6,Ambala,58,True,20
+Uttar Pradesh,9,Ambedkar Nagar,121,True,2
+Uttar Pradesh,9,Amethi,640,True,0
+Maharashtra,27,Amravati,468,True,24
+Gujarat,24,Amreli,439,True,15
+Punjab,3,Amritsar,27,True,42
+Uttar Pradesh,9,Amroha,154,True,9
+Andhra Pradesh,28,Anakapalli,744,True,21
+Gujarat,24,Anand,440,True,24
+Andhra Pradesh,28,Ananthapuramu,502,True,16
+Jammu and Kashmir,1,Anantnag,1,True,17
+Arunachal Pradesh,12,Anjaw,628,True,0
+Andhra Pradesh,28,Annamayya,753,True,11
+Odisha,21,Anugola,344,True,7
+Madhya Pradesh,23,Anuppur,390,True,5
+Bihar,10,Araria,188,True,10
+Tamil Nadu,33,Ariyalur,610,True,3
+Gujarat,24,Arvalli,672,True,9
+Bihar,10,Arwal,611,True,1
+Madhya Pradesh,23,Ashoknagar,391,True,6
+Uttar Pradesh,9,Auraiya,122,True,0
+Bihar,10,Aurangabad,189,True,8
+Uttar Pradesh,9,Ayodhya,140,True,14
+Uttar Pradesh,9,Azamgarh,123,True,7
+Karnataka,29,Bagalkote,524,True,13
+Uttarakhand,5,Bageshwar,46,True,9
+Uttar Pradesh,9,Baghpat,124,True,3
+Uttar Pradesh,9,Bahraich,125,True,6
+Assam,18,Bajali,739,True,3
+Assam,18,Baksa,616,True,6
+Madhya Pradesh,23,Balaghat,392,True,12
+Odisha,21,Balangir,345,True,13
+Odisha,21,Baleshwar,346,True,28
+Karnataka,29,Ballari,528,True,14
+Uttar Pradesh,9,Ballia,126,True,8
+Chhattisgarh,22,Balod,646,True,2
+Chhattisgarh,22,Balodabazar-Bhatapara,644,True,5
+Rajasthan,8,Balotra,775,True,4
+Uttar Pradesh,9,Balrampur,127,True,5
+Chhattisgarh,22,Balrampur-Ramanujganj,649,True,3
+Gujarat,24,Banas Kantha,441,True,13
+Uttar Pradesh,9,Banda,128,True,6
+Jammu and Kashmir,1,Bandipora,623,True,7
+Bihar,10,Banka,190,True,4
+West Bengal,19,Bankura,305,True,12
+Rajasthan,8,Banswara,88,True,12
+Andhra Pradesh,28,Bapatla,750,True,11
+Uttar Pradesh,9,Bara Banki,129,True,6
+Odisha,21,Baragada,347,True,7
+Jammu and Kashmir,1,Baramulla,3,True,17
+Rajasthan,8,Baran,89,True,4
+Uttar Pradesh,9,Bareilly,130,True,23
+Rajasthan,8,Barmer,90,True,6
+Punjab,3,Barnala,605,True,10
+Assam,18,Barpeta,280,True,5
+Madhya Pradesh,23,Barwani,393,True,6
+Chhattisgarh,22,Bastar,374,True,13
+Uttar Pradesh,9,Basti,131,True,12
+Punjab,3,Bathinda,28,True,26
+Rajasthan,8,Beawar,774,True,4
+Maharashtra,27,Beed,470,True,11
+Bihar,10,Begusarai,191,True,10
+Karnataka,29,Belagavi,527,True,31
+Chhattisgarh,22,Bemetara,650,True,1
+Karnataka,29,Bengaluru Rural,526,True,24
+Karnataka,29,Bengaluru South,631,True,22
+Karnataka,29,Bengaluru Urban,525,True,98
+Madhya Pradesh,23,Betul,394,True,12
+Uttar Pradesh,9,Bhadohi,179,True,2
+Telangana,36,Bhadradri Kothagudem,690,True,5
+Odisha,21,Bhadrak,348,True,4
+Bihar,10,Bhagalpur,192,True,13
+Maharashtra,27,Bhandara,471,True,5
+Rajasthan,8,Bharatpur,91,True,13
+Gujarat,24,Bharuch,442,True,17
+Gujarat,24,Bhavnagar,443,True,32
+Rajasthan,8,Bhilwara,92,True,24
+Madhya Pradesh,23,Bhind,395,True,3
+Haryana,6,Bhiwani,59,True,21
+Bihar,10,Bhojpur,193,True,12
+Madhya Pradesh,23,Bhopal,396,True,56
+Arunachal Pradesh,12,Bichom,787,True,0
+Karnataka,29,Bidar,529,True,15
+Chhattisgarh,22,Bijapur,636,True,4
+Uttar Pradesh,9,Bijnor,132,True,17
+Rajasthan,8,Bikaner,93,True,26
+Chhattisgarh,22,Bilaspur,375,True,22
+Himachal Pradesh,2,Bilaspur,15,True,8
+West Bengal,19,Birbhum,307,True,18
+Manipur,14,Bishnupur,252,True,5
+Assam,18,Biswanath,705,True,3
+Jharkhand,20,Bokaro,322,True,16
+Assam,18,Bongaigaon,281,True,6
+Gujarat,24,Botad,676,True,7
+Odisha,21,Boudh,349,True,3
+Uttar Pradesh,9,Budaun,133,True,7
+Jammu and Kashmir,1,Budgam,2,True,4
+Uttar Pradesh,9,Bulandshahr,134,True,16
+Maharashtra,27,Buldhana,472,True,9
+Rajasthan,8,Bundi,94,True,15
+Madhya Pradesh,23,Burhanpur,397,True,13
+Bihar,10,Buxar,194,True,3
+Assam,18,Cachar,282,True,14
+Delhi,7,Central,77,True,34
+Delhi,7,Central North,796,True,37
+Karnataka,29,Chamarajanagar,531,True,13
+Himachal Pradesh,2,Chamba,16,True,29
+Uttarakhand,5,Chamoli,47,True,27
+Uttarakhand,5,Champawat,48,True,13
+Mizoram,15,Champhai,262,True,2
+Uttar Pradesh,9,Chandauli,135,True,11
+Manipur,14,Chandel,253,True,0
+Chandigarh,4,Chandigarh,44,True,53
+Maharashtra,27,Chandrapur,473,True,22
+Arunachal Pradesh,12,Changlang,229,True,6
+Ladakh,37,Changthang,798,False,0
+Assam,18,Charaideo,708,True,1
+Haryana,6,Charkhi Dadri,701,True,3
+Jharkhand,20,Chatra,323,True,3
+Tamil Nadu,33,Chengalpattu,730,True,59
+Tamil Nadu,33,Chennai,568,True,81
+Madhya Pradesh,23,Chhatarpur,398,True,25
+Maharashtra,27,Chhatrapati Sambhajinagar,469,True,42
+Madhya Pradesh,23,Chhindwara,399,True,17
+Gujarat,24,Chhotaudepur,668,True,4
+Karnataka,29,Chikkaballapura,630,True,17
+Karnataka,29,Chikkamagaluru,532,True,28
+Assam,18,Chirang,612,True,2
+Karnataka,29,Chitradurga,533,True,17
+Uttar Pradesh,9,Chitrakoot,136,True,6
+Andhra Pradesh,28,Chittoor,503,True,13
+Rajasthan,8,Chittorgarh,95,True,17
+Nagaland,13,Chumoukedima,758,True,5
+Manipur,14,Churachandpur,254,True,9
+Rajasthan,8,Churu,96,True,18
+Tamil Nadu,33,Coimbatore,569,True,52
+West Bengal,19,Cooch Behar,308,True,13
+Tamil Nadu,33,Cuddalore,570,True,24
+The Dadra and Nagar Haveli and Daman and Diu,38,Dadra and Nagar Haveli,465,True,14
+Gujarat,24,Dahod,445,True,6
+Chhattisgarh,22,Dakshin Bastar Dantewada,376,True,3
+West Bengal,19,Dakshin Dinajpur,310,True,8
+Karnataka,29,Dakshina Kannada,534,True,51
+The Dadra and Nagar Haveli and Daman and Diu,38,Daman,463,True,22
+Madhya Pradesh,23,Damoh,400,True,4
+Gujarat,24,Dangs,444,True,9
+Bihar,10,Darbhanga,195,True,15
+West Bengal,19,Darjeeling,309,True,46
+Assam,18,Darrang,283,True,7
+Madhya Pradesh,23,Datia,401,True,3
+Rajasthan,8,Dausa,97,True,18
+Karnataka,29,Davanagere,535,True,12
+Odisha,21,Debagada,351,True,0
+Rajasthan,8,Deeg,767,True,1
+Uttarakhand,5,Dehradun,49,True,55
+Jharkhand,20,Deoghar,324,True,7
+Uttar Pradesh,9,Deoria,137,True,10
+Gujarat,24,Devbhumi Dwarka,674,True,23
+Madhya Pradesh,23,Dewas,402,True,11
+Tripura,16,Dhalai,269,True,3
+Chhattisgarh,22,Dhamtari,377,True,3
+Jharkhand,20,Dhanbad,325,True,22
+Madhya Pradesh,23,Dhar,403,True,19
+Maharashtra,27,Dharashiv,488,True,8
+Tamil Nadu,33,Dharmapuri,571,True,9
+Karnataka,29,Dharwad,536,True,33
+Assam,18,Dhemaji,284,True,2
+Odisha,21,Dhenkanal,352,True,9
+Rajasthan,8,Dholpur,98,True,3
+Assam,18,Dhubri,285,True,9
+Maharashtra,27,Dhule,474,True,21
+Arunachal Pradesh,12,Dibang Valley,230,True,0
+Assam,18,Dibrugarh,286,True,16
+Rajasthan,8,Didwana-Kuchaman,768,True,9
+Assam,18,Dima Hasao,299,True,4
+Nagaland,13,Dimapur,244,True,16
+Tamil Nadu,33,Dindigul,572,True,35
+Madhya Pradesh,23,Dindori,404,True,6
+The Dadra and Nagar Haveli and Daman and Diu,38,Diu,464,True,13
+Jammu and Kashmir,1,Doda,4,True,3
+Andhra Pradesh,28,Dr. B.R. Ambedkar Konaseema,747,True,11
+Ladakh,37,Drass,801,False,0
+Jharkhand,20,Dumka,326,True,7
+Rajasthan,8,Dungarpur,99,True,10
+Chhattisgarh,22,Durg,378,True,24
+Delhi,7,East,78,True,35
+Meghalaya,17,East Garo Hills,273,True,4
+Andhra Pradesh,28,East Godavari,505,True,24
+Meghalaya,17,East Jaintia Hills,657,True,1
+Arunachal Pradesh,12,East Kameng,231,True,1
+Meghalaya,17,East Khasi Hills,274,True,28
+Arunachal Pradesh,12,East Siang,232,True,3
+Jharkhand,20,East Singhbum,327,True,33
+Meghalaya,17,Eastern West Khasi Hills,740,True,2
+Andhra Pradesh,28,Eluru,748,True,18
+Kerala,32,Ernakulam,555,True,60
+Tamil Nadu,33,Erode,573,True,23
+Uttar Pradesh,9,Etah,138,True,2
+Uttar Pradesh,9,Etawah,139,True,9
+Haryana,6,Faridabad,60,True,33
+Punjab,3,Faridkot,29,True,14
+Uttar Pradesh,9,Farrukhabad,141,True,4
+Haryana,6,Fatehabad,61,True,11
+Punjab,3,Fatehgarh Sahib,30,True,11
+Uttar Pradesh,9,Fatehpur,142,True,6
+Punjab,3,Fazilka,651,True,16
+Punjab,3,Ferozepur,31,True,12
+Uttar Pradesh,9,Firozabad,143,True,8
+Karnataka,29,Gadag,537,True,8
+Maharashtra,27,Gadchiroli,475,True,6
+Odisha,21,Gajapati,353,True,2
+Jammu and Kashmir,1,Ganderbal,626,True,6
+Gujarat,24,Gandhinagar,446,True,32
+Rajasthan,8,Ganganagar,100,True,20
+Sikkim,11,Gangtok,225,True,33
+Odisha,21,Ganjam,354,True,29
+Jharkhand,20,Garhwa,328,True,5
+Chhattisgarh,22,Gariyaband,645,True,4
+Chhattisgarh,22,Gaurela-Pendra-Marwahi,734,True,2
+Uttar Pradesh,9,Gautam Buddha Nagar,144,True,42
+Bihar,10,Gaya,196,True,24
+Uttar Pradesh,9,Ghaziabad,145,True,32
+Uttar Pradesh,9,Ghazipur,146,True,4
+Gujarat,24,Gir Somnath,675,True,15
+Jharkhand,20,Giridih,329,True,11
+Assam,18,Goalpara,287,True,2
+Jharkhand,20,Godda,330,True,4
+Assam,18,Golaghat,288,True,13
+Tripura,16,Gomati,654,True,5
+Uttar Pradesh,9,Gonda,147,True,4
+Maharashtra,27,Gondia,476,True,9
+Bihar,10,Gopalganj,197,True,10
+Uttar Pradesh,9,Gorakhpur,148,True,22
+Jharkhand,20,Gumla,331,True,7
+Madhya Pradesh,23,Guna,406,True,13
+Andhra Pradesh,28,Guntur,506,True,18
+Punjab,3,Gurdaspur,32,True,17
+Haryana,6,Gurugram,62,True,45
+Madhya Pradesh,23,Gwalior,407,True,39
+Sikkim,11,Gyalshing,228,True,10
+Assam,18,Hailakandi,289,True,3
+Himachal Pradesh,2,Hamirpur,17,True,15
+Uttar Pradesh,9,Hamirpur,149,True,3
+Haryana,6,Hansi,792,True,5
+Telangana,36,Hanumakonda,686,True,23
+Rajasthan,8,Hanumangarh,101,True,16
+Uttar Pradesh,9,Hapur,661,True,10
+Madhya Pradesh,23,Harda,408,True,4
+Uttar Pradesh,9,Hardoi,150,True,10
+Uttarakhand,5,Haridwar,50,True,23
+Karnataka,29,Hassan,539,True,26
+Uttar Pradesh,9,Hathras,163,True,6
+Karnataka,29,Haveri,540,True,5
+Jharkhand,20,Hazaribagh,332,True,9
+Maharashtra,27,Hingoli,477,True,6
+Haryana,6,Hisar,63,True,17
+Mizoram,15,Hnahthial,726,True,0
+Assam,18,Hojai,709,True,5
+West Bengal,19,Hooghly,312,True,33
+Punjab,3,Hoshiarpur,33,True,19
+West Bengal,19,Howrah,313,True,36
+Telangana,36,Hyderabad,507,True,73
+Kerala,32,Idukki,556,True,55
+Manipur,14,Imphal East,255,True,20
+Manipur,14,Imphal West,256,True,16
+Madhya Pradesh,23,Indore,410,True,47
+Madhya Pradesh,23,Jabalpur,411,True,35
+Odisha,21,Jagatsinghapur,355,True,8
+Telangana,36,Jagitial,681,True,14
+Rajasthan,8,Jaipur,102,True,91
+Rajasthan,8,Jaisalmer,103,True,36
+Odisha,21,Jajpur,356,True,7
+Punjab,3,Jalandhar,34,True,32
+Uttar Pradesh,9,Jalaun,151,True,7
+Maharashtra,27,Jalgaon,478,True,20
+Maharashtra,27,Jalna,479,True,7
+Rajasthan,8,Jalore,104,True,4
+West Bengal,19,Jalpaiguri,314,True,30
+Jammu and Kashmir,1,Jammu,5,True,28
+Gujarat,24,Jamnagar,447,True,27
+Jharkhand,20,Jamtara,333,True,1
+Bihar,10,Jamui,198,True,3
+Telangana,36,Jangoan,689,True,3
+Chhattisgarh,22,Janjgir-Champa,379,True,2
+Chhattisgarh,22,Jashpur,380,True,4
+Uttar Pradesh,9,Jaunpur,152,True,9
+Telangana,36,Jayashankar Bhupalapally,687,True,4
+Bihar,10,Jehanabad,199,True,1
+Madhya Pradesh,23,Jhabua,412,True,4
+Haryana,6,Jhajjar,64,True,14
+Rajasthan,8,Jhalawar,105,True,6
+Uttar Pradesh,9,Jhansi,153,True,20
+West Bengal,19,Jhargram,703,True,9
+Odisha,21,Jharsuguda,357,True,6
+Rajasthan,8,Jhunjhunu,106,True,19
+Haryana,6,Jind,65,True,9
+Manipur,14,Jiribam,713,True,0
+Rajasthan,8,Jodhpur,107,True,43
+Telangana,36,Jogulamba Gadwal,695,True,2
+Assam,18,Jorhat,290,True,15
+Gujarat,24,Junagadh,448,True,35
+Chhattisgarh,22,Kabeerdham,382,True,8
+Gujarat,24,Kachchh,449,True,39
+Bihar,10,Kaimur (Bhabua),200,True,3
+Haryana,6,Kaithal,66,True,11
+Manipur,14,Kakching,711,True,0
+Andhra Pradesh,28,Kakinada,746,True,24
+Karnataka,29,Kalaburagi,538,True,21
+Odisha,21,Kalahandi,358,True,3
+West Bengal,19,Kalimpong,702,True,21
+Tamil Nadu,33,Kallakurichi,729,True,8
+Telangana,36,Kamareddy,685,True,8
+Manipur,14,Kamjong,717,True,1
+Arunachal Pradesh,12,Kamle,718,True,1
+Assam,18,Kamrup,291,True,6
+Assam,18,Kamrup Metro,618,True,40
+Tamil Nadu,33,Kancheepuram,574,True,20
+Odisha,21,Kandhamala,359,True,11
+Manipur,14,Kangpokpi,712,True,2
+Himachal Pradesh,2,Kangra,18,True,46
+Uttar Pradesh,9,Kannauj,155,True,7
+Tamil Nadu,33,Kanniyakumari,575,True,44
+Kerala,32,Kannur,557,True,40
+Uttar Pradesh,9,Kanpur Dehat,156,True,2
+Uttar Pradesh,9,Kanpur Nagar,157,True,34
+Punjab,3,Kapurthala,35,True,17
+Puducherry,34,Karaikal,598,True,7
+Rajasthan,8,Karauli,108,True,7
+Assam,18,Karbi Anglong,292,True,6
+Ladakh,37,Kargil,6,True,11
+Telangana,36,Karimnagar,508,True,10
+Haryana,6,Karnal,67,True,20
+Tamil Nadu,33,Karur,576,True,8
+Kerala,32,Kasaragod,558,True,22
+Uttar Pradesh,9,Kasganj,633,True,4
+Odisha,21,Kataka,350,True,25
+Jammu and Kashmir,1,Kathua,7,True,7
+Bihar,10,Katihar,201,True,5
+Madhya Pradesh,23,Katni,413,True,10
+Uttar Pradesh,9,Kaushambi,158,True,2
+Odisha,21,Kendrapada,360,True,9
+Odisha,21,Kendujhar,361,True,8
+Arunachal Pradesh,12,Keyi Panyor,786,True,0
+Bihar,10,Khagaria,202,True,2
+Chhattisgarh,22,Khairagarh-Chhuikhadan-Gandai,759,True,0
+Rajasthan,8,Khairthal-Tijara,770,True,14
+Telangana,36,Khammam,509,True,11
+Madhya Pradesh,23,Khandwa (East Nimar),405,True,11
+Madhya Pradesh,23,Khargone (West Nimar),414,True,6
+Mizoram,15,Khawzawl,728,True,0
+Gujarat,24,Kheda,450,True,23
+Uttar Pradesh,9,Kheri,159,True,15
+Odisha,21,Khordha,362,True,52
+Tripura,16,Khowai,652,True,1
+Jharkhand,20,Khunti,606,True,1
+Himachal Pradesh,2,Kinnaur,19,True,9
+Nagaland,13,Kiphire,614,True,0
+Bihar,10,Kishanganj,203,True,7
+Jammu and Kashmir,1,Kishtwar,620,True,5
+Karnataka,29,Kodagu,541,True,29
+Jharkhand,20,Koderma,334,True,4
+Nagaland,13,Kohima,245,True,18
+Assam,18,Kokrajhar,294,True,7
+Karnataka,29,Kolar,542,True,17
+Mizoram,15,Kolasib,263,True,0
+Maharashtra,27,Kolhapur,480,True,41
+West Bengal,19,Kolkata,315,True,77
+Kerala,32,Kollam,559,True,42
+Chhattisgarh,22,Kondagaon,643,True,0
+Karnataka,29,Koppal,543,True,11
+Odisha,21,Koraput,363,True,22
+Chhattisgarh,22,Korba,383,True,14
+Chhattisgarh,22,Korea,384,True,1
+Rajasthan,8,Kota,109,True,38
+Rajasthan,8,Kotputli-Behror,782,True,9
+Kerala,32,Kottayam,560,True,37
+Kerala,32,Kozhikode,561,True,52
+Arunachal Pradesh,12,Kra Daadi,677,True,0
+Andhra Pradesh,28,Krishna,510,True,16
+Tamil Nadu,33,Krishnagiri,577,True,23
+Jammu and Kashmir,1,Kulgam,622,True,3
+Himachal Pradesh,2,Kullu,20,True,42
+Telangana,36,Kumuram Bheem Asifabad,699,True,4
+Jammu and Kashmir,1,Kupwara,8,True,6
+Andhra Pradesh,28,Kurnool,511,True,17
+Haryana,6,Kurukshetra,68,True,20
+Arunachal Pradesh,12,Kurung Kumey,233,True,0
+Goa,30,Kushavati,793,True,27
+Uttar Pradesh,9,Kushinagar,160,True,9
+Himachal Pradesh,2,Lahaul and Spiti,21,True,19
+Assam,18,Lakhimpur,295,True,5
+Bihar,10,Lakhisarai,204,True,3
+Lakshadweep,31,Lakshadweep District,553,True,2
+Uttar Pradesh,9,Lalitpur,161,True,6
+Jharkhand,20,Latehar,335,True,13
+Maharashtra,27,Latur,481,True,20
+Mizoram,15,Lawngtlai,264,True,5
+Ladakh,37,Leh Ladakh,9,True,27
+Arunachal Pradesh,12,Leparada,724,True,0
+Jharkhand,20,Lohardaga,336,True,1
+Arunachal Pradesh,12,Lohit,234,True,1
+Arunachal Pradesh,12,Longding,666,True,0
+Nagaland,13,Longleng,615,True,0
+Arunachal Pradesh,12,Lower Dibang Valley,235,True,1
+Arunachal Pradesh,12,Lower Siang,719,True,0
+Arunachal Pradesh,12,Lower Subansiri,236,True,0
+Uttar Pradesh,9,Lucknow,162,True,44
+Punjab,3,Ludhiana,36,True,41
+Mizoram,15,Lunglei,265,True,4
+Bihar,10,Madhepura,205,True,4
+Bihar,10,Madhubani,206,True,7
+Tamil Nadu,33,Madurai,578,True,29
+Telangana,36,Mahabubabad,688,True,5
+Telangana,36,Mahabubnagar,512,True,9
+Chhattisgarh,22,Mahasamund,385,True,4
+Haryana,6,Mahendragarh,69,True,6
+Gujarat,24,Mahesana,451,True,20
+Gujarat,24,Mahisagar,669,True,12
+Uttar Pradesh,9,Mahoba,165,True,5
+Uttar Pradesh,9,Mahrajganj,164,True,4
+Madhya Pradesh,23,Maihar,784,True,3
+Uttar Pradesh,9,Mainpuri,166,True,4
+Assam,18,Majuli,706,True,1
+Kerala,32,Malappuram,562,True,49
+West Bengal,19,Malda,316,True,18
+Punjab,3,Malerkotla,737,True,10
+Odisha,21,Malkangiri,364,True,4
+Mizoram,15,Mamit,266,True,0
+Telangana,36,Mancherial,684,True,7
+Himachal Pradesh,2,Mandi,22,True,27
+Madhya Pradesh,23,Mandla,415,True,11
+Madhya Pradesh,23,Mandsaur,416,True,12
+Karnataka,29,Mandya,544,True,22
+Chhattisgarh,22,Manendragarh-Chirmiri-Bharatpur(M C B),760,True,2
+Sikkim,11,Mangan,226,True,12
+Punjab,3,Mansa,37,True,12
+Assam,18,Marigaon,296,True,6
+Andhra Pradesh,28,Markapuram,790,True,7
+Uttar Pradesh,9,Mathura,167,True,26
+Uttar Pradesh,9,Mau,168,True,1
+Madhya Pradesh,23,MAUGANJ,766,True,3
+Tamil Nadu,33,Mayiladuthurai,735,True,10
+Odisha,21,Mayurbhanj,365,True,15
+Telangana,36,Medak,513,True,3
+Telangana,36,Medchal Malkajgiri,700,True,41
+Uttar Pradesh,9,Meerut,169,True,21
+Nagaland,13,Meluri,788,True,0
+Uttar Pradesh,9,Mirzapur,170,True,9
+Punjab,3,Moga,38,True,13
+Chhattisgarh,22,Mohla-Manpur-Ambagarh Chouki,761,True,2
+Nagaland,13,Mokokchung,246,True,6
+Nagaland,13,Mon,247,True,1
+Uttar Pradesh,9,Moradabad,171,True,14
+Gujarat,24,Morbi,673,True,8
+Madhya Pradesh,23,Morena,417,True,9
+Telangana,36,Mulugu,720,True,8
+Maharashtra,27,Mumbai,482,True,80
+Maharashtra,27,Mumbai Suburban,483,True,77
+Chhattisgarh,22,Mungeli,647,True,3
+Bihar,10,Munger,207,True,4
+West Bengal,19,Murshidabad,319,True,24
+Uttar Pradesh,9,Muzaffarnagar,172,True,12
+Bihar,10,Muzaffarpur,208,True,19
+Karnataka,29,Mysuru,545,True,58
+Odisha,21,Nabarangpur,366,True,1
+West Bengal,19,Nadia,320,True,30
+Assam,18,Nagaon,297,True,19
+Tamil Nadu,33,Nagapattinam,579,True,6
+Telangana,36,Nagarkurnool,694,True,4
+Rajasthan,8,Nagaur,110,True,6
+Maharashtra,27,Nagpur,484,True,53
+Uttarakhand,5,Nainital,51,True,49
+Bihar,10,Nalanda,209,True,21
+Assam,18,Nalbari,298,True,2
+Telangana,36,Nalgonda,514,True,14
+Tamil Nadu,33,Namakkal,580,True,17
+Sikkim,11,Namchi,227,True,14
+Arunachal Pradesh,12,Namsai,678,True,2
+Maharashtra,27,Nanded,485,True,22
+Maharashtra,27,Nandurbar,486,True,6
+Andhra Pradesh,28,Nandyal,755,True,13
+Telangana,36,Narayanpet,721,True,0
+Chhattisgarh,22,Narayanpur,637,True,1
+Gujarat,24,Narmada,452,True,15
+Madhya Pradesh,23,Narmadapuram,409,True,22
+Madhya Pradesh,23,Narsimhapur,418,True,7
+Maharashtra,27,Nashik,487,True,60
+Gujarat,24,Navsari,453,True,27
+Bihar,10,Nawada,210,True,8
+Odisha,21,Nayagada,367,True,6
+Madhya Pradesh,23,Neemuch,419,True,6
+Delhi,7,New Delhi,79,True,56
+Andaman and Nicobar Islands,35,Nicobars,603,True,2
+Telangana,36,Nirmal,680,True,10
+Nagaland,13,Niuland,764,True,0
+Madhya Pradesh,23,Niwari,722,True,4
+Telangana,36,Nizamabad,516,True,14
+Nagaland,13,Noklak,736,True,1
+Manipur,14,Noney,714,True,0
+Delhi,7,North,80,True,30
+West Bengal,19,North 24 Parganas,303,True,57
+Andaman and Nicobar Islands,35,North and Middle Andaman,632,True,6
+Delhi,7,North East,81,True,25
+Meghalaya,17,North Garo Hills,656,True,0
+Goa,30,North Goa,551,True,68
+Tripura,16,North Tripura,270,True,1
+Delhi,7,North West,82,True,35
+Andhra Pradesh,28,Ntr,749,True,28
+Odisha,21,Nuapada,368,True,5
+Ladakh,37,Nubra,799,False,0
+Haryana,6,Nuh,604,True,11
+Delhi,7,Old Delhi,795,True,30
+Delhi,7,Outer North,794,True,20
+Arunachal Pradesh,12,Pakke Kessang,723,True,2
+Jharkhand,20,Pakur,337,True,5
+Sikkim,11,Pakyong,741,True,2
+Kerala,32,Palakkad,563,True,34
+Jharkhand,20,Palamu,338,True,7
+Maharashtra,27,Palghar,665,True,47
+Rajasthan,8,Pali,111,True,24
+Andhra Pradesh,28,Palnadu,751,True,21
+Haryana,6,Palwal,619,True,6
+Gujarat,24,Panch Mahals,454,True,20
+Haryana,6,Panchkula,70,True,22
+Madhya Pradesh,23,Pandhurna,785,True,5
+Haryana,6,Panipat,71,True,17
+Madhya Pradesh,23,Panna,420,True,6
+Arunachal Pradesh,12,Papum Pare,237,True,11
+Maharashtra,27,Parbhani,489,True,8
+Andhra Pradesh,28,Parvathipuram Manyam,743,True,5
+West Bengal,19,Paschim Bardhaman,704,True,31
+West Bengal,19,Paschim Medinipur,318,True,25
+Bihar,10,Pashchim Champaran,211,True,10
+Gujarat,24,Patan,455,True,13
+Kerala,32,Pathanamthitta,564,True,22
+Punjab,3,Pathankot,662,True,17
+Punjab,3,Patiala,41,True,24
+Bihar,10,Patna,212,True,43
+Uttarakhand,5,Pauri Garhwal,52,True,31
+Telangana,36,Peddapalli,682,True,7
+Tamil Nadu,33,Perambalur,581,True,5
+Nagaland,13,Peren,613,True,1
+Rajasthan,8,Phalodi,772,True,3
+Nagaland,13,Phek,248,True,2
+Manipur,14,Pherzawl,715,True,0
+Uttar Pradesh,9,Pilibhit,173,True,10
+Uttarakhand,5,Pithoragarh,53,True,13
+Andhra Pradesh,28,Polavaram,791,True,9
+Jammu and Kashmir,1,Poonch,10,True,7
+Gujarat,24,Porbandar,456,True,17
+Andhra Pradesh,28,Prakasam,517,True,16
+Rajasthan,8,Pratapgarh,629,True,3
+Uttar Pradesh,9,Pratapgarh,174,True,8
+Uttar Pradesh,9,Prayagraj,120,True,37
+Puducherry,34,Puducherry,600,True,39
+Tamil Nadu,33,Pudukkottai,582,True,10
+Jammu and Kashmir,1,Pulwama,11,True,3
+Maharashtra,27,Pune,490,True,98
+West Bengal,19,Purba Bardhaman,306,True,16
+West Bengal,19,Purba Medinipur,317,True,27
+Bihar,10,Purbi Champaran,213,True,15
+Odisha,21,Puri,369,True,35
+Bihar,10,Purnia,214,True,8
+West Bengal,19,Purulia,321,True,13
+Uttar Pradesh,9,Rae Bareli,175,True,9
+Karnataka,29,Raichur,546,True,15
+Maharashtra,27,Raigad,491,True,74
+Chhattisgarh,22,Raigarh,386,True,9
+Chhattisgarh,22,Raipur,387,True,34
+Madhya Pradesh,23,Raisen,421,True,13
+Telangana,36,Rajanna Sircilla,683,True,9
+Madhya Pradesh,23,Rajgarh,422,True,5
+Gujarat,24,Rajkot,457,True,38
+Chhattisgarh,22,Rajnandgaon,388,True,11
+Jammu and Kashmir,1,Rajouri,12,True,5
+Rajasthan,8,Rajsamand,112,True,23
+Tamil Nadu,33,Ramanathapuram,583,True,27
+Jammu and Kashmir,1,Ramban,621,True,2
+Jharkhand,20,Ramgarh,607,True,8
+Uttar Pradesh,9,Rampur,176,True,9
+Jharkhand,20,Ranchi,339,True,46
+Telangana,36,Ranga Reddy,518,True,60
+Tamil Nadu,33,Ranipet,731,True,12
+Madhya Pradesh,23,Ratlam,423,True,15
+Maharashtra,27,Ratnagiri,492,True,41
+Odisha,21,Rayagada,370,True,5
+Jammu and Kashmir,1,Reasi,627,True,12
+Madhya Pradesh,23,Rewa,424,True,14
+Haryana,6,Rewari,72,True,15
+Meghalaya,17,Ri Bhoi,276,True,10
+Haryana,6,Rohtak,73,True,24
+Bihar,10,Rohtas,215,True,14
+Uttarakhand,5,Rudraprayag,54,True,12
+Punjab,3,Rupnagar,42,True,15
+Punjab,3,S.A.S Nagar,608,True,30
+Gujarat,24,Sabar Kantha,458,True,16
+Madhya Pradesh,23,Sagar,425,True,16
+Uttar Pradesh,9,Saharanpur,177,True,16
+Bihar,10,Saharsa,216,True,5
+Jharkhand,20,Sahebganj,340,True,2
+Mizoram,15,Saitual,727,True,0
+Chhattisgarh,22,Sakti,762,True,3
+Tamil Nadu,33,Salem,584,True,35
+Rajasthan,8,Salumbar,777,True,4
+Bihar,10,Samastipur,217,True,9
+Jammu and Kashmir,1,Samba,624,True,7
+Odisha,21,Sambalpur,371,True,17
+Uttar Pradesh,9,Sambhal,659,True,4
+Telangana,36,Sangareddy,691,True,22
+Maharashtra,27,Sangli,493,True,21
+Punjab,3,Sangrur,43,True,11
+Ladakh,37,Sankoo,802,False,0
+Uttar Pradesh,9,Sant Kabir Nagar,178,True,5
+Jharkhand,20,Saraikela Kharsawan,341,True,2
+Bihar,10,Saran,218,True,11
+Chhattisgarh,22,Sarangarh-Bilaigarh,763,True,2
+Maharashtra,27,Satara,494,True,61
+Madhya Pradesh,23,Satna,426,True,10
+Rajasthan,8,Sawai Madhopur,113,True,27
+Madhya Pradesh,23,Sehore,427,True,9
+Manipur,14,Senapati,257,True,1
+Madhya Pradesh,23,Seoni,428,True,20
+Tripura,16,Sepahijala,653,True,5
+Mizoram,15,Serchhip,268,True,1
+Madhya Pradesh,23,Shahdol,429,True,5
+Punjab,3,Shahid Bhagat Singh Nagar,40,True,13
+Uttar Pradesh,9,Shahjahanpur,180,True,7
+Madhya Pradesh,23,Shajapur,430,True,2
+Ladakh,37,Sham,797,False,0
+Nagaland,13,Shamator,765,True,0
+Uttar Pradesh,9,Shamli,660,True,6
+Bihar,10,Sheikhpura,219,True,1
+Bihar,10,Sheohar,220,True,1
+Madhya Pradesh,23,Sheopur,431,True,5
+Arunachal Pradesh,12,Shi Yomi,725,True,2
+Himachal Pradesh,2,Shimla,23,True,37
+Karnataka,29,Shivamogga,547,True,28
+Madhya Pradesh,23,Shivpuri,432,True,15
+Jammu and Kashmir,1,Shopian,625,True,2
+Uttar Pradesh,9,Shrawasti,181,True,2
+Mizoram,15,Siaha,267,True,1
+Arunachal Pradesh,12,Siang,679,True,1
+Uttar Pradesh,9,Siddharthnagar,182,True,2
+Telangana,36,Siddipet,692,True,8
+Madhya Pradesh,23,Sidhi,433,True,8
+Rajasthan,8,Sikar,114,True,26
+Jharkhand,20,Simdega,342,True,0
+Maharashtra,27,Sindhudurg,495,True,36
+Madhya Pradesh,23,Singrauli,638,True,5
+Himachal Pradesh,2,Sirmaur,24,True,18
+Rajasthan,8,Sirohi,115,True,23
+Haryana,6,Sirsa,74,True,15
+Bihar,10,Sitamarhi,221,True,8
+Uttar Pradesh,9,Sitapur,183,True,5
+Tamil Nadu,33,Sivaganga,585,True,15
+Assam,18,Sivasagar,300,True,9
+Bihar,10,Siwan,222,True,8
+Himachal Pradesh,2,Solan,25,True,28
+Maharashtra,27,Solapur,496,True,24
+Uttar Pradesh,9,Sonbhadra,184,True,7
+Haryana,6,Sonipat,75,True,22
+Assam,18,Sonitpur,301,True,17
+Sikkim,11,Soreng,742,True,2
+Delhi,7,South,83,True,60
+West Bengal,19,South 24 Parganas,304,True,39
+Andaman and Nicobar Islands,35,South Andamans,602,True,28
+Delhi,7,South East,670,True,65
+Meghalaya,17,South Garo Hills,277,True,2
+Goa,30,South Goa,552,True,43
+Assam,18,South Salmara Mancachar,707,True,0
+Tripura,16,South Tripura,271,True,1
+Delhi,7,South West,84,True,38
+Meghalaya,17,South West Garo Hills,663,True,0
+Meghalaya,17,South West Khasi Hills,658,True,0
+Punjab,3,Sri Muktsar Sahib,39,True,13
+Andhra Pradesh,28,Sri Potti Sriramulu Nellore,515,True,27
+Andhra Pradesh,28,Sri Sathya Sai,754,True,12
+Assam,18,Sribhumi,293,True,3
+Andhra Pradesh,28,Srikakulam,519,True,15
+Jammu and Kashmir,1,Srinagar,13,True,29
+Odisha,21,Subarnapur,372,True,1
+Chhattisgarh,22,Sukma,642,True,4
+Uttar Pradesh,9,Sultanpur,185,True,8
+Odisha,21,Sundaragada,373,True,27
+Bihar,10,Supaul,223,True,1
+Chhattisgarh,22,Surajpur,648,True,4
+Gujarat,24,Surat,459,True,57
+Gujarat,24,Surendranagar,460,True,13
+Chhattisgarh,22,Surguja,389,True,9
+Telangana,36,Suryapet,696,True,8
+Manipur,14,Tamenglong,258,True,0
+Assam,18,Tamulpur,756,True,0
+Gujarat,24,Tapi,641,True,6
+Punjab,3,Tarn Taran,609,True,8
+Arunachal Pradesh,12,Tawang,238,True,14
+Uttarakhand,5,Tehri Garhwal,55,True,26
+Manipur,14,Tengnoupal,716,True,2
+Tamil Nadu,33,Tenkasi,733,True,17
+Maharashtra,27,Thane,497,True,71
+Tamil Nadu,33,Thanjavur,586,True,25
+Tamil Nadu,33,The Nilgiris,587,True,44
+Tamil Nadu,33,Theni,588,True,15
+Tamil Nadu,33,Thiruvallur,589,True,27
+Kerala,32,Thiruvananthapuram,565,True,63
+Tamil Nadu,33,Thiruvarur,590,True,12
+Tamil Nadu,33,Thoothukkudi,594,True,16
+Manipur,14,Thoubal,259,True,3
+Kerala,32,Thrissur,566,True,51
+Madhya Pradesh,23,Tikamgarh,434,True,9
+Assam,18,Tinsukia,302,True,19
+Arunachal Pradesh,12,Tirap,239,True,0
+Tamil Nadu,33,Tiruchirappalli,591,True,28
+Tamil Nadu,33,Tirunelveli,592,True,24
+Tamil Nadu,33,Tirupathur,732,True,17
+Andhra Pradesh,28,Tirupati,752,True,37
+Tamil Nadu,33,Tiruppur,634,True,21
+Tamil Nadu,33,Tiruvannamalai,593,True,20
+Rajasthan,8,Tonk,116,True,9
+Nagaland,13,Tseminyu,757,True,0
+Nagaland,13,Tuensang,249,True,0
+Karnataka,29,Tumakuru,548,True,27
+Rajasthan,8,Udaipur,117,True,54
+Assam,18,Udalguri,617,True,8
+Uttarakhand,5,Udham Singh Nagar,56,True,26
+Jammu and Kashmir,1,Udhampur,14,True,9
+Karnataka,29,Udupi,549,True,42
+Madhya Pradesh,23,Ujjain,435,True,22
+Manipur,14,Ukhrul,260,True,3
+Madhya Pradesh,23,Umaria,436,True,7
+Himachal Pradesh,2,Una,26,True,13
+Tripura,16,Unakoti,655,True,2
+Uttar Pradesh,9,Unnao,186,True,11
+Arunachal Pradesh,12,Upper Siang,240,True,0
+Arunachal Pradesh,12,Upper Subansiri,241,True,1
+Chhattisgarh,22,Uttar Bastar Kanker,381,True,7
+West Bengal,19,Uttar Dinajpur,311,True,7
+Karnataka,29,Uttara Kannada,550,True,41
+Uttarakhand,5,Uttarkashi,57,True,14
+Gujarat,24,Vadodara,461,True,64
+Bihar,10,Vaishali,224,True,12
+Gujarat,24,Valsad,462,True,42
+Uttar Pradesh,9,Varanasi,187,True,44
+Gujarat,24,Vav-Tharad,789,True,1
+Tamil Nadu,33,Vellore,595,True,21
+Madhya Pradesh,23,Vidisha,437,True,10
+Karnataka,29,Vijayanagara,738,True,20
+Karnataka,29,Vijayapura,530,True,14
+Telangana,36,Vikarabad,698,True,9
+Tamil Nadu,33,Viluppuram,596,True,26
+Tamil Nadu,33,Virudhunagar,597,True,14
+Andhra Pradesh,28,Visakhapatnam,520,True,51
+Andhra Pradesh,28,Vizianagaram,521,True,18
+Telangana,36,Wanaparthy,693,True,6
+Telangana,36,Warangal,522,True,12
+Maharashtra,27,Wardha,498,True,13
+Maharashtra,27,Washim,499,True,8
+Kerala,32,Wayanad,567,True,37
+Delhi,7,West,85,True,34
+Meghalaya,17,West Garo Hills,278,True,8
+Andhra Pradesh,28,West Godavari,523,True,14
+Meghalaya,17,West Jaintia Hills,275,True,3
+Arunachal Pradesh,12,West Kameng,242,True,3
+Assam,18,West Karbi Anglong,710,True,1
+Meghalaya,17,West Khasi Hills,279,True,1
+Arunachal Pradesh,12,West Siang,243,True,2
+Jharkhand,20,West Singhbhum,343,True,6
+Tripura,16,West Tripura,272,True,24
+Nagaland,13,Wokha,250,True,1
+Andhra Pradesh,28,Y.S.R. Kadapa,504,True,15
+Telangana,36,Yadadri Bhuvanagiri,697,True,11
+Karnataka,29,Yadgir,635,True,6
+Haryana,6,Yamunanagar,76,True,24
+Maharashtra,27,Yavatmal,500,True,10
+Ladakh,37,Zanskar,800,False,0
+Nagaland,13,Zunheboto,251,True,0

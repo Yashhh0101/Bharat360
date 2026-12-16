@@ -1,0 +1,19 @@
+{
+  "source": {
+    "provider": "https://overpass-api.de/api/interpreter",
+    "query": "[out:xml][timeout:24];(nw(27.155,78.010,27.190,78.063)[tourism];nw(27.155,78.010,27.190,78.063)[historic];nw(27.155,78.010,27.190,78.063)[amenity~\"^(cafe|restaurant)$\"];);(._;>;);out body;"
+  },
+  "processed": "2026-12-16",
+  "sourceSHA256": "8435fac47cea959c24a7f7675a05caea9300c1a8391cb05e8a434d73250f53b7",
+  "resultSHA256": "9ffe09bbf2320990f0bfd8e730a7f3d2843cf829c91fffa76f1d74e079ad488d",
+  "counts": {
+    "candidates": 142,
+    "records": 131,
+    "unmatched": 0,
+    "nearDuplicates": 5
+  },
+  "attribution": "© OpenStreetMap contributors",
+  "licence": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "districtSource": "LGD and NIC Bharatmaps via bharatlas",
+  "copyright": "https://www.openstreetmap.org/copyright"
+}

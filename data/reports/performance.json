@@ -1,0 +1,18 @@
+[
+  {
+    "ttfbMs": 72,
+    "loadMs": 633,
+    "firstContentfulPaintMs": 1540,
+    "resourceBytes": 876637
+  },
+  {
+    "ttfbMs": 242,
+    "loadMs": 482,
+    "resourceBytes": 2650
+  },
+  {
+    "ttfbMs": 75,
+    "loadMs": 1466,
+    "resourceBytes": 2650
+  }
+]

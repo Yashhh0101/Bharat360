@@ -1,0 +1,362 @@
+[
+  {
+    "id": "35",
+    "name": "Andaman and Nicobar Islands",
+    "type": "ut",
+    "slug": "andaman-and-nicobar-islands",
+    "lat": 12.6214,
+    "lon": 92.838302,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "28",
+    "name": "Andhra Pradesh",
+    "type": "state",
+    "slug": "andhra-pradesh",
+    "lat": 15.89745,
+    "lon": 79.620435,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "12",
+    "name": "Arunachal Pradesh",
+    "type": "state",
+    "slug": "arunachal-pradesh",
+    "lat": 28.06135,
+    "lon": 94.997661,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "18",
+    "name": "Assam",
+    "type": "state",
+    "slug": "assam",
+    "lat": 26.05565,
+    "lon": 90.767696,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "10",
+    "name": "Bihar",
+    "type": "state",
+    "slug": "bihar",
+    "lat": 25.9017,
+    "lon": 86.118214,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "4",
+    "name": "Chandigarh",
+    "type": "ut",
+    "slug": "chandigarh",
+    "lat": 30.73805,
+    "lon": 76.780717,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "22",
+    "name": "Chhattisgarh",
+    "type": "state",
+    "slug": "chhattisgarh",
+    "lat": 20.94125,
+    "lon": 81.50234,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "7",
+    "name": "Delhi",
+    "type": "ut",
+    "slug": "delhi",
+    "lat": 28.6366,
+    "lon": 77.122752,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "30",
+    "name": "Goa",
+    "type": "state",
+    "slug": "goa",
+    "lat": 15.34375,
+    "lon": 74.10325,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "24",
+    "name": "Gujarat",
+    "type": "state",
+    "slug": "gujarat",
+    "lat": 22.41745,
+    "lon": 72.042678,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "6",
+    "name": "Haryana",
+    "type": "state",
+    "slug": "haryana",
+    "lat": 29.2878,
+    "lon": 76.237829,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "2",
+    "name": "Himachal Pradesh",
+    "type": "state",
+    "slug": "himachal-pradesh",
+    "lat": 31.81795,
+    "lon": 77.338087,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "1",
+    "name": "Jammu and Kashmir",
+    "type": "ut",
+    "slug": "jammu-and-kashmir",
+    "lat": 33.72395,
+    "lon": 74.931537,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "20",
+    "name": "Jharkhand",
+    "type": "state",
+    "slug": "jharkhand",
+    "lat": 23.66455,
+    "lon": 85.169352,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "29",
+    "name": "Karnataka",
+    "type": "state",
+    "slug": "karnataka",
+    "lat": 15.01935,
+    "lon": 75.53246,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "32",
+    "name": "Kerala",
+    "type": "state",
+    "slug": "kerala",
+    "lat": 10.5562,
+    "lon": 76.425196,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "37",
+    "name": "Ladakh",
+    "type": "ut",
+    "slug": "ladakh",
+    "lat": 34.7374,
+    "lon": 77.664274,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "31",
+    "name": "Lakshadweep",
+    "type": "ut",
+    "slug": "lakshadweep",
+    "lat": 11.21115,
+    "lon": 72.770072,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "23",
+    "name": "Madhya Pradesh",
+    "type": "state",
+    "slug": "madhya-pradesh",
+    "lat": 23.96745,
+    "lon": 79.395348,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "27",
+    "name": "Maharashtra",
+    "type": "state",
+    "slug": "maharashtra",
+    "lat": 18.81775,
+    "lon": 75.430838,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "14",
+    "name": "Manipur",
+    "type": "state",
+    "slug": "manipur",
+    "lat": 24.7702,
+    "lon": 93.864965,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "17",
+    "name": "Meghalaya",
+    "type": "state",
+    "slug": "meghalaya",
+    "lat": 25.57905,
+    "lon": 91.265719,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "15",
+    "name": "Mizoram",
+    "type": "state",
+    "slug": "mizoram",
+    "lat": 23.25175,
+    "lon": 92.886948,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "13",
+    "name": "Nagaland",
+    "type": "state",
+    "slug": "nagaland",
+    "lat": 26.1201,
+    "lon": 94.556095,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "21",
+    "name": "Odisha",
+    "type": "state",
+    "slug": "odisha",
+    "lat": 20.20105,
+    "lon": 84.49075,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "34",
+    "name": "Puducherry",
+    "type": "ut",
+    "slug": "puducherry",
+    "lat": 10.91315,
+    "lon": 79.801626,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "3",
+    "name": "Punjab",
+    "type": "state",
+    "slug": "punjab",
+    "lat": 31.01525,
+    "lon": 75.585263,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "8",
+    "name": "Rajasthan",
+    "type": "state",
+    "slug": "rajasthan",
+    "lat": 26.63825,
+    "lon": 73.820113,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "11",
+    "name": "Sikkim",
+    "type": "state",
+    "slug": "sikkim",
+    "lat": 27.58285,
+    "lon": 88.43552,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "33",
+    "name": "Tamil Nadu",
+    "type": "state",
+    "slug": "tamil-nadu",
+    "lat": 10.81805,
+    "lon": 78.357368,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "36",
+    "name": "Telangana",
+    "type": "state",
+    "slug": "telangana",
+    "lat": 17.8859,
+    "lon": 79.295989,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "38",
+    "name": "The Dadra and Nagar Haveli and Daman and Diu",
+    "type": "ut",
+    "slug": "the-dadra-and-nagar-haveli-and-daman-and-diu",
+    "lat": 20.18595,
+    "lon": 73.01322,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "16",
+    "name": "Tripura",
+    "type": "state",
+    "slug": "tripura",
+    "lat": 23.7366,
+    "lon": 91.658961,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "9",
+    "name": "Uttar Pradesh",
+    "type": "state",
+    "slug": "uttar-pradesh",
+    "lat": 27.14695,
+    "lon": 80.788,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "5",
+    "name": "Uttarakhand",
+    "type": "state",
+    "slug": "uttarakhand",
+    "lat": 30.08795,
+    "lon": 79.317252,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "19",
+    "name": "West Bengal",
+    "type": "state",
+    "slug": "west-bengal",
+    "lat": 24.38955,
+    "lon": 88.059894,
+    "source": "https://lgdirectory.gov.in/",
+    "verified": "2026-12-16"
+  }
+]

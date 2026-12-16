@@ -1,0 +1,96 @@
+{
+  "verified": "2026-12-16",
+  "checkedAgainst": {
+    "url": "https://lgdirectory.gov.in/",
+    "districts": 790,
+    "updated": "16 Dec 2026, 12:00 PM"
+  },
+  "sources": [
+    {
+      "dataset": "states",
+      "version": "08Dec2026",
+      "author": "Ministry of Panchayati Raj",
+      "source": "https://lgdirectory.gov.in/",
+      "mirror": "https://github.com/ramSeraph/opendata/releases/download/lgd-latest/states.08Dec2026.csv.7z",
+      "archiveDigest": "sha256:d76c93981140bb8a6e3161acad158973e915c7d5a206665b698a2d538d512ed0",
+      "csvSHA256": "17c44a8e083f767f729887efe42388dd9aebfbca7152a0dc33eee7ac1aa0ddaa",
+      "licence": "LGD copyright policy",
+      "terms": "https://lgdirectory.gov.in/copyRightPolicy.do",
+      "retrieved": "2026-12-16",
+      "records": 36
+    },
+    {
+      "dataset": "districts",
+      "version": "08Dec2026",
+      "author": "Ministry of Panchayati Raj",
+      "source": "https://lgdirectory.gov.in/",
+      "mirror": "https://github.com/ramSeraph/opendata/releases/download/lgd-latest/districts.08Dec2026.csv.7z",
+      "archiveDigest": "sha256:276463164af7afb3a845c84e12c6072060e329ed4562bb2ae3f7f65ad8535f9f",
+      "csvSHA256": "08ac67303317c0cd9b84becefadebca73209eefbf6f7e87a9876daff5dcb5f10",
+      "licence": "LGD copyright policy",
+      "terms": "https://lgdirectory.gov.in/copyRightPolicy.do",
+      "retrieved": "2026-12-16",
+      "records": 790
+    },
+    {
+      "dataset": "boundaries",
+      "source": {
+        "name": "Local Government Directory (LGD) map, NIC Bharatmaps",
+        "url": "https://mapservice.gov.in/gismapservice/rest/services/BharatMapService/Admin_Boundary_District/MapServer/1",
+        "fetched": "2026-12-06T12:19:02+00:00"
+      },
+      "version": "bharatlas-lgd_districts-2026.12",
+      "mirror": "https://bharatlas.com/releases/bharatlas-lgd_districts-2026.12/manifest.json",
+      "file": {
+        "name": "lgd_districts.geojson",
+        "sha256": "9e98d410632702a0c801037e9e7722545060fd8dffa4654eed84fa6157095dc7",
+        "bytes": 127724347,
+        "rows": null,
+        "licence": "LGD terms",
+        "source_url": "https://data.bharatlas.com/admin/districts/LGD_Districts.b80d1427.geojson",
+        "url": "https://bharatlas.com/releases/bharatlas-lgd_districts-2026.12/lgd_districts.geojson"
+      },
+      "licence": "LGD terms",
+      "terms": "https://lgdirectory.gov.in/copyRightPolicy.do",
+      "citation": "Local Government Directory (LGD) map, NIC Bharatmaps. Districts, LGD, as released by bharatlas: bharatlas-lgd_districts-2026.12 (sha256:1171731c76cb421936f4d8596f8b6f59888e416605df87ecfc8e4a0bda983b73). https://bharatlas.com/releases/bharatlas-lgd_districts-2026.12/",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "products": [
+    {
+      "file": "data/states.csv",
+      "sha256": "3acbd401960a962c64dc2b44c388b9c3a7a4c3d1dfda23262cc59efdb0526808",
+      "size": 3279
+    },
+    {
+      "file": "data/states.json",
+      "sha256": "ff656187ff98b4c8ad625526946c5caf6be60ab9e189bdd7276e7c58c342a32d",
+      "size": 7739
+    },
+    {
+      "file": "data/districts.csv",
+      "sha256": "5705fb3aa4636507d1ebe55d86dbc992fde9baca309d1d75dada3303a79a6dbd",
+      "size": 67556
+    },
+    {
+      "file": "data/districts.json",
+      "sha256": "e56d74d3d7c680e67724f436ca2fd63ec87e23092af4ff79ab22dbf835f32162",
+      "size": 168681
+    },
+    {
+      "file": "public/maps/india.geojson",
+      "sha256": "a82364af307d574fc9e51f2a2f8dc1cbff0206677e6bd857ed7a46be113b805e",
+      "size": 63408
+    },
+    {
+      "file": "public/maps/districts.geojson",
+      "sha256": "1217ec722f1ecac4d7105f86de798d67b387664f712fe2229440251ad9a9c85e",
+      "size": 4976524
+    },
+    {
+      "file": "public/maps/states.geojson",
+      "sha256": "6f7cb591fa3f26d6f91f1dcca2790e7aff105e1f311a55ddade872cf27a996f6",
+      "size": 226578
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+services:
+  db:
+    image: postgis/postgis:17-3.5
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: bharat
+      POSTGRES_USER: bharat
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a strong URL-safe POSTGRES_PASSWORD in .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bharat -d bharat"]
+      interval: 5s
+      timeout: 4s
+      retries: 30
+  app:
+    build:
+      context: .
+      args:
+        SITE_URL: ${SITE_URL:-http://localhost:3000}
+    environment:
+      DATABASE_URL: postgresql://bharat:${POSTGRES_PASSWORD}@db:5432/bharat
+      SITE_URL: ${SITE_URL:-http://localhost:3000}
+      GUIDE_KEY: ${GUIDE_KEY:-}
+      GUIDE_BASE: ${GUIDE_BASE:-}
+      GUIDE_MODEL: ${GUIDE_MODEL:-}
+      TRUST_PROXY: ${TRUST_PROXY:-0}
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["sh","-c","npm run import && exec npm start"]
+    ports:
+      - "127.0.0.1:3000:3000"
+volumes:
+  pgdata:

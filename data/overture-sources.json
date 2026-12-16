@@ -1,0 +1,115 @@
+{
+  "citation": "Overture Maps Foundation and contributors, Places 2026-11-18.0. India extract using DataMeet Maps and Local Government Directory boundaries.",
+  "release": "overture-places-india-2026-11-18",
+  "source": "https://yashveeeeeeer.github.io/india-geodata/places/",
+  "files": [
+    {
+      "filename": "categories-a-b.zip",
+      "format": "GeoJSON ZIP",
+      "size_bytes": 23238788,
+      "size": "22.2 MB",
+      "description": "India \u00c2\u00b7 category group A-B",
+      "storage": "release",
+      "release_tag": "overture-places-india-2026-11-18",
+      "sha256": "e4f7e463ac6a8e65c99f74c1d045dec7efcc718cc51b149b8c0e32ce6ea9e70c",
+      "derived": true,
+      "row_count": 307255
+    },
+    {
+      "filename": "categories-c-d.zip",
+      "format": "GeoJSON ZIP",
+      "size_bytes": 32487261,
+      "size": "31.0 MB",
+      "description": "India \u00c2\u00b7 category group C-D",
+      "storage": "release",
+      "release_tag": "overture-places-india-2026-11-18",
+      "sha256": "23994aa44c3a1d366084086331a6ec98660ce31503e7ce0cfc57e1787082043f",
+      "derived": true,
+      "row_count": 428345
+    },
+    {
+      "filename": "categories-e-g.zip",
+      "format": "GeoJSON ZIP",
+      "size_bytes": 64930423,
+      "size": "61.9 MB",
+      "description": "India \u00c2\u00b7 category group E-G",
+      "storage": "release",
+      "release_tag": "overture-places-india-2026-11-18",
+      "sha256": "9a2f06370fad85a1a792c80020dedc4781d79e3d351f17455e8127a018e891c5",
+      "derived": true,
+      "row_count": 883394
+    },
+    {
+      "filename": "categories-h-l.zip",
+      "format": "GeoJSON ZIP",
+      "size_bytes": 30725395,
+      "size": "29.3 MB",
+      "description": "India \u00c2\u00b7 category group H-L",
+      "storage": "release",
+      "release_tag": "overture-places-india-2026-11-18",
+      "sha256": "bcb57dd2d43b475d294ba8b6c57bb56696676045fca290794b4f773edb58fc15",
+      "derived": true,
+      "row_count": 404095
+    },
+    {
+      "filename": "categories-historic_site.zip",
+      "format": "GeoJSON ZIP",
+      "size_bytes": 6007938,
+      "size": "5.7 MB",
+      "description": "India \u00c2\u00b7 historic site",
+      "storage": "release",
+      "release_tag": "overture-places-india-2026-11-18",
+      "sha256": "68d781e868e84337a3bd39b37b8cef6a505e03fb42b56a6524211eff02ce8819",
+      "derived": true,
+      "row_count": 81631
+    },
+    {
+      "filename": "categories-m-p.zip",
+      "format": "GeoJSON ZIP",
+      "size_bytes": 49237337,
+      "size": "47.0 MB",
+      "description": "India \u00c2\u00b7 category group M-P",
+      "storage": "release",
+      "release_tag": "overture-places-india-2026-11-18",
+      "sha256": "6dd7a042b4a6a487a4f908ba60c41281400dd0145aaeaaf0c4d1864f26380e5b",
+      "derived": true,
+      "row_count": 650475
+    },
+    {
+      "filename": "categories-q-s.zip",
+      "format": "GeoJSON ZIP",
+      "size_bytes": 56822536,
+      "size": "54.2 MB",
+      "description": "India \u00c2\u00b7 category group Q-S",
+      "storage": "release",
+      "release_tag": "overture-places-india-2026-11-18",
+      "sha256": "52961347daf326c2e90d90bd97303e66e598fec1b5685d550cbd47442cb162a4",
+      "derived": true,
+      "row_count": 763413
+    },
+    {
+      "filename": "categories-restaurant.zip",
+      "format": "GeoJSON ZIP",
+      "size_bytes": 13699944,
+      "size": "13.1 MB",
+      "description": "India \u00c2\u00b7 restaurant",
+      "storage": "release",
+      "release_tag": "overture-places-india-2026-11-18",
+      "sha256": "664900e6d246e5f0325428e34c0d9864005723b9e7a92f26a159f0728d975a66",
+      "derived": true,
+      "row_count": 181997
+    },
+    {
+      "filename": "categories-t-z.zip",
+      "format": "GeoJSON ZIP",
+      "size_bytes": 36273575,
+      "size": "34.6 MB",
+      "description": "India \u00c2\u00b7 category group T-Z",
+      "storage": "release",
+      "release_tag": "overture-places-india-2026-11-18",
+      "sha256": "ffbdfb9d7c38ebfdd319757bf0aa3463b8225089c68407145eded4edc637a503",
+      "derived": true,
+      "row_count": 484651
+    }
+  ]
+}

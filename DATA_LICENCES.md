@@ -1,0 +1,14 @@
+# Data licences
+
+Retain this file, [attribution list](ASSET_ATTRIBUTIONS.md), the asset manifests and the complete [place notices](public/licences/places.txt) with the release. Preserve credits on the [public sources page](http://localhost:3000/sources).
+
+- **LGD.** Ministry of Panchayati Raj, Government of India. Map data from LGD and NIC Bharatmaps via bharatlas, December 2026, simplified for travel planning. The [LGD copyright policy](https://lgdirectory.gov.in/copyRightPolicy.do) calls for accurate use and prominent attribution. Third-party rights remain separate. Review [administrative notes](docs/geography.md) for gaps and map treatment.
+- **Overture.** Overture Maps Foundation and contributors, Places 2026-11-18.0. India Geodata used DataMeet Maps (SOI variant, CC BY 4.0) and Local Government Directory boundaries. Selected, deduplicated and assigned to districts. Per-record identifiers retain CDLA Permissive 2.0, Apache 2.0 and CC0 terms. Preserve the agreements, provider credits, Foursquare notice and modification statement in [places.txt](public/licences/places.txt). See [record sources](docs/places.md).
+- **Wikidata.** Structured data released under [CC0](https://www.wikidata.org/wiki/Wikidata:Licensing). Linked photographs have individual licences.
+- **OpenStreetMap.** © OpenStreetMap contributors. [Open Database License 1.0](https://www.openstreetmap.org/copyright). The optional [Agra database](data/optional/osm) is kept separate from the search catalogue. Retain the mapped [site geometry](data/model-footprints.json), offer it under the ODbL and comply with applicable attribution and share-alike obligations when using derived data.
+- **Natural Earth.** Public-domain [shaded relief](https://www.naturalearthdata.com/downloads/50m-raster-data/50m-shaded-relief/), cropped and mapped to India.
+- **Photos.** The individual Creative Commons attribution or attribution-sharealike licences in the [photo ledger](docs/photographs.md) permit reuse and adaptation with their conditions. Retain the author, linked source, applicable version, modification notice and same-licence conditions for adapted BY-SA works.
+- **Mint.** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) AI-generated models, optimized locally. Credit and acquisition details in [models.md](docs/models.md). They are illustrations.
+- **Original work and dependencies.** No general software redistribution licence is assigned by this project. Third-party terms apply independently. In particular, distributing a compiled PostGIS bundle requires attention to the [upstream extension licence](https://github.com/electric-sql/pglite). The source archive excludes dependency binaries. Install dependencies with the supplied lockfile.
+
+Official tourism and heritage pages are referenced for facts and links. No blanket permission to republish those sites, their photographs or branding is implied.

@@ -1,0 +1,791 @@
+id,name,stateId,slug,lat,lon,source,verified
+501,Adilabad,36,adilabad,19.54368,78.610195,https://lgdirectory.gov.in/,2026-12-16
+667,Agar-Malwa,23,agar-malwa,23.932875,76.144626,https://lgdirectory.gov.in/,2026-12-16
+118,Agra,9,agra,27.075335,77.876622,https://lgdirectory.gov.in/,2026-12-16
+466,Ahilyanagar,27,ahilyanagar,19.16589,74.856336,https://lgdirectory.gov.in/,2026-12-16
+438,Ahmedabad,24,ahmedabad,22.74312,72.296436,https://lgdirectory.gov.in/,2026-12-16
+261,Aizawl,15,aizawl,23.864955,92.901524,https://lgdirectory.gov.in/,2026-12-16
+86,Ajmer,8,ajmer,26.334015,74.717631,https://lgdirectory.gov.in/,2026-12-16
+467,Akola,27,akola,20.7611,77.191461,https://lgdirectory.gov.in/,2026-12-16
+554,Alappuzha,32,alappuzha,9.496775,76.411944,https://lgdirectory.gov.in/,2026-12-16
+119,Aligarh,9,aligarh,27.88257,78.137255,https://lgdirectory.gov.in/,2026-12-16
+664,Alipurduar,19,alipurduar,26.62719,89.454879,https://lgdirectory.gov.in/,2026-12-16
+639,Alirajpur,23,alirajpur,22.2867,74.356218,https://lgdirectory.gov.in/,2026-12-16
+745,Alluri Sitharama Raju,28,alluri-sitharama-raju,18.060775,82.674575,https://lgdirectory.gov.in/,2026-12-16
+45,Almora,5,almora,29.704025,79.432765,https://lgdirectory.gov.in/,2026-12-16
+87,Alwar,8,alwar,27.4109,76.616308,https://lgdirectory.gov.in/,2026-12-16
+58,Ambala,6,ambala,30.34434,76.950725,https://lgdirectory.gov.in/,2026-12-16
+121,Ambedkar Nagar,9,ambedkar-nagar,26.404395,82.606731,https://lgdirectory.gov.in/,2026-12-16
+640,Amethi,9,amethi,26.3482,81.626979,https://lgdirectory.gov.in/,2026-12-16
+468,Amravati,27,amravati,21.152885,77.644726,https://lgdirectory.gov.in/,2026-12-16
+439,Amreli,24,amreli,21.41751,71.216024,https://lgdirectory.gov.in/,2026-12-16
+27,Amritsar,3,amritsar,31.77216,74.832465,https://lgdirectory.gov.in/,2026-12-16
+154,Amroha,9,amroha,28.76098,78.282103,https://lgdirectory.gov.in/,2026-12-16
+744,Anakapalli,28,anakapalli,17.66929,82.750114,https://lgdirectory.gov.in/,2026-12-16
+440,Anand,24,anand,22.415745,72.718022,https://lgdirectory.gov.in/,2026-12-16
+502,Ananthapuramu,28,ananthapuramu,14.73011,77.433403,https://lgdirectory.gov.in/,2026-12-16
+1,Anantnag,1,anantnag,33.80985,75.276895,https://lgdirectory.gov.in/,2026-12-16
+628,Anjaw,12,anjaw,28.03466,96.847914,https://lgdirectory.gov.in/,2026-12-16
+753,Annamayya,28,annamayya,13.896745,78.653107,https://lgdirectory.gov.in/,2026-12-16
+344,Anugola,21,anugola,21.106395,84.955393,https://lgdirectory.gov.in/,2026-12-16
+390,Anuppur,23,anuppur,23.03316,81.74979,https://lgdirectory.gov.in/,2026-12-16
+188,Araria,10,araria,26.26405,87.369546,https://lgdirectory.gov.in/,2026-12-16
+610,Ariyalur,33,ariyalur,11.151945,79.259833,https://lgdirectory.gov.in/,2026-12-16
+672,Arvalli,24,arvalli,23.489565,73.400792,https://lgdirectory.gov.in/,2026-12-16
+611,Arwal,10,arwal,25.179465,84.659148,https://lgdirectory.gov.in/,2026-12-16
+391,Ashoknagar,23,ashoknagar,24.62327,77.876392,https://lgdirectory.gov.in/,2026-12-16
+122,Auraiya,9,auraiya,26.654995,79.515054,https://lgdirectory.gov.in/,2026-12-16
+189,Aurangabad,10,aurangabad,24.80395,84.411986,https://lgdirectory.gov.in/,2026-12-16
+140,Ayodhya,9,ayodhya,26.638395,82.054494,https://lgdirectory.gov.in/,2026-12-16
+123,Azamgarh,9,azamgarh,26.023405,83.028706,https://lgdirectory.gov.in/,2026-12-16
+524,Bagalkote,29,bagalkote,16.29212,75.580009,https://lgdirectory.gov.in/,2026-12-16
+46,Bageshwar,5,bageshwar,30.009,79.92819,https://lgdirectory.gov.in/,2026-12-16
+124,Baghpat,9,baghpat,29.03697,77.3074,https://lgdirectory.gov.in/,2026-12-16
+125,Bahraich,9,bahraich,27.731445,81.4827,https://lgdirectory.gov.in/,2026-12-16
+739,Bajali,18,bajali,26.507845,91.124577,https://lgdirectory.gov.in/,2026-12-16
+616,Baksa,18,baksa,26.632545,91.203263,https://lgdirectory.gov.in/,2026-12-16
+392,Balaghat,23,balaghat,21.859425,80.313418,https://lgdirectory.gov.in/,2026-12-16
+345,Balangir,21,balangir,20.61093,83.168132,https://lgdirectory.gov.in/,2026-12-16
+346,Baleshwar,21,baleshwar,21.51987,86.877727,https://lgdirectory.gov.in/,2026-12-16
+528,Ballari,29,ballari,15.348095,76.804987,https://lgdirectory.gov.in/,2026-12-16
+126,Ballia,9,ballia,25.873795,84.121364,https://lgdirectory.gov.in/,2026-12-16
+646,Balod,22,balod,20.726875,81.14422,https://lgdirectory.gov.in/,2026-12-16
+644,Balodabazar-Bhatapara,22,balodabazar-bhatapara,21.57312,82.299577,https://lgdirectory.gov.in/,2026-12-16
+775,Balotra,8,balotra,25.842305,72.223366,https://lgdirectory.gov.in/,2026-12-16
+127,Balrampur,9,balrampur,27.448205,82.394926,https://lgdirectory.gov.in/,2026-12-16
+649,Balrampur-Ramanujganj,22,balrampur-ramanujganj,23.63007,83.480818,https://lgdirectory.gov.in/,2026-12-16
+441,Banas Kantha,24,banas-kantha,24.271875,72.52872,https://lgdirectory.gov.in/,2026-12-16
+128,Banda,9,banda,25.44451,80.560076,https://lgdirectory.gov.in/,2026-12-16
+623,Bandipora,1,bandipora,34.54486,74.941795,https://lgdirectory.gov.in/,2026-12-16
+190,Banka,10,banka,24.831355,86.813443,https://lgdirectory.gov.in/,2026-12-16
+305,Bankura,19,bankura,23.13925,87.21081,https://lgdirectory.gov.in/,2026-12-16
+88,Banswara,8,banswara,23.491605,74.35161,https://lgdirectory.gov.in/,2026-12-16
+750,Bapatla,28,bapatla,15.929945,80.386937,https://lgdirectory.gov.in/,2026-12-16
+129,Bara Banki,9,bara-banki,26.938775,81.385862,https://lgdirectory.gov.in/,2026-12-16
+347,Baragada,21,baragada,21.23699,83.566369,https://lgdirectory.gov.in/,2026-12-16
+3,Baramulla,1,baramulla,34.17103,74.311604,https://lgdirectory.gov.in/,2026-12-16
+89,Baran,8,baran,24.92046,76.68273,https://lgdirectory.gov.in/,2026-12-16
+130,Bareilly,9,bareilly,28.45652,79.393402,https://lgdirectory.gov.in/,2026-12-16
+90,Barmer,8,barmer,25.581415,71.192393,https://lgdirectory.gov.in/,2026-12-16
+605,Barnala,3,barnala,30.3714,75.503885,https://lgdirectory.gov.in/,2026-12-16
+280,Barpeta,18,barpeta,26.36033,91.061685,https://lgdirectory.gov.in/,2026-12-16
+393,Barwani,23,barwani,21.75206,74.892086,https://lgdirectory.gov.in/,2026-12-16
+374,Bastar,22,bastar,19.12651,81.821793,https://lgdirectory.gov.in/,2026-12-16
+131,Basti,9,basti,26.839,82.53531,https://lgdirectory.gov.in/,2026-12-16
+28,Bathinda,3,bathinda,30.17924,75.047029,https://lgdirectory.gov.in/,2026-12-16
+774,Beawar,8,beawar,26.05803,74.203175,https://lgdirectory.gov.in/,2026-12-16
+470,Beed,27,beed,18.992395,75.908618,https://lgdirectory.gov.in/,2026-12-16
+191,Begusarai,10,begusarai,25.50928,86.097734,https://lgdirectory.gov.in/,2026-12-16
+527,Belagavi,29,belagavi,16.165,74.889628,https://lgdirectory.gov.in/,2026-12-16
+650,Bemetara,22,bemetara,21.677225,81.43591,https://lgdirectory.gov.in/,2026-12-16
+526,Bengaluru Rural,29,bengaluru-rural,13.180235,77.338929,https://lgdirectory.gov.in/,2026-12-16
+631,Bengaluru South,29,bengaluru-south,12.718365,77.318289,https://lgdirectory.gov.in/,2026-12-16
+525,Bengaluru Urban,29,bengaluru-urban,12.946615,77.552702,https://lgdirectory.gov.in/,2026-12-16
+394,Betul,23,betul,21.879705,77.875265,https://lgdirectory.gov.in/,2026-12-16
+179,Bhadohi,9,bhadohi,25.354235,82.498597,https://lgdirectory.gov.in/,2026-12-16
+690,Bhadradri Kothagudem,36,bhadradri-kothagudem,17.71821,80.568381,https://lgdirectory.gov.in/,2026-12-16
+348,Bhadrak,21,bhadrak,20.98052,86.596795,https://lgdirectory.gov.in/,2026-12-16
+192,Bhagalpur,10,bhagalpur,25.286585,87.130487,https://lgdirectory.gov.in/,2026-12-16
+471,Bhandara,27,bhandara,21.124075,79.792943,https://lgdirectory.gov.in/,2026-12-16
+91,Bharatpur,8,bharatpur,27.024565,77.29192,https://lgdirectory.gov.in/,2026-12-16
+442,Bharuch,24,bharuch,21.81788,72.973518,https://lgdirectory.gov.in/,2026-12-16
+443,Bhavnagar,24,bhavnagar,21.56354,71.907029,https://lgdirectory.gov.in/,2026-12-16
+92,Bhilwara,8,bhilwara,25.46795,74.696445,https://lgdirectory.gov.in/,2026-12-16
+395,Bhind,23,bhind,26.35126,78.68564,https://lgdirectory.gov.in/,2026-12-16
+59,Bhiwani,6,bhiwani,28.73107,75.893169,https://lgdirectory.gov.in/,2026-12-16
+193,Bhojpur,10,bhojpur,25.451995,84.56426,https://lgdirectory.gov.in/,2026-12-16
+396,Bhopal,23,bhopal,23.48003,77.393632,https://lgdirectory.gov.in/,2026-12-16
+787,Bichom,12,bichom,27.31808,92.868606,https://lgdirectory.gov.in/,2026-12-16
+529,Bidar,29,bidar,18.02405,77.248668,https://lgdirectory.gov.in/,2026-12-16
+636,Bijapur,22,bijapur,18.76777,80.73826,https://lgdirectory.gov.in/,2026-12-16
+132,Bijnor,9,bijnor,29.40658,78.481948,https://lgdirectory.gov.in/,2026-12-16
+93,Bikaner,8,bikaner,28.11901,73.111532,https://lgdirectory.gov.in/,2026-12-16
+375,Bilaspur,22,bilaspur,22.164615,82.136027,https://lgdirectory.gov.in/,2026-12-16
+15,Bilaspur,2,bilaspur,31.40448,76.639137,https://lgdirectory.gov.in/,2026-12-16
+307,Birbhum,19,birbhum,24.064445,87.694691,https://lgdirectory.gov.in/,2026-12-16
+252,Bishnupur,14,bishnupur,24.52682,93.792387,https://lgdirectory.gov.in/,2026-12-16
+705,Biswanath,18,biswanath,26.78445,93.311235,https://lgdirectory.gov.in/,2026-12-16
+322,Bokaro,20,bokaro,23.697325,85.993575,https://lgdirectory.gov.in/,2026-12-16
+281,Bongaigaon,18,bongaigaon,26.348745,90.629774,https://lgdirectory.gov.in/,2026-12-16
+676,Botad,24,botad,22.04553,71.675237,https://lgdirectory.gov.in/,2026-12-16
+349,Boudh,21,boudh,20.641525,83.998359,https://lgdirectory.gov.in/,2026-12-16
+133,Budaun,9,budaun,28.067165,79.044507,https://lgdirectory.gov.in/,2026-12-16
+2,Budgam,1,budgam,33.90652,74.624281,https://lgdirectory.gov.in/,2026-12-16
+134,Bulandshahr,9,bulandshahr,28.38883,77.975655,https://lgdirectory.gov.in/,2026-12-16
+472,Buldhana,27,buldhana,20.565115,76.408958,https://lgdirectory.gov.in/,2026-12-16
+94,Bundi,8,bundi,25.43783,75.737692,https://lgdirectory.gov.in/,2026-12-16
+397,Burhanpur,23,burhanpur,21.341955,76.373647,https://lgdirectory.gov.in/,2026-12-16
+194,Buxar,10,buxar,25.506265,84.108982,https://lgdirectory.gov.in/,2026-12-16
+282,Cachar,18,cachar,24.756665,92.87914,https://lgdirectory.gov.in/,2026-12-16
+77,Central,7,central,28.64325,77.159008,https://lgdirectory.gov.in/,2026-12-16
+796,Central North,7,central-north,28.697515,77.144905,https://lgdirectory.gov.in/,2026-12-16
+531,Chamarajanagar,29,chamarajanagar,11.957695,77.120344,https://lgdirectory.gov.in/,2026-12-16
+16,Chamba,2,chamba,32.695165,76.163589,https://lgdirectory.gov.in/,2026-12-16
+47,Chamoli,5,chamoli,30.501605,79.619064,https://lgdirectory.gov.in/,2026-12-16
+48,Champawat,5,champawat,29.237305,80.102806,https://lgdirectory.gov.in/,2026-12-16
+262,Champhai,15,champhai,23.19759,93.269076,https://lgdirectory.gov.in/,2026-12-16
+135,Chandauli,9,chandauli,25.12787,83.249044,https://lgdirectory.gov.in/,2026-12-16
+253,Chandel,14,chandel,24.160525,93.972819,https://lgdirectory.gov.in/,2026-12-16
+44,Chandigarh,4,chandigarh,30.73084,76.783313,https://lgdirectory.gov.in/,2026-12-16
+473,Chandrapur,27,chandrapur,20.09397,79.506319,https://lgdirectory.gov.in/,2026-12-16
+229,Changlang,12,changlang,27.269655,96.05856,https://lgdirectory.gov.in/,2026-12-16
+798,Changthang,37,changthang,,,https://lgdirectory.gov.in/,2026-12-16
+708,Charaideo,18,charaideo,27.073695,95.068208,https://lgdirectory.gov.in/,2026-12-16
+701,Charkhi Dadri,6,charkhi-dadri,28.59987,76.112388,https://lgdirectory.gov.in/,2026-12-16
+323,Chatra,20,chatra,24.097255,84.868091,https://lgdirectory.gov.in/,2026-12-16
+730,Chengalpattu,33,chengalpattu,12.61308,80.003895,https://lgdirectory.gov.in/,2026-12-16
+568,Chennai,33,chennai,13.042985,80.220339,https://lgdirectory.gov.in/,2026-12-16
+398,Chhatarpur,23,chhatarpur,24.75704,79.675356,https://lgdirectory.gov.in/,2026-12-16
+469,Chhatrapati Sambhajinagar,27,chhatrapati-sambhajinagar,20.020465,75.151561,https://lgdirectory.gov.in/,2026-12-16
+399,Chhindwara,23,chhindwara,22.20624,78.79948,https://lgdirectory.gov.in/,2026-12-16
+668,Chhotaudepur,24,chhotaudepur,22.22329,73.779169,https://lgdirectory.gov.in/,2026-12-16
+630,Chikkaballapura,29,chikkaballapura,13.59471,77.778991,https://lgdirectory.gov.in/,2026-12-16
+532,Chikkamagaluru,29,chikkamagaluru,13.405255,75.637604,https://lgdirectory.gov.in/,2026-12-16
+612,Chirang,18,chirang,26.64223,90.629694,https://lgdirectory.gov.in/,2026-12-16
+533,Chitradurga,29,chitradurga,14.305365,76.529672,https://lgdirectory.gov.in/,2026-12-16
+136,Chitrakoot,9,chitrakoot,25.216595,81.104143,https://lgdirectory.gov.in/,2026-12-16
+503,Chittoor,28,chittoor,13.204895,79.003709,https://lgdirectory.gov.in/,2026-12-16
+95,Chittorgarh,8,chittorgarh,24.71648,74.472894,https://lgdirectory.gov.in/,2026-12-16
+758,Chumoukedima,13,chumoukedima,25.760245,93.783747,https://lgdirectory.gov.in/,2026-12-16
+254,Churachandpur,14,churachandpur,24.27832,93.671426,https://lgdirectory.gov.in/,2026-12-16
+96,Churu,8,churu,28.204145,74.691828,https://lgdirectory.gov.in/,2026-12-16
+569,Coimbatore,33,coimbatore,10.813945,77.082433,https://lgdirectory.gov.in/,2026-12-16
+308,Cooch Behar,19,cooch-behar,26.25621,89.419981,https://lgdirectory.gov.in/,2026-12-16
+570,Cuddalore,33,cuddalore,11.51542,79.338284,https://lgdirectory.gov.in/,2026-12-16
+465,Dadra and Nagar Haveli,38,dadra-and-nagar-haveli,20.20442,73.006585,https://lgdirectory.gov.in/,2026-12-16
+445,Dahod,24,dahod,22.919795,74.134268,https://lgdirectory.gov.in/,2026-12-16
+376,Dakshin Bastar Dantewada,22,dakshin-bastar-dantewada,18.80576,81.424862,https://lgdirectory.gov.in/,2026-12-16
+310,Dakshin Dinajpur,19,dakshin-dinajpur,25.388125,88.506406,https://lgdirectory.gov.in/,2026-12-16
+534,Dakshina Kannada,29,dakshina-kannada,12.82063,75.227654,https://lgdirectory.gov.in/,2026-12-16
+463,Daman,38,daman,20.41688,72.846116,https://lgdirectory.gov.in/,2026-12-16
+400,Damoh,23,damoh,23.797685,79.542514,https://lgdirectory.gov.in/,2026-12-16
+444,Dangs,24,dangs,20.788785,73.709537,https://lgdirectory.gov.in/,2026-12-16
+195,Darbhanga,10,darbhanga,26.08153,86.033455,https://lgdirectory.gov.in/,2026-12-16
+309,Darjeeling,19,darjeeling,26.83597,88.305933,https://lgdirectory.gov.in/,2026-12-16
+283,Darrang,18,darrang,26.427735,92.003805,https://lgdirectory.gov.in/,2026-12-16
+401,Datia,23,datia,25.86321,78.632927,https://lgdirectory.gov.in/,2026-12-16
+97,Dausa,8,dausa,26.80496,76.445387,https://lgdirectory.gov.in/,2026-12-16
+535,Davanagere,29,davanagere,14.253595,75.827947,https://lgdirectory.gov.in/,2026-12-16
+351,Debagada,21,debagada,21.44603,84.716201,https://lgdirectory.gov.in/,2026-12-16
+767,Deeg,8,deeg,27.50745,77.205428,https://lgdirectory.gov.in/,2026-12-16
+49,Dehradun,5,dehradun,30.497445,77.863552,https://lgdirectory.gov.in/,2026-12-16
+324,Deoghar,20,deoghar,24.331255,86.716536,https://lgdirectory.gov.in/,2026-12-16
+137,Deoria,9,deoria,26.426445,83.762346,https://lgdirectory.gov.in/,2026-12-16
+674,Devbhumi Dwarka,24,devbhumi-dwarka,22.14361,69.427253,https://lgdirectory.gov.in/,2026-12-16
+402,Dewas,23,dewas,22.805575,76.294345,https://lgdirectory.gov.in/,2026-12-16
+269,Dhalai,16,dhalai,23.82466,91.96948,https://lgdirectory.gov.in/,2026-12-16
+377,Dhamtari,22,dhamtari,20.53591,81.716141,https://lgdirectory.gov.in/,2026-12-16
+325,Dhanbad,20,dhanbad,23.843505,86.464088,https://lgdirectory.gov.in/,2026-12-16
+403,Dhar,23,dhar,22.57835,75.22575,https://lgdirectory.gov.in/,2026-12-16
+488,Dharashiv,27,dharashiv,18.1705,76.116781,https://lgdirectory.gov.in/,2026-12-16
+571,Dharmapuri,33,dharmapuri,12.145005,78.113288,https://lgdirectory.gov.in/,2026-12-16
+536,Dharwad,29,dharwad,15.3717,75.133896,https://lgdirectory.gov.in/,2026-12-16
+284,Dhemaji,18,dhemaji,27.597835,94.728703,https://lgdirectory.gov.in/,2026-12-16
+352,Dhenkanal,21,dhenkanal,20.83844,85.600646,https://lgdirectory.gov.in/,2026-12-16
+98,Dholpur,8,dholpur,26.65168,77.623996,https://lgdirectory.gov.in/,2026-12-16
+285,Dhubri,18,dhubri,26.13149,90.125371,https://lgdirectory.gov.in/,2026-12-16
+474,Dhule,27,dhule,21.13193,74.48962,https://lgdirectory.gov.in/,2026-12-16
+230,Dibang Valley,12,dibang-valley,28.869245,95.928877,https://lgdirectory.gov.in/,2026-12-16
+286,Dibrugarh,18,dibrugarh,27.399105,94.994809,https://lgdirectory.gov.in/,2026-12-16
+768,Didwana-Kuchaman,8,didwana-kuchaman,27.1324,74.77308,https://lgdirectory.gov.in/,2026-12-16
+299,Dima Hasao,18,dima-hasao,25.399985,93.075747,https://lgdirectory.gov.in/,2026-12-16
+244,Dimapur,13,dimapur,25.90723,93.74087,https://lgdirectory.gov.in/,2026-12-16
+572,Dindigul,33,dindigul,10.42528,77.815104,https://lgdirectory.gov.in/,2026-12-16
+404,Dindori,23,dindori,22.904585,80.886212,https://lgdirectory.gov.in/,2026-12-16
+464,Diu,38,diu,20.720535,70.934359,https://lgdirectory.gov.in/,2026-12-16
+4,Doda,1,doda,33.135805,75.602114,https://lgdirectory.gov.in/,2026-12-16
+747,Dr. B.R. Ambedkar Konaseema,28,dr-b-r-ambedkar-konaseema,16.63746,82.076855,https://lgdirectory.gov.in/,2026-12-16
+801,Drass,37,drass,,,https://lgdirectory.gov.in/,2026-12-16
+326,Dumka,20,dumka,24.317655,87.277367,https://lgdirectory.gov.in/,2026-12-16
+99,Dungarpur,8,dungarpur,23.671155,73.816396,https://lgdirectory.gov.in/,2026-12-16
+378,Durg,22,durg,21.20124,81.40049,https://lgdirectory.gov.in/,2026-12-16
+78,East,7,east,28.622335,77.299709,https://lgdirectory.gov.in/,2026-12-16
+273,East Garo Hills,17,east-garo-hills,25.61354,90.635039,https://lgdirectory.gov.in/,2026-12-16
+505,East Godavari,28,east-godavari,16.99524,81.717598,https://lgdirectory.gov.in/,2026-12-16
+657,East Jaintia Hills,17,east-jaintia-hills,25.24935,92.483679,https://lgdirectory.gov.in/,2026-12-16
+231,East Kameng,12,east-kameng,27.56494,92.972123,https://lgdirectory.gov.in/,2026-12-16
+274,East Khasi Hills,17,east-khasi-hills,25.40645,91.828262,https://lgdirectory.gov.in/,2026-12-16
+232,East Siang,12,east-siang,28.066025,95.393345,https://lgdirectory.gov.in/,2026-12-16
+327,East Singhbum,20,east-singhbum,22.6117,86.38198,https://lgdirectory.gov.in/,2026-12-16
+740,Eastern West Khasi Hills,17,eastern-west-khasi-hills,25.61649,91.5646,https://lgdirectory.gov.in/,2026-12-16
+748,Eluru,28,eluru,17.002335,81.089076,https://lgdirectory.gov.in/,2026-12-16
+555,Ernakulam,32,ernakulam,10.044055,76.499156,https://lgdirectory.gov.in/,2026-12-16
+573,Erode,33,erode,11.42069,77.330749,https://lgdirectory.gov.in/,2026-12-16
+138,Etah,9,etah,27.556535,78.599729,https://lgdirectory.gov.in/,2026-12-16
+139,Etawah,9,etawah,26.716165,79.091365,https://lgdirectory.gov.in/,2026-12-16
+60,Faridabad,6,faridabad,28.35589,77.326094,https://lgdirectory.gov.in/,2026-12-16
+29,Faridkot,3,faridkot,30.60432,74.794053,https://lgdirectory.gov.in/,2026-12-16
+141,Farrukhabad,9,farrukhabad,27.436475,79.490043,https://lgdirectory.gov.in/,2026-12-16
+61,Fatehabad,6,fatehabad,29.535045,75.575523,https://lgdirectory.gov.in/,2026-12-16
+30,Fatehgarh Sahib,3,fatehgarh-sahib,30.663375,76.381048,https://lgdirectory.gov.in/,2026-12-16
+142,Fatehpur,9,fatehpur,25.834805,80.913561,https://lgdirectory.gov.in/,2026-12-16
+651,Fazilka,3,fazilka,30.31421,74.120899,https://lgdirectory.gov.in/,2026-12-16
+31,Ferozepur,3,ferozepur,30.876415,74.652968,https://lgdirectory.gov.in/,2026-12-16
+143,Firozabad,9,firozabad,27.193965,78.460749,https://lgdirectory.gov.in/,2026-12-16
+537,Gadag,29,gadag,15.41594,75.681727,https://lgdirectory.gov.in/,2026-12-16
+475,Gadchiroli,27,gadchiroli,19.756525,80.163908,https://lgdirectory.gov.in/,2026-12-16
+353,Gajapati,21,gajapati,19.196485,84.185801,https://lgdirectory.gov.in/,2026-12-16
+626,Ganderbal,1,ganderbal,34.25211,74.958872,https://lgdirectory.gov.in/,2026-12-16
+446,Gandhinagar,24,gandhinagar,23.282135,72.654523,https://lgdirectory.gov.in/,2026-12-16
+100,Ganganagar,8,ganganagar,29.461315,73.584634,https://lgdirectory.gov.in/,2026-12-16
+225,Gangtok,11,gangtok,27.297735,88.555173,https://lgdirectory.gov.in/,2026-12-16
+354,Ganjam,21,ganjam,19.60343,84.705565,https://lgdirectory.gov.in/,2026-12-16
+328,Garhwa,20,garhwa,24.055495,83.652683,https://lgdirectory.gov.in/,2026-12-16
+645,Gariyaband,22,gariyaband,20.431655,82.252576,https://lgdirectory.gov.in/,2026-12-16
+734,Gaurela-Pendra-Marwahi,22,gaurela-pendra-marwahi,22.83106,81.961298,https://lgdirectory.gov.in/,2026-12-16
+144,Gautam Buddha Nagar,9,gautam-buddha-nagar,28.37111,77.595167,https://lgdirectory.gov.in/,2026-12-16
+196,Gaya,10,gaya,24.678235,85.008567,https://lgdirectory.gov.in/,2026-12-16
+145,Ghaziabad,9,ghaziabad,28.766745,77.45943,https://lgdirectory.gov.in/,2026-12-16
+146,Ghazipur,9,ghazipur,25.608105,83.507287,https://lgdirectory.gov.in/,2026-12-16
+675,Gir Somnath,24,gir-somnath,20.92946,70.761089,https://lgdirectory.gov.in/,2026-12-16
+329,Giridih,20,giridih,24.33095,86.160637,https://lgdirectory.gov.in/,2026-12-16
+287,Goalpara,18,goalpara,26.047235,90.598023,https://lgdirectory.gov.in/,2026-12-16
+330,Godda,20,godda,24.863605,87.299489,https://lgdirectory.gov.in/,2026-12-16
+288,Golaghat,18,golaghat,26.308165,93.992323,https://lgdirectory.gov.in/,2026-12-16
+654,Gomati,16,gomati,23.42883,91.614173,https://lgdirectory.gov.in/,2026-12-16
+147,Gonda,9,gonda,27.10993,81.923217,https://lgdirectory.gov.in/,2026-12-16
+476,Gondia,27,gondia,21.142195,80.267371,https://lgdirectory.gov.in/,2026-12-16
+197,Gopalganj,10,gopalganj,26.42326,84.372061,https://lgdirectory.gov.in/,2026-12-16
+148,Gorakhpur,9,gorakhpur,26.66963,83.364275,https://lgdirectory.gov.in/,2026-12-16
+331,Gumla,20,gumla,23.16213,84.462617,https://lgdirectory.gov.in/,2026-12-16
+406,Guna,23,guna,24.50027,77.259675,https://lgdirectory.gov.in/,2026-12-16
+506,Guntur,28,guntur,16.28522,80.570046,https://lgdirectory.gov.in/,2026-12-16
+32,Gurdaspur,3,gurdaspur,31.905255,75.226795,https://lgdirectory.gov.in/,2026-12-16
+62,Gurugram,6,gurugram,28.371325,76.94198,https://lgdirectory.gov.in/,2026-12-16
+407,Gwalior,23,gwalior,26.032835,78.159142,https://lgdirectory.gov.in/,2026-12-16
+228,Gyalshing,11,gyalshing,27.423025,88.181718,https://lgdirectory.gov.in/,2026-12-16
+289,Hailakandi,18,hailakandi,24.51282,92.632432,https://lgdirectory.gov.in/,2026-12-16
+17,Hamirpur,2,hamirpur,31.65541,76.540821,https://lgdirectory.gov.in/,2026-12-16
+149,Hamirpur,9,hamirpur,25.819095,79.866205,https://lgdirectory.gov.in/,2026-12-16
+792,Hansi,6,hansi,29.18311,76.100433,https://lgdirectory.gov.in/,2026-12-16
+686,Hanumakonda,36,hanumakonda,18.032805,79.435851,https://lgdirectory.gov.in/,2026-12-16
+101,Hanumangarh,8,hanumangarh,29.365795,74.298308,https://lgdirectory.gov.in/,2026-12-16
+661,Hapur,9,hapur,28.716095,77.889362,https://lgdirectory.gov.in/,2026-12-16
+408,Harda,23,harda,22.2433,77.116414,https://lgdirectory.gov.in/,2026-12-16
+150,Hardoi,9,hardoi,27.33803,80.09786,https://lgdirectory.gov.in/,2026-12-16
+50,Haridwar,5,haridwar,29.914065,78.008118,https://lgdirectory.gov.in/,2026-12-16
+539,Hassan,29,hassan,13.03037,76.174198,https://lgdirectory.gov.in/,2026-12-16
+163,Hathras,9,hathras,27.572165,78.11251,https://lgdirectory.gov.in/,2026-12-16
+540,Haveri,29,haveri,14.71833,75.387347,https://lgdirectory.gov.in/,2026-12-16
+332,Hazaribagh,20,hazaribagh,24.087615,85.495136,https://lgdirectory.gov.in/,2026-12-16
+477,Hingoli,27,hingoli,19.61925,77.189342,https://lgdirectory.gov.in/,2026-12-16
+63,Hisar,6,hisar,29.236395,75.632005,https://lgdirectory.gov.in/,2026-12-16
+726,Hnahthial,15,hnahthial,22.95945,93.013729,https://lgdirectory.gov.in/,2026-12-16
+709,Hojai,18,hojai,25.963095,92.97602,https://lgdirectory.gov.in/,2026-12-16
+312,Hooghly,19,hooghly,22.908935,88.012418,https://lgdirectory.gov.in/,2026-12-16
+33,Hoshiarpur,3,hoshiarpur,31.608945,75.846273,https://lgdirectory.gov.in/,2026-12-16
+313,Howrah,19,howrah,22.492875,88.032103,https://lgdirectory.gov.in/,2026-12-16
+507,Hyderabad,36,hyderabad,17.39369,78.461143,https://lgdirectory.gov.in/,2026-12-16
+556,Idukki,32,idukki,9.81554,76.999702,https://lgdirectory.gov.in/,2026-12-16
+255,Imphal East,14,imphal-east,24.85325,94.010336,https://lgdirectory.gov.in/,2026-12-16
+256,Imphal West,14,imphal-west,24.79896,93.859942,https://lgdirectory.gov.in/,2026-12-16
+410,Indore,23,indore,22.7128,75.805788,https://lgdirectory.gov.in/,2026-12-16
+411,Jabalpur,23,jabalpur,23.22238,79.981861,https://lgdirectory.gov.in/,2026-12-16
+355,Jagatsinghapur,21,jagatsinghapur,20.18629,86.343894,https://lgdirectory.gov.in/,2026-12-16
+681,Jagitial,36,jagitial,18.81207,78.926471,https://lgdirectory.gov.in/,2026-12-16
+102,Jaipur,8,jaipur,26.97831,75.712799,https://lgdirectory.gov.in/,2026-12-16
+103,Jaisalmer,8,jaisalmer,27.027455,70.779384,https://lgdirectory.gov.in/,2026-12-16
+356,Jajpur,21,jajpur,20.871265,86.120512,https://lgdirectory.gov.in/,2026-12-16
+34,Jalandhar,3,jalandhar,31.291945,75.56817,https://lgdirectory.gov.in/,2026-12-16
+151,Jalaun,9,jalaun,26.104775,79.392534,https://lgdirectory.gov.in/,2026-12-16
+478,Jalgaon,27,jalgaon,20.842,75.527325,https://lgdirectory.gov.in/,2026-12-16
+479,Jalna,27,jalna,19.918795,75.869596,https://lgdirectory.gov.in/,2026-12-16
+104,Jalore,8,jalore,25.21116,72.320001,https://lgdirectory.gov.in/,2026-12-16
+314,Jalpaiguri,19,jalpaiguri,26.627365,88.733384,https://lgdirectory.gov.in/,2026-12-16
+5,Jammu,1,jammu,32.772095,74.921404,https://lgdirectory.gov.in/,2026-12-16
+447,Jamnagar,24,jamnagar,22.28022,70.126269,https://lgdirectory.gov.in/,2026-12-16
+333,Jamtara,20,jamtara,23.97751,86.925085,https://lgdirectory.gov.in/,2026-12-16
+198,Jamui,10,jamui,24.75781,86.301701,https://lgdirectory.gov.in/,2026-12-16
+689,Jangoan,36,jangoan,17.72532,79.276377,https://lgdirectory.gov.in/,2026-12-16
+379,Janjgir-Champa,22,janjgir-champa,21.98346,82.553546,https://lgdirectory.gov.in/,2026-12-16
+380,Jashpur,22,jashpur,22.76996,83.971299,https://lgdirectory.gov.in/,2026-12-16
+152,Jaunpur,9,jaunpur,25.79493,82.489142,https://lgdirectory.gov.in/,2026-12-16
+687,Jayashankar Bhupalapally,36,jayashankar-bhupalapally,18.50879,79.9616,https://lgdirectory.gov.in/,2026-12-16
+199,Jehanabad,10,jehanabad,25.152965,85.006199,https://lgdirectory.gov.in/,2026-12-16
+412,Jhabua,23,jhabua,22.886115,74.724759,https://lgdirectory.gov.in/,2026-12-16
+64,Jhajjar,6,jhajjar,28.59728,76.650817,https://lgdirectory.gov.in/,2026-12-16
+105,Jhalawar,8,jhalawar,24.313445,76.522588,https://lgdirectory.gov.in/,2026-12-16
+153,Jhansi,9,jhansi,25.530425,78.652892,https://lgdirectory.gov.in/,2026-12-16
+703,Jhargram,19,jhargram,22.33518,86.993681,https://lgdirectory.gov.in/,2026-12-16
+357,Jharsuguda,21,jharsuguda,21.800365,84.014466,https://lgdirectory.gov.in/,2026-12-16
+106,Jhunjhunu,8,jhunjhunu,28.079935,75.542216,https://lgdirectory.gov.in/,2026-12-16
+65,Jind,6,jind,29.45011,76.23493,https://lgdirectory.gov.in/,2026-12-16
+713,Jiribam,14,jiribam,24.696885,93.113043,https://lgdirectory.gov.in/,2026-12-16
+107,Jodhpur,8,jodhpur,26.40882,72.96381,https://lgdirectory.gov.in/,2026-12-16
+695,Jogulamba Gadwal,36,jogulamba-gadwal,16.101055,77.733585,https://lgdirectory.gov.in/,2026-12-16
+290,Jorhat,18,jorhat,26.64859,94.273137,https://lgdirectory.gov.in/,2026-12-16
+448,Junagadh,24,junagadh,21.30782,70.456031,https://lgdirectory.gov.in/,2026-12-16
+382,Kabeerdham,22,kabeerdham,22.11433,81.250771,https://lgdirectory.gov.in/,2026-12-16
+449,Kachchh,24,kachchh,23.73369,69.836611,https://lgdirectory.gov.in/,2026-12-16
+200,Kaimur (Bhabua),10,kaimur-bhabua,24.975605,83.576168,https://lgdirectory.gov.in/,2026-12-16
+66,Kaithal,6,kaithal,29.853055,76.468297,https://lgdirectory.gov.in/,2026-12-16
+711,Kakching,14,kakching,24.390635,93.879582,https://lgdirectory.gov.in/,2026-12-16
+746,Kakinada,28,kakinada,17.119785,82.184918,https://lgdirectory.gov.in/,2026-12-16
+538,Kalaburagi,29,kalaburagi,17.241305,76.776343,https://lgdirectory.gov.in/,2026-12-16
+358,Kalahandi,21,kalahandi,19.82799,83.042431,https://lgdirectory.gov.in/,2026-12-16
+702,Kalimpong,19,kalimpong,27.027905,88.647046,https://lgdirectory.gov.in/,2026-12-16
+729,Kallakurichi,33,kallakurichi,11.79294,79.051243,https://lgdirectory.gov.in/,2026-12-16
+685,Kamareddy,36,kamareddy,18.31314,78.054514,https://lgdirectory.gov.in/,2026-12-16
+717,Kamjong,14,kamjong,24.790825,94.392718,https://lgdirectory.gov.in/,2026-12-16
+718,Kamle,12,kamle,27.73218,94.128827,https://lgdirectory.gov.in/,2026-12-16
+291,Kamrup,18,kamrup,26.13877,91.223493,https://lgdirectory.gov.in/,2026-12-16
+618,Kamrup Metro,18,kamrup-metro,26.130585,91.862109,https://lgdirectory.gov.in/,2026-12-16
+574,Kancheepuram,33,kancheepuram,12.790635,79.78992,https://lgdirectory.gov.in/,2026-12-16
+359,Kandhamala,21,kandhamala,20.132845,84.078819,https://lgdirectory.gov.in/,2026-12-16
+712,Kangpokpi,14,kangpokpi,24.968625,94.10222,https://lgdirectory.gov.in/,2026-12-16
+18,Kangra,2,kangra,32.07585,76.300486,https://lgdirectory.gov.in/,2026-12-16
+155,Kannauj,9,kannauj,26.998975,79.69292,https://lgdirectory.gov.in/,2026-12-16
+575,Kanniyakumari,33,kanniyakumari,8.32878,77.354878,https://lgdirectory.gov.in/,2026-12-16
+557,Kannur,32,kannur,11.987935,75.546609,https://lgdirectory.gov.in/,2026-12-16
+156,Kanpur Dehat,9,kanpur-dehat,26.45788,79.855558,https://lgdirectory.gov.in/,2026-12-16
+157,Kanpur Nagar,9,kanpur-nagar,26.438835,80.267598,https://lgdirectory.gov.in/,2026-12-16
+35,Kapurthala,3,kapurthala,31.38623,75.305868,https://lgdirectory.gov.in/,2026-12-16
+598,Karaikal,34,karaikal,10.915085,79.800935,https://lgdirectory.gov.in/,2026-12-16
+108,Karauli,8,karauli,26.511945,77.054731,https://lgdirectory.gov.in/,2026-12-16
+292,Karbi Anglong,18,karbi-anglong,26.068645,93.454023,https://lgdirectory.gov.in/,2026-12-16
+6,Kargil,37,kargil,33.802285,76.441058,https://lgdirectory.gov.in/,2026-12-16
+508,Karimnagar,36,karimnagar,18.402705,79.279504,https://lgdirectory.gov.in/,2026-12-16
+67,Karnal,6,karnal,29.70694,76.913946,https://lgdirectory.gov.in/,2026-12-16
+576,Karur,33,karur,10.819015,78.38262,https://lgdirectory.gov.in/,2026-12-16
+558,Kasaragod,32,kasaragod,12.427975,75.189628,https://lgdirectory.gov.in/,2026-12-16
+633,Kasganj,9,kasganj,27.788105,78.822325,https://lgdirectory.gov.in/,2026-12-16
+350,Kataka,21,kataka,20.370485,85.468311,https://lgdirectory.gov.in/,2026-12-16
+7,Kathua,1,kathua,32.58329,75.609956,https://lgdirectory.gov.in/,2026-12-16
+201,Katihar,10,katihar,25.56159,87.647195,https://lgdirectory.gov.in/,2026-12-16
+413,Katni,23,katni,23.718935,80.257173,https://lgdirectory.gov.in/,2026-12-16
+158,Kaushambi,9,kaushambi,25.536215,81.450267,https://lgdirectory.gov.in/,2026-12-16
+360,Kendrapada,21,kendrapada,20.547145,86.534745,https://lgdirectory.gov.in/,2026-12-16
+361,Kendujhar,21,kendujhar,21.58883,85.667148,https://lgdirectory.gov.in/,2026-12-16
+786,Keyi Panyor,12,keyi-panyor,27.545705,93.697101,https://lgdirectory.gov.in/,2026-12-16
+202,Khagaria,10,khagaria,25.49302,86.697769,https://lgdirectory.gov.in/,2026-12-16
+759,Khairagarh-Chhuikhadan-Gandai,22,khairagarh-chhuikhadan-gandai,21.53033,80.948131,https://lgdirectory.gov.in/,2026-12-16
+770,Khairthal-Tijara,8,khairthal-tijara,27.94855,76.668379,https://lgdirectory.gov.in/,2026-12-16
+509,Khammam,36,khammam,17.16879,80.407291,https://lgdirectory.gov.in/,2026-12-16
+405,Khandwa (East Nimar),23,khandwa-east-nimar,21.978165,76.569336,https://lgdirectory.gov.in/,2026-12-16
+414,Khargone (West Nimar),23,khargone-west-nimar,21.95549,75.752667,https://lgdirectory.gov.in/,2026-12-16
+728,Khawzawl,15,khawzawl,23.501665,93.145679,https://lgdirectory.gov.in/,2026-12-16
+450,Kheda,24,kheda,22.850015,72.994438,https://lgdirectory.gov.in/,2026-12-16
+159,Kheri,9,kheri,28.186945,80.713627,https://lgdirectory.gov.in/,2026-12-16
+362,Khordha,21,khordha,20.050295,85.503684,https://lgdirectory.gov.in/,2026-12-16
+652,Khowai,16,khowai,23.957715,91.639618,https://lgdirectory.gov.in/,2026-12-16
+606,Khunti,20,khunti,22.92834,85.283406,https://lgdirectory.gov.in/,2026-12-16
+19,Kinnaur,2,kinnaur,31.591965,78.332477,https://lgdirectory.gov.in/,2026-12-16
+614,Kiphire,13,kiphire,25.806345,94.856628,https://lgdirectory.gov.in/,2026-12-16
+203,Kishanganj,10,kishanganj,26.3003,87.945539,https://lgdirectory.gov.in/,2026-12-16
+620,Kishtwar,1,kishtwar,33.617525,75.879611,https://lgdirectory.gov.in/,2026-12-16
+541,Kodagu,29,kodagu,12.382825,75.663877,https://lgdirectory.gov.in/,2026-12-16
+334,Koderma,20,koderma,24.54269,85.693125,https://lgdirectory.gov.in/,2026-12-16
+245,Kohima,13,kohima,25.721095,94.103941,https://lgdirectory.gov.in/,2026-12-16
+294,Kokrajhar,18,kokrajhar,26.49469,90.135917,https://lgdirectory.gov.in/,2026-12-16
+542,Kolar,29,kolar,13.18156,78.267604,https://lgdirectory.gov.in/,2026-12-16
+263,Kolasib,15,kolasib,24.18285,92.71226,https://lgdirectory.gov.in/,2026-12-16
+480,Kolhapur,27,kolhapur,16.459435,74.094696,https://lgdirectory.gov.in/,2026-12-16
+315,Kolkata,19,kolkata,22.53547,88.362938,https://lgdirectory.gov.in/,2026-12-16
+559,Kollam,32,kollam,8.96736,76.858456,https://lgdirectory.gov.in/,2026-12-16
+643,Kondagaon,22,kondagaon,19.70945,81.764042,https://lgdirectory.gov.in/,2026-12-16
+543,Koppal,29,koppal,15.573715,76.311848,https://lgdirectory.gov.in/,2026-12-16
+363,Koraput,21,koraput,18.724115,82.60695,https://lgdirectory.gov.in/,2026-12-16
+383,Korba,22,korba,22.52236,82.634696,https://lgdirectory.gov.in/,2026-12-16
+384,Korea,22,korea,23.47717,82.479705,https://lgdirectory.gov.in/,2026-12-16
+109,Kota,8,kota,25.20118,76.003483,https://lgdirectory.gov.in/,2026-12-16
+782,Kotputli-Behror,8,kotputli-behror,27.716735,76.26593,https://lgdirectory.gov.in/,2026-12-16
+560,Kottayam,32,kottayam,9.62884,76.645007,https://lgdirectory.gov.in/,2026-12-16
+561,Kozhikode,32,kozhikode,11.465165,75.891527,https://lgdirectory.gov.in/,2026-12-16
+677,Kra Daadi,12,kra-daadi,27.957795,93.780284,https://lgdirectory.gov.in/,2026-12-16
+510,Krishna,28,krishna,16.211355,81.027352,https://lgdirectory.gov.in/,2026-12-16
+577,Krishnagiri,33,krishnagiri,12.51538,78.008094,https://lgdirectory.gov.in/,2026-12-16
+622,Kulgam,1,kulgam,33.65379,74.654589,https://lgdirectory.gov.in/,2026-12-16
+20,Kullu,2,kullu,31.877375,77.449021,https://lgdirectory.gov.in/,2026-12-16
+699,Kumuram Bheem Asifabad,36,kumuram-bheem-asifabad,19.31754,79.410064,https://lgdirectory.gov.in/,2026-12-16
+8,Kupwara,1,kupwara,34.519435,74.221676,https://lgdirectory.gov.in/,2026-12-16
+511,Kurnool,28,kurnool,15.548635,77.55409,https://lgdirectory.gov.in/,2026-12-16
+68,Kurukshetra,6,kurukshetra,30.06176,76.763175,https://lgdirectory.gov.in/,2026-12-16
+233,Kurung Kumey,12,kurung-kumey,27.98585,93.161827,https://lgdirectory.gov.in/,2026-12-16
+793,Kushavati,30,kushavati,15.19676,74.177421,https://lgdirectory.gov.in/,2026-12-16
+160,Kushinagar,9,kushinagar,26.92465,83.832159,https://lgdirectory.gov.in/,2026-12-16
+21,Lahaul and Spiti,2,lahaul-and-spiti,32.5016,77.580217,https://lgdirectory.gov.in/,2026-12-16
+295,Lakhimpur,18,lakhimpur,27.17003,94.185593,https://lgdirectory.gov.in/,2026-12-16
+204,Lakhisarai,10,lakhisarai,25.15178,86.175811,https://lgdirectory.gov.in/,2026-12-16
+553,Lakshadweep District,31,lakshadweep-district,10.809785,73.675458,https://lgdirectory.gov.in/,2026-12-16
+161,Lalitpur,9,lalitpur,24.70133,78.518683,https://lgdirectory.gov.in/,2026-12-16
+335,Latehar,20,latehar,23.686215,84.500934,https://lgdirectory.gov.in/,2026-12-16
+481,Latur,27,latur,18.358865,76.755374,https://lgdirectory.gov.in/,2026-12-16
+264,Lawngtlai,15,lawngtlai,22.368055,92.730979,https://lgdirectory.gov.in/,2026-12-16
+9,Leh Ladakh,37,leh-ladakh,34.711205,78.249046,https://lgdirectory.gov.in/,2026-12-16
+724,Leparada,12,leparada,27.914045,94.709884,https://lgdirectory.gov.in/,2026-12-16
+336,Lohardaga,20,lohardaga,23.474345,84.697949,https://lgdirectory.gov.in/,2026-12-16
+234,Lohit,12,lohit,27.969245,96.269159,https://lgdirectory.gov.in/,2026-12-16
+666,Longding,12,longding,26.87832,95.316357,https://lgdirectory.gov.in/,2026-12-16
+615,Longleng,13,longleng,26.58385,94.806126,https://lgdirectory.gov.in/,2026-12-16
+235,Lower Dibang Valley,12,lower-dibang-valley,28.2143,95.8792,https://lgdirectory.gov.in/,2026-12-16
+719,Lower Siang,12,lower-siang,27.799255,94.566531,https://lgdirectory.gov.in/,2026-12-16
+236,Lower Subansiri,12,lower-subansiri,27.61361,93.862607,https://lgdirectory.gov.in/,2026-12-16
+162,Lucknow,9,lucknow,26.83172,80.916518,https://lgdirectory.gov.in/,2026-12-16
+36,Ludhiana,3,ludhiana,30.789865,75.828503,https://lgdirectory.gov.in/,2026-12-16
+265,Lunglei,15,lunglei,22.95352,92.633382,https://lgdirectory.gov.in/,2026-12-16
+205,Madhepura,10,madhepura,25.78389,86.937624,https://lgdirectory.gov.in/,2026-12-16
+206,Madhubani,10,madhubani,26.350625,86.229788,https://lgdirectory.gov.in/,2026-12-16
+578,Madurai,33,madurai,9.93621,78.008628,https://lgdirectory.gov.in/,2026-12-16
+688,Mahabubabad,36,mahabubabad,17.72381,80.054637,https://lgdirectory.gov.in/,2026-12-16
+512,Mahabubnagar,36,mahabubnagar,16.691725,77.949961,https://lgdirectory.gov.in/,2026-12-16
+385,Mahasamund,22,mahasamund,21.19136,82.489465,https://lgdirectory.gov.in/,2026-12-16
+69,Mahendragarh,6,mahendragarh,28.130535,76.172363,https://lgdirectory.gov.in/,2026-12-16
+451,Mahesana,24,mahesana,23.57255,72.456609,https://lgdirectory.gov.in/,2026-12-16
+669,Mahisagar,24,mahisagar,23.1937,73.662745,https://lgdirectory.gov.in/,2026-12-16
+165,Mahoba,9,mahoba,25.36117,79.705674,https://lgdirectory.gov.in/,2026-12-16
+164,Mahrajganj,9,mahrajganj,27.184,83.4915,https://lgdirectory.gov.in/,2026-12-16
+784,Maihar,23,maihar,24.24434,81.04378,https://lgdirectory.gov.in/,2026-12-16
+166,Mainpuri,9,mainpuri,27.208575,79.063214,https://lgdirectory.gov.in/,2026-12-16
+706,Majuli,18,majuli,26.97314,94.281997,https://lgdirectory.gov.in/,2026-12-16
+562,Malappuram,32,malappuram,11.10741,76.109927,https://lgdirectory.gov.in/,2026-12-16
+316,Malda,19,malda,25.09753,88.118534,https://lgdirectory.gov.in/,2026-12-16
+737,Malerkotla,3,malerkotla,30.53531,75.909767,https://lgdirectory.gov.in/,2026-12-16
+364,Malkangiri,21,malkangiri,18.275725,81.953357,https://lgdirectory.gov.in/,2026-12-16
+266,Mamit,15,mamit,23.76136,92.448194,https://lgdirectory.gov.in/,2026-12-16
+684,Mancherial,36,mancherial,18.96478,79.52673,https://lgdirectory.gov.in/,2026-12-16
+22,Mandi,2,mandi,31.64801,77.010128,https://lgdirectory.gov.in/,2026-12-16
+415,Mandla,23,mandla,22.685255,80.58117,https://lgdirectory.gov.in/,2026-12-16
+416,Mandsaur,23,mandsaur,24.26235,75.385869,https://lgdirectory.gov.in/,2026-12-16
+544,Mandya,29,mandya,12.63511,76.728043,https://lgdirectory.gov.in/,2026-12-16
+760,Manendragarh-Chirmiri-Bharatpur(M C B),22,manendragarh-chirmiri-bharatpur-m-c-b,23.43501,82.162501,https://lgdirectory.gov.in/,2026-12-16
+226,Mangan,11,mangan,27.74909,88.52052,https://lgdirectory.gov.in/,2026-12-16
+37,Mansa,3,mansa,29.87748,75.489281,https://lgdirectory.gov.in/,2026-12-16
+296,Marigaon,18,marigaon,26.28937,92.291719,https://lgdirectory.gov.in/,2026-12-16
+790,Markapuram,28,markapuram,15.647355,79.232378,https://lgdirectory.gov.in/,2026-12-16
+167,Mathura,9,mathura,27.603145,77.586058,https://lgdirectory.gov.in/,2026-12-16
+168,Mau,9,mau,26.03967,83.498366,https://lgdirectory.gov.in/,2026-12-16
+766,MAUGANJ,23,mauganj,24.714085,81.939872,https://lgdirectory.gov.in/,2026-12-16
+735,Mayiladuthurai,33,mayiladuthurai,11.19415,79.698027,https://lgdirectory.gov.in/,2026-12-16
+365,Mayurbhanj,21,mayurbhanj,21.915075,86.395622,https://lgdirectory.gov.in/,2026-12-16
+513,Medak,36,medak,17.93927,78.22223,https://lgdirectory.gov.in/,2026-12-16
+700,Medchal Malkajgiri,36,medchal-malkajgiri,17.531895,78.526576,https://lgdirectory.gov.in/,2026-12-16
+169,Meerut,9,meerut,29.01453,77.765322,https://lgdirectory.gov.in/,2026-12-16
+788,Meluri,13,meluri,25.640675,94.715908,https://lgdirectory.gov.in/,2026-12-16
+170,Mirzapur,9,mirzapur,24.932325,82.627475,https://lgdirectory.gov.in/,2026-12-16
+38,Moga,3,moga,30.793065,75.160807,https://lgdirectory.gov.in/,2026-12-16
+761,Mohla-Manpur-Ambagarh Chouki,22,mohla-manpur-ambagarh-chouki,20.495995,80.799931,https://lgdirectory.gov.in/,2026-12-16
+246,Mokokchung,13,mokokchung,26.470765,94.508474,https://lgdirectory.gov.in/,2026-12-16
+247,Mon,13,mon,26.663225,95.001272,https://lgdirectory.gov.in/,2026-12-16
+171,Moradabad,9,moradabad,28.880975,78.784264,https://lgdirectory.gov.in/,2026-12-16
+673,Morbi,24,morbi,22.808105,70.828414,https://lgdirectory.gov.in/,2026-12-16
+417,Morena,23,morena,26.387975,77.861474,https://lgdirectory.gov.in/,2026-12-16
+720,Mulugu,36,mulugu,18.314125,80.322159,https://lgdirectory.gov.in/,2026-12-16
+482,Mumbai,27,mumbai,18.97259,72.827488,https://lgdirectory.gov.in/,2026-12-16
+483,Mumbai Suburban,27,mumbai-suburban,19.123095,72.89535,https://lgdirectory.gov.in/,2026-12-16
+647,Mungeli,22,mungeli,22.244015,81.655217,https://lgdirectory.gov.in/,2026-12-16
+207,Munger,10,munger,25.21993,86.516387,https://lgdirectory.gov.in/,2026-12-16
+319,Murshidabad,19,murshidabad,24.28801,88.373448,https://lgdirectory.gov.in/,2026-12-16
+172,Muzaffarnagar,9,muzaffarnagar,29.448655,77.741896,https://lgdirectory.gov.in/,2026-12-16
+208,Muzaffarpur,10,muzaffarpur,26.1445,85.333127,https://lgdirectory.gov.in/,2026-12-16
+545,Mysuru,29,mysuru,12.202165,76.612644,https://lgdirectory.gov.in/,2026-12-16
+366,Nabarangpur,21,nabarangpur,19.60953,82.298774,https://lgdirectory.gov.in/,2026-12-16
+320,Nadia,19,nadia,23.485795,88.557276,https://lgdirectory.gov.in/,2026-12-16
+297,Nagaon,18,nagaon,26.32984,92.752683,https://lgdirectory.gov.in/,2026-12-16
+579,Nagapattinam,33,nagapattinam,10.59456,79.761999,https://lgdirectory.gov.in/,2026-12-16
+694,Nagarkurnool,36,nagarkurnool,16.4197,78.655604,https://lgdirectory.gov.in/,2026-12-16
+110,Nagaur,8,nagaur,26.990075,73.74113,https://lgdirectory.gov.in/,2026-12-16
+484,Nagpur,27,nagpur,21.154215,79.015597,https://lgdirectory.gov.in/,2026-12-16
+51,Nainital,5,nainital,29.295155,79.416875,https://lgdirectory.gov.in/,2026-12-16
+209,Nalanda,10,nalanda,25.21136,85.447372,https://lgdirectory.gov.in/,2026-12-16
+298,Nalbari,18,nalbari,26.3592,91.399105,https://lgdirectory.gov.in/,2026-12-16
+514,Nalgonda,36,nalgonda,16.857185,79.217725,https://lgdirectory.gov.in/,2026-12-16
+580,Namakkal,33,namakkal,11.30291,78.118882,https://lgdirectory.gov.in/,2026-12-16
+227,Namchi,11,namchi,27.30327,88.379243,https://lgdirectory.gov.in/,2026-12-16
+678,Namsai,12,namsai,27.696365,95.9976,https://lgdirectory.gov.in/,2026-12-16
+485,Nanded,27,nanded,19.094025,77.482999,https://lgdirectory.gov.in/,2026-12-16
+486,Nandurbar,27,nandurbar,21.513465,74.541148,https://lgdirectory.gov.in/,2026-12-16
+755,Nandyal,28,nandyal,15.514485,78.414794,https://lgdirectory.gov.in/,2026-12-16
+721,Narayanpet,36,narayanpet,16.690845,77.611998,https://lgdirectory.gov.in/,2026-12-16
+637,Narayanpur,22,narayanpur,19.58901,81.112553,https://lgdirectory.gov.in/,2026-12-16
+452,Narmada,24,narmada,21.73565,73.62793,https://lgdirectory.gov.in/,2026-12-16
+409,Narmadapuram,23,narmadapuram,22.600375,77.927051,https://lgdirectory.gov.in/,2026-12-16
+418,Narsimhapur,23,narsimhapur,22.933965,79.086912,https://lgdirectory.gov.in/,2026-12-16
+487,Nashik,27,nashik,20.22603,74.104124,https://lgdirectory.gov.in/,2026-12-16
+453,Navsari,24,navsari,20.826315,73.035727,https://lgdirectory.gov.in/,2026-12-16
+210,Nawada,10,nawada,24.81722,85.518307,https://lgdirectory.gov.in/,2026-12-16
+367,Nayagada,21,nayagada,20.237355,85.0514,https://lgdirectory.gov.in/,2026-12-16
+419,Neemuch,23,neemuch,24.62921,75.182658,https://lgdirectory.gov.in/,2026-12-16
+79,New Delhi,7,new-delhi,28.59748,77.173985,https://lgdirectory.gov.in/,2026-12-16
+603,Nicobars,35,nicobars,6.99936,93.803132,https://lgdirectory.gov.in/,2026-12-16
+680,Nirmal,36,nirmal,19.0929,78.39617,https://lgdirectory.gov.in/,2026-12-16
+764,Niuland,13,niuland,25.851535,93.920665,https://lgdirectory.gov.in/,2026-12-16
+722,Niwari,23,niwari,25.31175,78.667085,https://lgdirectory.gov.in/,2026-12-16
+516,Nizamabad,36,nizamabad,18.725795,78.191822,https://lgdirectory.gov.in/,2026-12-16
+736,Noklak,13,noklak,26.10574,95.058366,https://lgdirectory.gov.in/,2026-12-16
+714,Noney,14,noney,24.670455,93.487785,https://lgdirectory.gov.in/,2026-12-16
+80,North,7,north,28.739425,77.196494,https://lgdirectory.gov.in/,2026-12-16
+303,North 24 Parganas,19,north-24-parganas,22.687455,88.660965,https://lgdirectory.gov.in/,2026-12-16
+632,North and Middle Andaman,35,north-and-middle-andaman,12.61469,92.833086,https://lgdirectory.gov.in/,2026-12-16
+81,North East,7,north-east,28.725195,77.259292,https://lgdirectory.gov.in/,2026-12-16
+656,North Garo Hills,17,north-garo-hills,25.85734,90.701954,https://lgdirectory.gov.in/,2026-12-16
+551,North Goa,30,north-goa,15.60327,73.99694,https://lgdirectory.gov.in/,2026-12-16
+270,North Tripura,16,north-tripura,24.095685,92.243661,https://lgdirectory.gov.in/,2026-12-16
+82,North West,7,north-west,28.703235,77.052582,https://lgdirectory.gov.in/,2026-12-16
+749,Ntr,28,ntr,16.81677,80.291718,https://lgdirectory.gov.in/,2026-12-16
+368,Nuapada,21,nuapada,20.541595,82.529056,https://lgdirectory.gov.in/,2026-12-16
+799,Nubra,37,nubra,,,https://lgdirectory.gov.in/,2026-12-16
+604,Nuh,6,nuh,27.99112,77.040364,https://lgdirectory.gov.in/,2026-12-16
+795,Old Delhi,7,old-delhi,28.66627,77.200623,https://lgdirectory.gov.in/,2026-12-16
+794,Outer North,7,outer-north,28.772195,77.041093,https://lgdirectory.gov.in/,2026-12-16
+723,Pakke Kessang,12,pakke-kessang,27.151115,93.06019,https://lgdirectory.gov.in/,2026-12-16
+337,Pakur,20,pakur,24.531095,87.594829,https://lgdirectory.gov.in/,2026-12-16
+741,Pakyong,11,pakyong,27.23434,88.688561,https://lgdirectory.gov.in/,2026-12-16
+563,Palakkad,32,palakkad,10.78933,76.473396,https://lgdirectory.gov.in/,2026-12-16
+338,Palamu,20,palamu,24.21404,84.176688,https://lgdirectory.gov.in/,2026-12-16
+665,Palghar,27,palghar,19.754715,73.087969,https://lgdirectory.gov.in/,2026-12-16
+111,Pali,8,pali,25.45322,73.418015,https://lgdirectory.gov.in/,2026-12-16
+751,Palnadu,28,palnadu,16.323395,79.697428,https://lgdirectory.gov.in/,2026-12-16
+619,Palwal,6,palwal,28.05919,77.322375,https://lgdirectory.gov.in/,2026-12-16
+454,Panch Mahals,24,panch-mahals,22.693995,73.597802,https://lgdirectory.gov.in/,2026-12-16
+70,Panchkula,6,panchkula,30.697055,76.990406,https://lgdirectory.gov.in/,2026-12-16
+785,Pandhurna,23,pandhurna,21.688675,78.662237,https://lgdirectory.gov.in/,2026-12-16
+71,Panipat,6,panipat,29.342955,76.889305,https://lgdirectory.gov.in/,2026-12-16
+420,Panna,23,panna,24.44685,80.145801,https://lgdirectory.gov.in/,2026-12-16
+237,Papum Pare,12,papum-pare,27.285835,93.61733,https://lgdirectory.gov.in/,2026-12-16
+489,Parbhani,27,parbhani,19.29042,76.601641,https://lgdirectory.gov.in/,2026-12-16
+743,Parvathipuram Manyam,28,parvathipuram-manyam,18.752125,83.548066,https://lgdirectory.gov.in/,2026-12-16
+704,Paschim Bardhaman,19,paschim-bardhaman,23.599885,87.305201,https://lgdirectory.gov.in/,2026-12-16
+318,Paschim Medinipur,19,paschim-medinipur,22.35301,87.409309,https://lgdirectory.gov.in/,2026-12-16
+211,Pashchim Champaran,10,pashchim-champaran,27.0491,84.335901,https://lgdirectory.gov.in/,2026-12-16
+455,Patan,24,patan,23.772245,71.681789,https://lgdirectory.gov.in/,2026-12-16
+564,Pathanamthitta,32,pathanamthitta,9.276945,76.972321,https://lgdirectory.gov.in/,2026-12-16
+662,Pathankot,3,pathankot,32.303665,75.659737,https://lgdirectory.gov.in/,2026-12-16
+41,Patiala,3,patiala,30.209885,76.341204,https://lgdirectory.gov.in/,2026-12-16
+212,Patna,10,patna,25.46941,85.191552,https://lgdirectory.gov.in/,2026-12-16
+52,Pauri Garhwal,5,pauri-garhwal,29.84294,78.708596,https://lgdirectory.gov.in/,2026-12-16
+682,Peddapalli,36,peddapalli,18.62093,79.493102,https://lgdirectory.gov.in/,2026-12-16
+581,Perambalur,33,perambalur,11.29123,78.929018,https://lgdirectory.gov.in/,2026-12-16
+613,Peren,13,peren,25.449555,93.599463,https://lgdirectory.gov.in/,2026-12-16
+772,Phalodi,8,phalodi,27.080895,72.579922,https://lgdirectory.gov.in/,2026-12-16
+248,Phek,13,phek,25.66904,94.335536,https://lgdirectory.gov.in/,2026-12-16
+715,Pherzawl,14,pherzawl,24.36894,93.250946,https://lgdirectory.gov.in/,2026-12-16
+173,Pilibhit,9,pilibhit,28.49365,80.107584,https://lgdirectory.gov.in/,2026-12-16
+53,Pithoragarh,5,pithoragarh,30.120585,80.470794,https://lgdirectory.gov.in/,2026-12-16
+791,Polavaram,28,polavaram,17.61843,81.633571,https://lgdirectory.gov.in/,2026-12-16
+10,Poonch,1,poonch,33.76804,74.014347,https://lgdirectory.gov.in/,2026-12-16
+456,Porbandar,24,porbandar,21.60637,69.850969,https://lgdirectory.gov.in/,2026-12-16
+517,Prakasam,28,prakasam,15.596665,79.986125,https://lgdirectory.gov.in/,2026-12-16
+629,Pratapgarh,8,pratapgarh,24.024135,74.625314,https://lgdirectory.gov.in/,2026-12-16
+174,Pratapgarh,9,pratapgarh,25.8753,81.831108,https://lgdirectory.gov.in/,2026-12-16
+120,Prayagraj,9,prayagraj,25.278625,81.903201,https://lgdirectory.gov.in/,2026-12-16
+600,Puducherry,34,puducherry,11.921275,79.794772,https://lgdirectory.gov.in/,2026-12-16
+582,Pudukkottai,33,pudukkottai,10.29465,78.819435,https://lgdirectory.gov.in/,2026-12-16
+11,Pulwama,1,pulwama,33.944745,75.038031,https://lgdirectory.gov.in/,2026-12-16
+490,Pune,27,pune,18.64428,73.922471,https://lgdirectory.gov.in/,2026-12-16
+306,Purba Bardhaman,19,purba-bardhaman,23.39092,87.961945,https://lgdirectory.gov.in/,2026-12-16
+317,Purba Medinipur,19,purba-medinipur,22.068595,87.817852,https://lgdirectory.gov.in/,2026-12-16
+213,Purbi Champaran,10,purbi-champaran,26.634465,84.899329,https://lgdirectory.gov.in/,2026-12-16
+369,Puri,21,puri,19.834895,85.686321,https://lgdirectory.gov.in/,2026-12-16
+214,Purnia,10,purnia,25.775655,87.408809,https://lgdirectory.gov.in/,2026-12-16
+321,Purulia,19,purulia,23.201855,86.322404,https://lgdirectory.gov.in/,2026-12-16
+175,Rae Bareli,9,rae-bareli,26.208165,81.219184,https://lgdirectory.gov.in/,2026-12-16
+546,Raichur,29,raichur,16.05323,76.90219,https://lgdirectory.gov.in/,2026-12-16
+491,Raigad,27,raigad,18.49191,73.139046,https://lgdirectory.gov.in/,2026-12-16
+386,Raigarh,22,raigarh,22.23588,83.354023,https://lgdirectory.gov.in/,2026-12-16
+387,Raipur,22,raipur,21.28053,81.815725,https://lgdirectory.gov.in/,2026-12-16
+421,Raisen,23,raisen,23.265095,78.174195,https://lgdirectory.gov.in/,2026-12-16
+683,Rajanna Sircilla,36,rajanna-sircilla,18.42411,78.761452,https://lgdirectory.gov.in/,2026-12-16
+422,Rajgarh,23,rajgarh,23.87164,76.774666,https://lgdirectory.gov.in/,2026-12-16
+457,Rajkot,24,rajkot,22.068785,71.029555,https://lgdirectory.gov.in/,2026-12-16
+388,Rajnandgaon,22,rajnandgaon,21.066145,80.796199,https://lgdirectory.gov.in/,2026-12-16
+12,Rajouri,1,rajouri,33.269075,74.35014,https://lgdirectory.gov.in/,2026-12-16
+112,Rajsamand,8,rajsamand,25.28772,73.822543,https://lgdirectory.gov.in/,2026-12-16
+583,Ramanathapuram,33,ramanathapuram,9.51807,78.650147,https://lgdirectory.gov.in/,2026-12-16
+621,Ramban,1,ramban,33.29908,75.172023,https://lgdirectory.gov.in/,2026-12-16
+607,Ramgarh,20,ramgarh,23.692015,85.522478,https://lgdirectory.gov.in/,2026-12-16
+176,Rampur,9,rampur,28.791265,79.181608,https://lgdirectory.gov.in/,2026-12-16
+339,Ranchi,20,ranchi,23.30294,85.377849,https://lgdirectory.gov.in/,2026-12-16
+518,Ranga Reddy,36,ranga-reddy,17.135425,78.394654,https://lgdirectory.gov.in/,2026-12-16
+731,Ranipet,33,ranipet,12.92046,79.409017,https://lgdirectory.gov.in/,2026-12-16
+423,Ratlam,23,ratlam,23.502945,74.958053,https://lgdirectory.gov.in/,2026-12-16
+492,Ratnagiri,27,ratnagiri,17.283515,73.472961,https://lgdirectory.gov.in/,2026-12-16
+370,Rayagada,21,rayagada,19.44418,83.585634,https://lgdirectory.gov.in/,2026-12-16
+627,Reasi,1,reasi,33.20603,74.856923,https://lgdirectory.gov.in/,2026-12-16
+424,Rewa,23,rewa,24.75506,81.381991,https://lgdirectory.gov.in/,2026-12-16
+72,Rewari,6,rewari,28.21469,76.579352,https://lgdirectory.gov.in/,2026-12-16
+276,Ri Bhoi,17,ri-bhoi,25.87381,91.853265,https://lgdirectory.gov.in/,2026-12-16
+73,Rohtak,6,rohtak,28.89061,76.587148,https://lgdirectory.gov.in/,2026-12-16
+215,Rohtas,10,rohtas,24.936455,84.016777,https://lgdirectory.gov.in/,2026-12-16
+54,Rudraprayag,5,rudraprayag,30.489675,79.028244,https://lgdirectory.gov.in/,2026-12-16
+42,Rupnagar,3,rupnagar,31.087705,76.529387,https://lgdirectory.gov.in/,2026-12-16
+608,S.A.S Nagar,3,s-a-s-nagar,30.64874,76.741592,https://lgdirectory.gov.in/,2026-12-16
+458,Sabar Kantha,24,sabar-kantha,23.867525,73.013507,https://lgdirectory.gov.in/,2026-12-16
+425,Sagar,23,sagar,23.809775,78.759257,https://lgdirectory.gov.in/,2026-12-16
+177,Saharanpur,9,saharanpur,29.9894,77.509885,https://lgdirectory.gov.in/,2026-12-16
+216,Saharsa,10,saharsa,25.835425,86.613433,https://lgdirectory.gov.in/,2026-12-16
+340,Sahebganj,20,sahebganj,25.02851,87.692656,https://lgdirectory.gov.in/,2026-12-16
+727,Saitual,15,saitual,23.878465,93.185873,https://lgdirectory.gov.in/,2026-12-16
+762,Sakti,22,sakti,21.926525,82.964434,https://lgdirectory.gov.in/,2026-12-16
+584,Salem,33,salem,11.646395,78.212391,https://lgdirectory.gov.in/,2026-12-16
+777,Salumbar,8,salumbar,24.187525,73.940908,https://lgdirectory.gov.in/,2026-12-16
+217,Samastipur,10,samastipur,25.774775,85.861712,https://lgdirectory.gov.in/,2026-12-16
+624,Samba,1,samba,32.576115,75.119594,https://lgdirectory.gov.in/,2026-12-16
+371,Sambalpur,21,sambalpur,21.552785,84.154144,https://lgdirectory.gov.in/,2026-12-16
+659,Sambhal,9,sambhal,28.42871,78.555277,https://lgdirectory.gov.in/,2026-12-16
+691,Sangareddy,36,sangareddy,17.856385,77.732417,https://lgdirectory.gov.in/,2026-12-16
+493,Sangli,27,sangli,17.172295,74.58559,https://lgdirectory.gov.in/,2026-12-16
+43,Sangrur,3,sangrur,30.137855,75.850087,https://lgdirectory.gov.in/,2026-12-16
+802,Sankoo,37,sankoo,,,https://lgdirectory.gov.in/,2026-12-16
+178,Sant Kabir Nagar,9,sant-kabir-nagar,26.755565,83.040997,https://lgdirectory.gov.in/,2026-12-16
+341,Saraikela Kharsawan,20,saraikela-kharsawan,22.823615,85.918898,https://lgdirectory.gov.in/,2026-12-16
+218,Saran,10,saran,25.92079,84.777204,https://lgdirectory.gov.in/,2026-12-16
+763,Sarangarh-Bilaigarh,22,sarangarh-bilaigarh,21.543175,83.125624,https://lgdirectory.gov.in/,2026-12-16
+494,Satara,27,satara,17.63661,74.297815,https://lgdirectory.gov.in/,2026-12-16
+426,Satna,23,satna,24.69655,80.778036,https://lgdirectory.gov.in/,2026-12-16
+113,Sawai Madhopur,8,sawai-madhopur,26.230225,76.305015,https://lgdirectory.gov.in/,2026-12-16
+427,Sehore,23,sehore,23.11499,77.0666,https://lgdirectory.gov.in/,2026-12-16
+257,Senapati,14,senapati,25.39276,94.148208,https://lgdirectory.gov.in/,2026-12-16
+428,Seoni,23,seoni,22.274195,79.720622,https://lgdirectory.gov.in/,2026-12-16
+653,Sepahijala,16,sepahijala,23.5347,91.302569,https://lgdirectory.gov.in/,2026-12-16
+268,Serchhip,15,serchhip,23.2975,92.845402,https://lgdirectory.gov.in/,2026-12-16
+429,Shahdol,23,shahdol,23.6527,81.430566,https://lgdirectory.gov.in/,2026-12-16
+40,Shahid Bhagat Singh Nagar,3,shahid-bhagat-singh-nagar,31.129075,76.15891,https://lgdirectory.gov.in/,2026-12-16
+180,Shahjahanpur,9,shahjahanpur,27.91373,79.747782,https://lgdirectory.gov.in/,2026-12-16
+430,Shajapur,23,shajapur,23.41703,76.606167,https://lgdirectory.gov.in/,2026-12-16
+797,Sham,37,sham,,,https://lgdirectory.gov.in/,2026-12-16
+765,Shamator,13,shamator,26.1317,94.935867,https://lgdirectory.gov.in/,2026-12-16
+660,Shamli,9,shamli,29.47516,77.28604,https://lgdirectory.gov.in/,2026-12-16
+219,Sheikhpura,10,sheikhpura,25.12565,85.816144,https://lgdirectory.gov.in/,2026-12-16
+220,Sheohar,10,sheohar,26.49087,85.270609,https://lgdirectory.gov.in/,2026-12-16
+431,Sheopur,23,sheopur,25.746315,76.922125,https://lgdirectory.gov.in/,2026-12-16
+725,Shi Yomi,12,shi-yomi,28.682805,94.239177,https://lgdirectory.gov.in/,2026-12-16
+23,Shimla,2,shimla,31.239155,77.716165,https://lgdirectory.gov.in/,2026-12-16
+547,Shivamogga,29,shivamogga,14.055865,75.242209,https://lgdirectory.gov.in/,2026-12-16
+432,Shivpuri,23,shivpuri,25.37559,77.828442,https://lgdirectory.gov.in/,2026-12-16
+625,Shopian,1,shopian,33.721945,74.77418,https://lgdirectory.gov.in/,2026-12-16
+181,Shrawasti,9,shrawasti,27.678495,81.892883,https://lgdirectory.gov.in/,2026-12-16
+267,Siaha,15,siaha,22.283765,93.01393,https://lgdirectory.gov.in/,2026-12-16
+679,Siang,12,siang,28.479185,94.818732,https://lgdirectory.gov.in/,2026-12-16
+182,Siddharthnagar,9,siddharthnagar,27.25228,82.870398,https://lgdirectory.gov.in/,2026-12-16
+692,Siddipet,36,siddipet,18.04056,78.916971,https://lgdirectory.gov.in/,2026-12-16
+433,Sidhi,23,sidhi,24.206575,81.69921,https://lgdirectory.gov.in/,2026-12-16
+114,Sikar,8,sikar,27.661,75.027904,https://lgdirectory.gov.in/,2026-12-16
+342,Simdega,20,simdega,22.5857,84.547,https://lgdirectory.gov.in/,2026-12-16
+495,Sindhudurg,27,sindhudurg,16.13525,73.653418,https://lgdirectory.gov.in/,2026-12-16
+638,Singrauli,23,singrauli,24.24645,82.384165,https://lgdirectory.gov.in/,2026-12-16
+24,Sirmaur,2,sirmaur,30.69649,77.4498,https://lgdirectory.gov.in/,2026-12-16
+115,Sirohi,8,sirohi,24.81117,72.82982,https://lgdirectory.gov.in/,2026-12-16
+74,Sirsa,6,sirsa,29.606255,74.903682,https://lgdirectory.gov.in/,2026-12-16
+221,Sitamarhi,10,sitamarhi,26.572135,85.600543,https://lgdirectory.gov.in/,2026-12-16
+183,Sitapur,9,sitapur,27.503745,80.833136,https://lgdirectory.gov.in/,2026-12-16
+585,Sivaganga,33,sivaganga,9.96557,78.721956,https://lgdirectory.gov.in/,2026-12-16
+300,Sivasagar,18,sivasagar,26.991435,94.642718,https://lgdirectory.gov.in/,2026-12-16
+222,Siwan,10,siwan,26.132045,84.388785,https://lgdirectory.gov.in/,2026-12-16
+25,Solan,2,solan,31.050925,76.843066,https://lgdirectory.gov.in/,2026-12-16
+496,Solapur,27,solapur,17.849565,75.276007,https://lgdirectory.gov.in/,2026-12-16
+184,Sonbhadra,9,sonbhadra,24.4123,83.063449,https://lgdirectory.gov.in/,2026-12-16
+75,Sonipat,6,sonipat,29.043565,76.920941,https://lgdirectory.gov.in/,2026-12-16
+301,Sonitpur,18,sonitpur,26.766125,92.649862,https://lgdirectory.gov.in/,2026-12-16
+742,Soreng,11,soreng,27.18297,88.19598,https://lgdirectory.gov.in/,2026-12-16
+83,South,7,south,28.49336,77.183437,https://lgdirectory.gov.in/,2026-12-16
+304,South 24 Parganas,19,south-24-parganas,22.091135,88.631054,https://lgdirectory.gov.in/,2026-12-16
+602,South Andamans,35,south-andamans,11.860765,92.619141,https://lgdirectory.gov.in/,2026-12-16
+670,South East,7,south-east,28.56614,77.256539,https://lgdirectory.gov.in/,2026-12-16
+277,South Garo Hills,17,south-garo-hills,25.34873,90.577827,https://lgdirectory.gov.in/,2026-12-16
+552,South Goa,30,south-goa,15.34025,73.993101,https://lgdirectory.gov.in/,2026-12-16
+707,South Salmara Mancachar,18,south-salmara-mancachar,25.76323,89.895365,https://lgdirectory.gov.in/,2026-12-16
+271,South Tripura,16,south-tripura,23.183995,91.637881,https://lgdirectory.gov.in/,2026-12-16
+84,South West,7,south-west,28.5867,76.979635,https://lgdirectory.gov.in/,2026-12-16
+663,South West Garo Hills,17,south-west-garo-hills,25.432995,89.992778,https://lgdirectory.gov.in/,2026-12-16
+658,South West Khasi Hills,17,south-west-khasi-hills,25.30963,91.323943,https://lgdirectory.gov.in/,2026-12-16
+39,Sri Muktsar Sahib,3,sri-muktsar-sahib,30.28986,74.524964,https://lgdirectory.gov.in/,2026-12-16
+515,Sri Potti Sriramulu Nellore,28,sri-potti-sriramulu-nellore,14.715815,79.65869,https://lgdirectory.gov.in/,2026-12-16
+754,Sri Sathya Sai,28,sri-sathya-sai,14.168015,77.96438,https://lgdirectory.gov.in/,2026-12-16
+293,Sribhumi,18,sribhumi,24.580365,92.373166,https://lgdirectory.gov.in/,2026-12-16
+519,Srikakulam,28,srikakulam,18.626955,84.148899,https://lgdirectory.gov.in/,2026-12-16
+13,Srinagar,1,srinagar,34.11524,74.790152,https://lgdirectory.gov.in/,2026-12-16
+372,Subarnapur,21,subarnapur,20.85393,83.853394,https://lgdirectory.gov.in/,2026-12-16
+642,Sukma,22,sukma,18.277345,81.31132,https://lgdirectory.gov.in/,2026-12-16
+185,Sultanpur,9,sultanpur,26.26093,82.237918,https://lgdirectory.gov.in/,2026-12-16
+373,Sundaragada,21,sundaragada,22.06036,84.847512,https://lgdirectory.gov.in/,2026-12-16
+223,Supaul,10,supaul,26.27943,86.796486,https://lgdirectory.gov.in/,2026-12-16
+648,Surajpur,22,surajpur,23.357665,82.975382,https://lgdirectory.gov.in/,2026-12-16
+459,Surat,24,surat,21.19355,72.961491,https://lgdirectory.gov.in/,2026-12-16
+460,Surendranagar,24,surendranagar,22.82542,71.621367,https://lgdirectory.gov.in/,2026-12-16
+389,Surguja,22,surguja,22.94831,83.165232,https://lgdirectory.gov.in/,2026-12-16
+696,Suryapet,36,suryapet,17.08063,79.793058,https://lgdirectory.gov.in/,2026-12-16
+258,Tamenglong,14,tamenglong,25.06344,93.531702,https://lgdirectory.gov.in/,2026-12-16
+756,Tamulpur,18,tamulpur,26.64373,91.6242,https://lgdirectory.gov.in/,2026-12-16
+641,Tapi,24,tapi,21.191595,73.556142,https://lgdirectory.gov.in/,2026-12-16
+609,Tarn Taran,3,tarn-taran,31.32272,74.841604,https://lgdirectory.gov.in/,2026-12-16
+238,Tawang,12,tawang,27.661715,91.909703,https://lgdirectory.gov.in/,2026-12-16
+55,Tehri Garhwal,5,tehri-garhwal,30.46298,78.486916,https://lgdirectory.gov.in/,2026-12-16
+716,Tengnoupal,14,tengnoupal,24.376485,94.248339,https://lgdirectory.gov.in/,2026-12-16
+733,Tenkasi,33,tenkasi,9.09294,77.475235,https://lgdirectory.gov.in/,2026-12-16
+497,Thane,27,thane,19.36658,73.367341,https://lgdirectory.gov.in/,2026-12-16
+586,Thanjavur,33,thanjavur,10.65959,79.198178,https://lgdirectory.gov.in/,2026-12-16
+587,The Nilgiris,33,the-nilgiris,11.44665,76.696778,https://lgdirectory.gov.in/,2026-12-16
+588,Theni,33,theni,9.86798,77.423493,https://lgdirectory.gov.in/,2026-12-16
+589,Thiruvallur,33,thiruvallur,13.25593,80.051881,https://lgdirectory.gov.in/,2026-12-16
+565,Thiruvananthapuram,32,thiruvananthapuram,8.572225,77.053332,https://lgdirectory.gov.in/,2026-12-16
+590,Thiruvarur,33,thiruvarur,10.647705,79.502352,https://lgdirectory.gov.in/,2026-12-16
+594,Thoothukkudi,33,thoothukkudi,8.852345,77.991953,https://lgdirectory.gov.in/,2026-12-16
+259,Thoubal,14,thoubal,24.62331,93.997324,https://lgdirectory.gov.in/,2026-12-16
+566,Thrissur,32,thrissur,10.476375,76.278892,https://lgdirectory.gov.in/,2026-12-16
+434,Tikamgarh,23,tikamgarh,24.85596,79.047439,https://lgdirectory.gov.in/,2026-12-16
+302,Tinsukia,18,tinsukia,27.59714,95.565389,https://lgdirectory.gov.in/,2026-12-16
+239,Tirap,12,tirap,27.026225,95.499791,https://lgdirectory.gov.in/,2026-12-16
+591,Tiruchirappalli,33,tiruchirappalli,10.851975,78.727794,https://lgdirectory.gov.in/,2026-12-16
+592,Tirunelveli,33,tirunelveli,8.54552,77.582911,https://lgdirectory.gov.in/,2026-12-16
+732,Tirupathur,33,tirupathur,12.58268,78.624776,https://lgdirectory.gov.in/,2026-12-16
+752,Tirupati,28,tirupati,13.780145,79.83564,https://lgdirectory.gov.in/,2026-12-16
+634,Tiruppur,33,tiruppur,10.79101,77.534948,https://lgdirectory.gov.in/,2026-12-16
+593,Tiruvannamalai,33,tiruvannamalai,12.42887,78.999586,https://lgdirectory.gov.in/,2026-12-16
+116,Tonk,8,tonk,26.12245,75.663297,https://lgdirectory.gov.in/,2026-12-16
+757,Tseminyu,13,tseminyu,25.947395,94.164812,https://lgdirectory.gov.in/,2026-12-16
+249,Tuensang,13,tuensang,26.21821,94.735672,https://lgdirectory.gov.in/,2026-12-16
+548,Tumakuru,29,tumakuru,13.4188,76.880674,https://lgdirectory.gov.in/,2026-12-16
+117,Udaipur,8,udaipur,24.45391,73.407676,https://lgdirectory.gov.in/,2026-12-16
+617,Udalguri,18,udalguri,26.69644,92.042383,https://lgdirectory.gov.in/,2026-12-16
+56,Udham Singh Nagar,5,udham-singh-nagar,29.040075,79.435217,https://lgdirectory.gov.in/,2026-12-16
+14,Udhampur,1,udhampur,32.91752,75.325621,https://lgdirectory.gov.in/,2026-12-16
+549,Udupi,29,udupi,13.527525,74.872901,https://lgdirectory.gov.in/,2026-12-16
+435,Ujjain,23,ujjain,23.2934,75.62399,https://lgdirectory.gov.in/,2026-12-16
+260,Ukhrul,14,ukhrul,25.289645,94.461061,https://lgdirectory.gov.in/,2026-12-16
+436,Umaria,23,umaria,23.64145,80.943832,https://lgdirectory.gov.in/,2026-12-16
+26,Una,2,una,31.58306,76.236432,https://lgdirectory.gov.in/,2026-12-16
+655,Unakoti,16,unakoti,24.20145,92.04638,https://lgdirectory.gov.in/,2026-12-16
+186,Unnao,9,unnao,26.569125,80.620414,https://lgdirectory.gov.in/,2026-12-16
+240,Upper Siang,12,upper-siang,28.74735,95.025001,https://lgdirectory.gov.in/,2026-12-16
+241,Upper Subansiri,12,upper-subansiri,28.227255,94.103813,https://lgdirectory.gov.in/,2026-12-16
+381,Uttar Bastar Kanker,22,uttar-bastar-kanker,20.131655,80.985883,https://lgdirectory.gov.in/,2026-12-16
+311,Uttar Dinajpur,19,uttar-dinajpur,25.878005,87.960591,https://lgdirectory.gov.in/,2026-12-16
+550,Uttara Kannada,29,uttara-kannada,14.72342,74.640184,https://lgdirectory.gov.in/,2026-12-16
+57,Uttarkashi,5,uttarkashi,30.968415,78.654371,https://lgdirectory.gov.in/,2026-12-16
+461,Vadodara,24,vadodara,22.317815,73.304655,https://lgdirectory.gov.in/,2026-12-16
+224,Vaishali,10,vaishali,25.74791,85.396869,https://lgdirectory.gov.in/,2026-12-16
+462,Valsad,24,valsad,20.43693,73.146606,https://lgdirectory.gov.in/,2026-12-16
+187,Varanasi,9,varanasi,25.372105,82.941601,https://lgdirectory.gov.in/,2026-12-16
+789,Vav-Tharad,24,vav-tharad,24.30642,71.655259,https://lgdirectory.gov.in/,2026-12-16
+595,Vellore,33,vellore,12.898815,79.061104,https://lgdirectory.gov.in/,2026-12-16
+437,Vidisha,23,vidisha,23.850015,77.833153,https://lgdirectory.gov.in/,2026-12-16
+738,Vijayanagara,29,vijayanagara,14.939625,76.044408,https://lgdirectory.gov.in/,2026-12-16
+530,Vijayapura,29,vijayapura,16.815365,75.889656,https://lgdirectory.gov.in/,2026-12-16
+698,Vikarabad,36,vikarabad,17.240605,77.735947,https://lgdirectory.gov.in/,2026-12-16
+596,Viluppuram,33,viluppuram,12.125085,79.600472,https://lgdirectory.gov.in/,2026-12-16
+597,Virudhunagar,33,virudhunagar,9.489475,77.86324,https://lgdirectory.gov.in/,2026-12-16
+520,Visakhapatnam,28,visakhapatnam,17.804725,83.282839,https://lgdirectory.gov.in/,2026-12-16
+521,Vizianagaram,28,vizianagaram,18.274625,83.466553,https://lgdirectory.gov.in/,2026-12-16
+693,Wanaparthy,36,wanaparthy,16.286195,77.984346,https://lgdirectory.gov.in/,2026-12-16
+522,Warangal,36,warangal,17.86639,79.797669,https://lgdirectory.gov.in/,2026-12-16
+498,Wardha,27,wardha,20.824945,78.613124,https://lgdirectory.gov.in/,2026-12-16
+499,Washim,27,washim,20.285045,77.236492,https://lgdirectory.gov.in/,2026-12-16
+567,Wayanad,32,wayanad,11.71783,76.127109,https://lgdirectory.gov.in/,2026-12-16
+85,West,7,west,28.645955,77.028183,https://lgdirectory.gov.in/,2026-12-16
+278,West Garo Hills,17,west-garo-hills,25.59716,90.198438,https://lgdirectory.gov.in/,2026-12-16
+523,West Godavari,28,west-godavari,16.64057,81.589838,https://lgdirectory.gov.in/,2026-12-16
+275,West Jaintia Hills,17,west-jaintia-hills,25.43427,92.29161,https://lgdirectory.gov.in/,2026-12-16
+242,West Kameng,12,west-kameng,27.319845,92.442926,https://lgdirectory.gov.in/,2026-12-16
+710,West Karbi Anglong,18,west-karbi-anglong,25.851035,92.586778,https://lgdirectory.gov.in/,2026-12-16
+279,West Khasi Hills,17,west-khasi-hills,25.577055,91.071967,https://lgdirectory.gov.in/,2026-12-16
+243,West Siang,12,west-siang,28.202115,94.556937,https://lgdirectory.gov.in/,2026-12-16
+343,West Singhbhum,20,west-singhbhum,22.42858,85.533339,https://lgdirectory.gov.in/,2026-12-16
+272,West Tripura,16,west-tripura,23.9182,91.386914,https://lgdirectory.gov.in/,2026-12-16
+250,Wokha,13,wokha,26.24101,94.198555,https://lgdirectory.gov.in/,2026-12-16
+504,Y.S.R. Kadapa,28,y-s-r-kadapa,14.67305,78.655543,https://lgdirectory.gov.in/,2026-12-16
+697,Yadadri Bhuvanagiri,36,yadadri-bhuvanagiri,17.424415,79.090247,https://lgdirectory.gov.in/,2026-12-16
+635,Yadgir,29,yadgir,16.570345,76.912502,https://lgdirectory.gov.in/,2026-12-16
+76,Yamunanagar,6,yamunanagar,30.21539,77.325149,https://lgdirectory.gov.in/,2026-12-16
+500,Yavatmal,27,yavatmal,20.064915,78.356007,https://lgdirectory.gov.in/,2026-12-16
+800,Zanskar,37,zanskar,,,https://lgdirectory.gov.in/,2026-12-16
+251,Zunheboto,13,zunheboto,26.01234,94.51118,https://lgdirectory.gov.in/,2026-12-16

@@ -1,0 +1,50 @@
+.planner {
+  display: grid;
+  grid-template-columns: minmax(330px, 0.74fr) 1.25fr;
+  gap: 2.5vw;
+  align-items: start;
+}
+.planner form.row {
+  margin: 16px 0;
+}
+.guide form input {
+  flex: 1;
+  min-width: 195px;
+}
+.guide small svg,
+.planner a svg {
+  vertical-align: middle;
+}
+.stop {
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.stop p {
+  font-size: 12px;
+  margin: 0;
+}
+.stop a {
+  font-weight: 700;
+}
+.stop button {
+  min-width: 26px;
+}
+.planPic {
+  height: 320px;
+  object-position: 50% 35%;
+}
+@media (max-width: 875px) {
+  .planner {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .planPic {
+    height: 200px;
+  }
+}
+@media print {
+  .planner {
+    display: block;
+  }
+}
